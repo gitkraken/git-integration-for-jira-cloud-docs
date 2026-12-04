@@ -1,6 +1,8 @@
 ---
-title: "Git User Identity"
-description: "How Git user identity is configured and displayed in Jira"
+title: "Git User Identity in Git Integration for Jira Cloud"
+description: "Set your git user name and email so Git Integration for Jira Cloud can match your commits to your Jira profile and avatar."
+post_date: "2022-05-03 15:02:03"
+post_excerpt: "Set your git user name and email so Git Integration for Jira Cloud can match your commits to your Jira profile and avatar."
 product: "Git Integration for Jira Cloud"
 feature: "Git User Identity"
 content_type: "integration"
@@ -25,10 +27,11 @@ custom_fields:
     card_icon: "id-badge"
     card_color: "blue"
     card_description: "How Git user identity is configured and displayed in Jira"
+    rank_math_description: "Set your git user name and email so Git Integration for Jira Cloud can match your commits to your Jira profile and avatar."
 ---
 <kbd>Last updated: March 2026</kbd>
 
-A git user can identify themselves on their local computer using the following commands:
+Git Integration for Jira Cloud matches the email address in each commit to a Jira user, and shows that user's Jira profile link and avatar when it finds one. A git user can identify themselves on their local computer using the following commands:
 
 ```bash
 $ git config --global user.name "John Doe"

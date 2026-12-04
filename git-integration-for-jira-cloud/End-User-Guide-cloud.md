@@ -1,6 +1,8 @@
 ---
-title: "User Guide - GIJ Cloud"
-description: "End user guide for Git Integration for Jira Cloud - learn how to view and create Git data in Jira"
+title: "Git Integration for Jira Cloud User Guide"
+description: "With Git Integration for Jira Cloud, Jira users see commits, branches, and pull requests on their issues and create branches or pull requests from Jira."
+post_date: "2024-09-25 17:11:54"
+post_excerpt: "With Git Integration for Jira Cloud, Jira users see commits, branches, and pull requests on their issues and create branches or pull requests from Jira."
 product: "Git Integration for Jira Cloud"
 feature: "User Guide - GIJ Cloud"
 content_type: "concept"
@@ -29,10 +31,11 @@ custom_fields:
     entry_role: "Developer"
     entry_desc: "Learn how to view and create Git data in Jira"
     entry_order: 20
+    rank_math_description: "With Git Integration for Jira Cloud, Jira users see commits, branches, and pull requests on their issues and create branches or pull requests from Jira."
 ---
 <kbd>Last updated: March 2026</kbd>
 
-Git Integration for Jira Cloud helps Jira users view commits, branches, pull requests, and repository actions directly from Jira Cloud issues and projects. Use this guide when you need the end-user workflows for linking Git activity to Jira issues, creating branches or pull requests, and managing your personal Git Integration settings.
+Git Integration for Jira Cloud helps Jira users view commits, branches, pull requests, and repository actions directly from Jira Cloud issues and projects. You link Git activity to an issue by including its Jira issue key, create branches or pull requests from the Git Integration panel, and manage your personal settings in **Git Integration: User Settings**.
 
 **Requirements**
 
@@ -42,7 +45,7 @@ Git Integration for Jira Cloud helps Jira users view commits, branches, pull req
 
 ## How Git Integration for Jira Cloud appears in Jira
 
-Thank you for using Git Integration for Jira! This guide explains how Git information displays in Jira through our application.
+In Jira issues, Git information from Git Integration for Jira Cloud appears in the Git Commits tab, the Git Roll Up tab, and the Git Integration panel.
 
 > **Note:** Have an idea for an improvement or want to request a specific feature? Submit a feature request on our [Feature Request Board](https://gitkraken.canny.io/git-integration-for-jira-feedback).
 
@@ -50,7 +53,7 @@ Thank you for using Git Integration for Jira! This guide explains how Git inform
 
 ## How to review Git activity on the Jira issue view
 
-GIJ displays commits, branches, and pull/merge requests associated with a specific Jira issue. To link items to a Jira issue, include the Jira issue key in the commit message, branch name, or pull/merge request title.
+Git Integration for Jira Cloud displays commits, branches, and pull/merge requests associated with a specific Jira issue. To link items to a Jira issue, include the Jira issue key in the commit message, branch name, or pull/merge request title.
 
 See [Linking Git Commits](/git-integration-for-jira-cloud/linking-git-commits-to-jira-issues-gij-cloud/) for more details.
 

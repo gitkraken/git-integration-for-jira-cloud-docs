@@ -1,6 +1,8 @@
 ---
-title: "GitHub.com | GitHub Enterprise JMESPath filter examples"
-description: "Step-by-step guide to GitHub.com | GitHub Enterprise JMESPath filter examples in Git Integration for Jira Cloud for GitHub.com, GitHub, for Jira Cloud users."
+title: "JMESPath Filters for GitHub.com and GitHub Enterprise in Jira Cloud"
+description: "Include or exclude GitHub.com and GitHub Enterprise repositories by name in Git Integration for Jira Cloud with example JMESPath filters."
+post_date: "2022-05-04 18:33:27"
+post_excerpt: "Include or exclude GitHub.com and GitHub Enterprise repositories by name in Git Integration for Jira Cloud with example JMESPath filters."
 product: "Git Integration for Jira Cloud"
 feature: "GitHub.com | GitHub Enterprise JMESPath filter examples"
 content_type: "integration"
@@ -23,6 +25,7 @@ custom_fields:
     nav_parent: "working-with-jmespath-filters-gij-cloud"
     page_type: "content"
     git_hosts: ["github", "github-enterprise"]
+    rank_math_description: "Include or exclude GitHub.com and GitHub Enterprise repositories by name in Git Integration for Jira Cloud with example JMESPath filters."
 ---
 <kbd>Last updated: March 2026</kbd>
 
@@ -32,7 +35,7 @@ custom_fields:
 
 &nbsp;
 
-An optional JMESPath filter can be configured when adding GitHub integration or repositories.
+An optional JMESPath filter can be configured when adding GitHub integration or repositories to Git Integration for Jira Cloud.
 
 &nbsp;
 

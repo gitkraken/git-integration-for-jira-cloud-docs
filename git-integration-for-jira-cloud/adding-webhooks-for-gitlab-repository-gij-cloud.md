@@ -1,6 +1,8 @@
 ---
-title: "Adding webhooks for GitLab repository"
-description: "Configure webhooks for GitLab repositories in Git Integration for Jira Cloud."
+title: "Adding GitLab Webhooks for Git Integration for Jira Cloud"
+description: "Paste the Git Integration for Jira Cloud secret URL into a GitLab repository webhook and turn on push and merge request events."
+post_date: "2022-05-04 18:59:37"
+post_excerpt: "Paste the Git Integration for Jira Cloud secret URL into a GitLab repository webhook and turn on push and merge request events."
 product: "Git Integration for Jira Cloud"
 feature: "Adding webhooks for GitLab repository"
 content_type: "how-to"
@@ -23,8 +25,11 @@ custom_fields:
     nav_parent: "indexing-triggers-gij-cloud"
     page_type: "content"
     git_hosts: ["gitlab", "gitlab-self-managed"]
+    rank_math_description: "Paste the Git Integration for Jira Cloud secret URL into a GitLab repository webhook and turn on push and merge request events."
 ---
 <kbd>Last updated: March 2026</kbd>
+
+In GitLab, a repository webhook that uses the Secret URL from Git Integration for Jira Cloud can send push events, merge request events, or both.
 
 > **Tip:** **Supported webhook events:**
 >

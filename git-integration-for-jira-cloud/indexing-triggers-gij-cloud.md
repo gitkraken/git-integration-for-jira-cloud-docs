@@ -1,6 +1,8 @@
 ---
-title: "Indexing Triggers"
-description: "Configure indexing triggers (webhooks) to enable real-time repository updates in Git Integration for Jira Cloud."
+title: "Indexing Triggers in Git Integration for Jira Cloud"
+description: "Indexing triggers (webhooks) in Git Integration for Jira Cloud reindex your repositories in near real time instead of waiting for the next polling interval."
+post_date: "2022-05-04 18:59:37"
+post_excerpt: "Indexing triggers (webhooks) in Git Integration for Jira Cloud reindex your repositories in near real time instead of waiting for the next polling interval."
 product: "Git Integration for Jira Cloud"
 feature: "Indexing Triggers"
 content_type: "integration"
@@ -22,6 +24,7 @@ custom_fields:
     nav_order: 30
     nav_parent: "hooks-and-webhooks-gij-cloud"
     page_type: "content"
+    rank_math_description: "Indexing triggers (webhooks) in Git Integration for Jira Cloud reindex your repositories in near real time instead of waiting for the next polling interval."
 ---
 <kbd>Last updated: March 2026</kbd>
 
@@ -31,7 +34,7 @@ custom_fields:
 
 ## Understand Indexing Triggers
 
-Indexing triggers (webhooks) activate immediate reindexing of your repositories from remote systems. Your git server sends near real-time data to Jira when git data changes, providing much faster updates than the default 5-minute polling interval.
+Indexing triggers (webhooks) in Git Integration for Jira Cloud activate immediate reindexing of your repositories from remote systems. Your git server sends near real-time data to Jira when git data changes, providing much faster updates than the default 5-minute polling interval.
 
 ### Common trigger events
 
@@ -124,7 +127,7 @@ Three webhook URL levels are available:
 
 ### Install Level (Recommended)
 
-This default webhook URL triggers events for all configured repositories. It's the easiest to configure.
+The install-level webhook URL is the default and triggers events for all configured repositories. It's the easiest to configure.
 
 **Access location:** Git Integration sidebar ➜ **Indexing triggers**
 
@@ -132,7 +135,7 @@ This default webhook URL triggers events for all configured repositories. It's t
 
 ### Integration Level
 
-This webhook URL triggers events only for repositories within a specific integration.
+The integration-level webhook URL triggers events only for repositories within a specific integration.
 
 **Access location:** Manage integrations page ➜ ![](/wp-content/uploads/actions-icon.png) **Actions** ➜ **Edit integration** ➜ **Feature Settings**
 
@@ -144,7 +147,7 @@ Or: Manage integrations page ➜ click an integration ➜ **Feature Settings**
 
 ### Repository Level
 
-This webhook URL triggers events only for a single repository.
+The repository-level webhook URL triggers events only for a single repository.
 
 **Access location:** Manage repository page ➜ click a repository ➜ **Webhook URL** field
 

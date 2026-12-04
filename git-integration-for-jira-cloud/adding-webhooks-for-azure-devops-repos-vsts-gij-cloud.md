@@ -1,6 +1,8 @@
 ---
-title: "Adding webhooks for Azure DevOps Repos | VSTS"
-description: "Configure webhooks for Azure DevOps Repos (VSTS) in Git Integration for Jira Cloud."
+title: "Adding Azure DevOps Repos (VSTS) Webhooks for Jira Cloud"
+description: "Set up an Azure DevOps service hook for each code push and pull request event you want Git Integration for Jira Cloud to receive."
+post_date: "2022-05-04 18:59:37"
+post_excerpt: "Set up an Azure DevOps service hook for each code push and pull request event you want Git Integration for Jira Cloud to receive."
 product: "Git Integration for Jira Cloud"
 feature: "Adding webhooks for Azure DevOps Repos | VSTS"
 content_type: "how-to"
@@ -23,8 +25,11 @@ custom_fields:
     nav_parent: "indexing-triggers-gij-cloud"
     page_type: "content"
     git_hosts: ["azure-devops"]
+    rank_math_description: "Set up an Azure DevOps service hook for each code push and pull request event you want Git Integration for Jira Cloud to receive."
 ---
 <kbd>Last updated: March 2026</kbd>
+
+Azure DevOps Repos sends code push and pull request events to Git Integration for Jira Cloud through service hooks, with one Web Hooks subscription per event.
 
 > **Note:** **Supported webhook events:**
 >

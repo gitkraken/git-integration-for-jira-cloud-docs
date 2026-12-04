@@ -1,6 +1,8 @@
 ---
-title: "Setting Project Permissions"
-description: "Configure project permissions to control which Jira projects can access Git integration data and repository content."
+title: "Setting Project Permissions in Git Integration for Jira Cloud"
+description: "Limit which Jira projects can see repository data from a Git Integration for Jira Cloud integration or from a single connected repository."
+post_date: "2022-05-04 18:19:32"
+post_excerpt: "Limit which Jira projects can see repository data from a Git Integration for Jira Cloud integration or from a single connected repository."
 product: "Git Integration for Jira Cloud"
 feature: "Setting Project Permissions"
 content_type: "concept"
@@ -25,10 +27,11 @@ custom_fields:
     card_icon: "lock"
     card_color: "amber"
     card_description: "Configure project permissions to control which Jira projects can access Git integration data and repository content"
+    rank_math_description: "Limit which Jira projects can see repository data from a Git Integration for Jira Cloud integration or from a single connected repository."
 ---
 <kbd>Last updated: March 2026</kbd>
 
-Project permissions determine which Jira projects can access repository data from a Git Integration for Jira Cloud integration or from an individual connected repository. Use this page when you need to limit Git visibility by Jira project instead of exposing repository data to every project in the site.
+Project permissions determine which Jira projects can access repository data from a Git Integration for Jira Cloud integration or from an individual connected repository.
 
 | Permission scope | What it controls | Common use case |
 | :--- | :--- | :--- |

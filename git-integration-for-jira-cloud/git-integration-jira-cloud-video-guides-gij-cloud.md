@@ -1,6 +1,8 @@
 ---
 title: "Git Integration (Jira Cloud) - Video Guides"
 description: "Watch video tutorials covering installation, integration, administration, and customization of Git Integration for Jira Cloud."
+post_date: "2022-05-02 17:12:53"
+post_excerpt: "Watch video tutorials covering installation, integration, administration, and customization of Git Integration for Jira Cloud."
 product: "Git Integration for Jira Cloud"
 feature: "Git Integration (Jira Cloud) - Video Guides"
 content_type: "overview"
@@ -16,6 +18,8 @@ tags: ["Git Integration for Jira Cloud", "Jira Cloud", "install", "admin"]
 llms_include: false
 taxonomy:
     category: git-integration-for-jira-cloud
+custom_fields:
+    rank_math_description: "Watch video tutorials covering installation, integration, administration, and customization of Git Integration for Jira Cloud."
 ---
 <kbd>Last updated: March 2026</kbd>
 

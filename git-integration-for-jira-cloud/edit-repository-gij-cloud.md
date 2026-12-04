@@ -1,6 +1,8 @@
 ---
-title: "Edit repository settings"
-description: "How to configure repository connection and feature settings"
+title: "Edit Repository Settings in Git Integration for Jira Cloud"
+description: "Update a repository's password, token, or SSH key in Git Integration for Jira Cloud, and set its main branch, tags, Smart Commits, and project permissions."
+post_date: "2022-05-04 16:22:04"
+post_excerpt: "Update a repository's password, token, or SSH key in Git Integration for Jira Cloud, and set its main branch, tags, Smart Commits, and project permissions."
 product: "Git Integration for Jira Cloud"
 feature: "Edit repository settings"
 content_type: "integration"
@@ -22,12 +24,13 @@ custom_fields:
     nav_order: 30
     nav_parent: "managing-integration-or-repository-configuration-gij-cloud"
     page_type: "content"
+    rank_math_description: "Update a repository's password, token, or SSH key in Git Integration for Jira Cloud, and set its main branch, tags, Smart Commits, and project permissions."
 ---
 <kbd>Last updated: March 2026</kbd>
 
 <b style='background-color:#DEE0E5; padding:1px 5px; color:#44516C; border-radius:3px; margin: 0 5px; font-size: small;'>HOSTED</b> <b style='background-color:#DEEAFE; padding:1px 5px; color:#0C42A3; border-radius:3px; margin: 0 5px; font-size: small;'>EXTERNAL</b>
 
-On the Manage repositories page, click ![](/wp-content/uploads/actions-icon.png) Actions ➜ **Edit repository** for the selected repository to open its repository configuration page where you can change connection settings.
+On the Manage repositories page in Git Integration for Jira Cloud, click ![](/wp-content/uploads/actions-icon.png) Actions ➜ **Edit repository** for the selected repository to open its repository configuration page where you can change connection settings.
 
 ![](/wp-content/uploads/gij-gitcloud-edit-repo-cfg-single-repo-2025.png)
 

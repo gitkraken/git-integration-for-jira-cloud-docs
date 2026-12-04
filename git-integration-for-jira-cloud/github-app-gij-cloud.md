@@ -1,6 +1,8 @@
 ---
-title: "GitHub App integration"
-description: "How to integrate GitHub repositories using the GitHub App with Jira Cloud"
+title: "Connect a GitHub App to Git Integration for Jira Cloud"
+description: "Install a GitHub App in your GitHub.com or GitHub Enterprise Cloud organization to connect its repositories to Git Integration for Jira Cloud."
+post_date: "2025-06-11 21:35:16"
+post_excerpt: "Install a GitHub App in your GitHub.com or GitHub Enterprise Cloud organization to connect its repositories to Git Integration for Jira Cloud."
 product: "Git Integration for Jira Cloud"
 feature: "GitHub App integration"
 content_type: "install"
@@ -26,10 +28,11 @@ custom_fields:
     card_color: "green"
     card_description: "How to integrate GitHub repositories using the GitHub App with Jira Cloud"
     git_hosts: ["github"]
+    rank_math_description: "Install a GitHub App in your GitHub.com or GitHub Enterprise Cloud organization to connect its repositories to Git Integration for Jira Cloud."
 ---
 <kbd>Last updated: March 2026</kbd>
 
-GitHub offers several integration options: API, OAuth, and GitHub Apps. GitHub Apps provide these advantages over OAuth:
+A GitHub App connects a GitHub.com or GitHub Enterprise Cloud organization to Git Integration for Jira Cloud after an organization admin installs it. GitHub offers several integration options: API, OAuth, and GitHub Apps. GitHub Apps provide these advantages over OAuth:
 
 *   GitHub Apps install at the organization level without requiring a separate GitHub account or service user.
 

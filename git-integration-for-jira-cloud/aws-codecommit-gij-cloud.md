@@ -1,6 +1,8 @@
 ---
 title: "AWS CodeCommit for Git Integration for Jira Cloud"
-description: "Learn how to integrate AWS CodeCommit git repositories with Jira Cloud using Git Integration for Jira."
+description: "Connect AWS CodeCommit repositories to Jira Cloud with Git Integration for Jira Cloud, using an IAM user's access keys and the IAM policies each feature needs."
+post_date: "2022-05-04 17:54:54"
+post_excerpt: "Connect AWS CodeCommit repositories to Jira Cloud with Git Integration for Jira Cloud, using an IAM user's access keys and the IAM policies each feature needs."
 product: "Git Integration for Jira Cloud"
 feature: "AWS CodeCommit for Git Integration for Jira Cloud"
 content_type: "concept"
@@ -26,6 +28,7 @@ custom_fields:
     card_color: "purple"
     card_description: "Learn how to integrate AWS CodeCommit git repositories with Jira Cloud using Git Integration for Jira"
     git_hosts: ["aws-codecommit"]
+    rank_math_description: "Connect AWS CodeCommit repositories to Jira Cloud with Git Integration for Jira Cloud, using an IAM user's access keys and the IAM policies each feature needs."
 ---
 <kbd>Last updated: March 2026</kbd>
 
@@ -35,13 +38,11 @@ custom_fields:
 
 # Integrate AWS CodeCommit with Jira Cloud
 
-AWS CodeCommit is a git host service by Amazon Web Services to store and manage source code, related files and private Git repositories in the cloud.
+Git Integration for Jira Cloud connects AWS CodeCommit repositories to Jira Cloud with an IAM user's access key ID and secret access key. AWS CodeCommit is a git host service by Amazon Web Services to store and manage source code, related files, and private Git repositories in the cloud.
 
 > **Tip:** You can use the AWS CLI or the AWS CodeCommit console to track and manage your repositories.
 
 <br>
-
-Quickly learn how to connect AWS CodeCommit git repositories via Git Integration for Jira Cloud.
 
 &nbsp;
 
@@ -125,7 +126,7 @@ See [this article](/git-integration-for-jira-cloud/creating-personal-access-tok
 
 CodeCommit doesn't have webhooks but it has SNS triggers requiring a <a href='https://docs.aws.amazon.com/sns/latest/dg/SendMessageToHttp.html' target='_blank'><b>subscription confirmation »</b></a>.
 
-> **Note:** For webhooks to work automatically, the IAM user used to setup the connection must have the ***configure webhooks automatically*** permissions (*see Required permissions above – under IAM policy for* all features). If permissions has not been set, the repositories are connected but no webhooks are created.
+> **Note:** For webhooks to work automatically, the IAM user used to setup the connection must have the ***configure webhooks automatically*** permissions (*see Required permissions – under IAM policy for* all features). If permissions has not been set, the repositories are connected but no webhooks are created.
 
 > **Warning:** While the new UI is not fully functional in AWS CodeCommits, users are required to create triggers via the old UI or with the API.
 
@@ -285,9 +286,9 @@ For detailed information on this process, see [Linking git commits to Jira issue
 
 ## Working with branches and pull requests
 
-> **Warning:** This section requires the necessary permissions for [all features](#all-features).
+> **Warning:** Creating branches and pull requests requires the permissions for [all features](#all-features).
 
-> **Note:** The user must have the required permissions in IAM to proceed creating the branch or pull request. Otherwise, no branch or pull request is created. For more information, see [Required permissions](#required-permissions) at the start of this guide.
+> **Note:** The user must have the required permissions in IAM to proceed creating the branch or pull request. Otherwise, no branch or pull request is created. For more information, see [Required permissions](#required-permissions).
 
 <br>
 

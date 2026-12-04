@@ -1,6 +1,8 @@
 ---
-title: "GIJ Standard vs Advanced"
-description: "Learn about the differences between the Standard and Advanced versions of Git Integration for Jira"
+title: "Git Integration for Jira Cloud Standard vs Advanced Limits and Support"
+description: "Compare usage limits and support entitlements in the Standard and Advanced editions of Git Integration for Jira Cloud."
+post_date: "2025-05-12 20:11:31"
+post_excerpt: "Compare usage limits and support entitlements in the Standard and Advanced editions of Git Integration for Jira Cloud."
 product: "Git Integration for Jira Cloud"
 feature: "GIJ Standard vs Advanced"
 content_type: "integration"
@@ -25,10 +27,11 @@ custom_fields:
     card_icon: "scale"
     card_color: "amber"
     card_description: "Learn about the differences between the Standard and Advanced versions of Git Integration for Jira"
+    rank_math_description: "Compare usage limits and support entitlements in the Standard and Advanced editions of Git Integration for Jira Cloud."
 ---
 <kbd>Last updated: March 2026</kbd>
 
-Git Integration for Jira (GIJ) Advanced is a higher-tier edition designed for organizations that need greater indexing performance, reduced maintenance, and enhanced monitoring capabilities. Product and Engineering teams use the Advanced edition to monitor risks and consistently meet deadlines. Advanced edition users also benefit from higher configuration limits for repositories.
+Git Integration for Jira Cloud (GIJ) comes in Standard and Advanced editions, which differ in usage limits, support entitlements, and features. The Advanced edition has higher limits on connected repositories, commits, and daily indexing, and faster support response times.
 
 &nbsp;
 

@@ -1,6 +1,8 @@
 ---
-title: "GIJ Standard vs Advanced Feature matrix"
-description: "Reference documentation for GIJ Standard vs Advanced Feature matrix in Git Integration for Jira Cloud, for Jira users and developers."
+title: "Git Integration for Jira Cloud Standard vs Advanced Features"
+description: "The Advanced edition of Git Integration for Jira Cloud adds Signals, the Visual Commit Graph, and Priority Support to the features in the Standard edition."
+post_date: "2025-05-12 20:11:31"
+post_excerpt: "The Advanced edition of Git Integration for Jira Cloud adds Signals, the Visual Commit Graph, and Priority Support to the features in the Standard edition."
 product: "Git Integration for Jira Cloud"
 feature: "GIJ Standard vs Advanced Feature matrix"
 content_type: "reference"
@@ -26,8 +28,11 @@ custom_fields:
     card_icon: "table"
     card_color: "amber"
     card_description: "Reference documentation for GIJ Standard vs Advanced Feature matrix in Git Integration for Jira Cloud, for Jira users and developers"
+    rank_math_description: "The Advanced edition of Git Integration for Jira Cloud adds Signals, the Visual Commit Graph, and Priority Support to the features in the Standard edition."
 ---
 <kbd>Last updated: March 2026</kbd>
+
+Git Integration for Jira Cloud is available in Standard and Advanced editions. All Signals features, the Visual Commit Graph, and Priority Support are included only in the Advanced edition.
 
 # Feature availability between versions
 

@@ -1,6 +1,8 @@
 ---
-title: "Microsoft | VSTS | TFS | Azure Repos JMESPath filter examples"
-description: "Step-by-step guide to Microsoft | VSTS | TFS | Azure Repos JMESPath filter examples in Git Integration for Jira Cloud for Azure DevOps Server, Azure DevOps, for Jira Cloud users."
+title: "Azure Repos (VSTS, TFS) JMESPath Filter Examples for Jira Cloud"
+description: "Filter the Azure Repos repositories that Git Integration for Jira Cloud lists by name, project, project state, or visibility with a JMESPath expression."
+post_date: "2022-05-04 18:33:27"
+post_excerpt: "Filter the Azure Repos repositories that Git Integration for Jira Cloud lists by name, project, project state, or visibility with a JMESPath expression."
 product: "Git Integration for Jira Cloud"
 feature: "Microsoft | VSTS | TFS | Azure Repos JMESPath filter examples"
 content_type: "integration"
@@ -23,6 +25,7 @@ custom_fields:
     nav_parent: "working-with-jmespath-filters-gij-cloud"
     page_type: "content"
     git_hosts: ["azure-devops", "azure-devops-server"]
+    rank_math_description: "Filter the Azure Repos repositories that Git Integration for Jira Cloud lists by name, project, project state, or visibility with a JMESPath expression."
 ---
 <kbd>Last updated: March 2026</kbd>
 
@@ -32,7 +35,7 @@ custom_fields:
 
 &nbsp;
 
-An optional JMESPath filter can be configured when adding Azure Repos integration or repositories.
+When adding Azure Repos integration or repositories to Git Integration for Jira Cloud, you can configure an optional JMESPath filter.
 
 &nbsp;
 

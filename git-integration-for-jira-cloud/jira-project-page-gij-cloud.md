@@ -1,6 +1,8 @@
 ---
-title: "Jira project page"
-description: "How to view Git commits on the Jira project page"
+title: "Git Commits on the Jira Cloud Project Page"
+description: "View the commit history of a whole Jira project, with code diffs and linked issues, on the Git Commits tab that Git Integration for Jira Cloud adds."
+post_date: "2022-05-03 15:02:03"
+post_excerpt: "View the commit history of a whole Jira project, with code diffs and linked issues, on the Git Commits tab that Git Integration for Jira Cloud adds."
 product: "Git Integration for Jira Cloud"
 feature: "Jira project page"
 content_type: "integration"
@@ -25,10 +27,11 @@ custom_fields:
     card_icon: "layout-dashboard"
     card_color: "blue"
     card_description: "How to view Git commits on the Jira project page"
+    rank_math_description: "View the commit history of a whole Jira project, with code diffs and linked issues, on the Git Commits tab that Git Integration for Jira Cloud adds."
 ---
 <kbd>Last updated: March 2026</kbd>
 
-The Project page allows you to manage project-related options.
+Git Integration for Jira Cloud adds a Git Commits tab to the Jira project page.
 
 You can view the history of commits within the entire project scope. Select a project, then click the Git Commits tab. The format of commits is similar to that on the issue page.
 

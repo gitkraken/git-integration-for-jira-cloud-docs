@@ -1,6 +1,8 @@
 ---
 title: "Git Integration Server/Data Center vs Jira Cloud - Feature Comparison"
 description: "Compare features between Git Integration for Jira Server/Data Center and Git Integration for Jira Cloud."
+post_date: "2022-05-04 19:35:45"
+post_excerpt: "Compare features between Git Integration for Jira Server/Data Center and Git Integration for Jira Cloud."
 product: "Git Integration for Jira Cloud"
 feature: "Git Integration Server/Data Center vs Jira Cloud - Feature Comparison"
 content_type: "reference"
@@ -25,8 +27,11 @@ custom_fields:
     card_icon: "arrows-diff"
     card_color: "green"
     card_description: "Compare features between Git Integration for Jira Server/Data Center and Git Integration for Jira Cloud"
+    rank_math_description: "Compare features between Git Integration for Jira Server/Data Center and Git Integration for Jira Cloud."
 ---
 <kbd>Last updated: March 2026</kbd>
+
+Git Integration for Jira Cloud and Git Integration for Jira Data Center differ in some features, including reindexing, the repository browser, the General Settings page, and Smart Commits.
 
 > **Note:** See also [Feature matrix of Git Integration for Jira Cloud](/git-integration-for-jira-cloud/feature-matrix-of-git-integration-for-jira-cloud) on which features are offered when using a specific type of integration.
 

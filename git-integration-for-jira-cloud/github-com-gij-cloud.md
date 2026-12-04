@@ -1,6 +1,8 @@
 ---
-title: "GitHub.com"
-description: "Integrate GitHub.com repositories with Jira Cloud using Git Integration for Jira."
+title: "Connect GitHub.com to Jira Cloud with Git Integration for Jira"
+description: "Integrate GitHub.com repositories with Jira Cloud through OAuth or a personal access token in Git Integration for Jira Cloud."
+post_date: "2022-05-04 17:54:54"
+post_excerpt: "Integrate GitHub.com repositories with Jira Cloud through OAuth or a personal access token in Git Integration for Jira Cloud."
 product: "Git Integration for Jira Cloud"
 feature: "GitHub.com"
 content_type: "integration"
@@ -26,6 +28,7 @@ custom_fields:
     card_color: "purple"
     card_description: "Integrate GitHub.com repositories with Jira Cloud using Git Integration for Jira"
     git_hosts: ["github"]
+    rank_math_description: "Integrate GitHub.com repositories with Jira Cloud through OAuth or a personal access token in Git Integration for Jira Cloud."
 ---
 <kbd>Last updated: March 2026</kbd>
 
@@ -45,7 +48,7 @@ custom_fields:
 
 # Integrate GitHub.com with Jira Cloud
 
-Quickly learn how to connect GitHub.com git repositories via Git Integration for Jira Cloud app.
+Connect your GitHub.com repositories to Git Integration for Jira Cloud with OAuth or with a classic or fine-grained personal access token.
 
 &nbsp;
 <hr>
@@ -180,7 +183,7 @@ The GitHub.com repositories are now connected to Jira Cloud. There will be a sli
 
 ## Single git repository integration
 
-> **Tip:** This section is for users who are using SSH connections or those who wanted to only connect a single specific repository.
+> **Tip:** Single git repository integration is for SSH connections, or for connecting only one specific repository.
 
 <br>
 

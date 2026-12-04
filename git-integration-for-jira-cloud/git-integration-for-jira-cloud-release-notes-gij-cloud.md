@@ -1,6 +1,8 @@
 ---
 title: "Git Integration for Jira Cloud - Release Notes"
 description: "Release notes documenting new features, improvements, bug fixes, and security updates for Git Integration for Jira Cloud"
+post_date: "2022-05-02 17:12:53"
+post_excerpt: "Release notes documenting new features, improvements, bug fixes, and security updates for Git Integration for Jira Cloud"
 product: "Git Integration for Jira Cloud"
 feature: "Git Integration for Jira Cloud - Release Notes"
 content_type: "release-notes"
@@ -22,6 +24,7 @@ custom_fields:
     nav_order: 40
     nav_parent: ""
     page_type: "content"
+    rank_math_description: "Release notes documenting new features, improvements, bug fixes, and security updates for Git Integration for Jira Cloud"
 ---
 <kbd>Last updated: March 2026</kbd>
 

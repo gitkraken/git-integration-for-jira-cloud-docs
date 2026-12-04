@@ -1,6 +1,8 @@
 ---
-title: "GIJ Terms and Conditions"
-description: "Support coverage, commitments, and service level agreements for Git Integration for Jira."
+title: "Git Integration for Jira Cloud Support Terms and Conditions"
+description: "GitKraken's service level agreements for Git Integration for Jira Cloud set support hours, response times for each edition, and what support covers."
+post_date: "2024-01-06 14:22:51"
+post_excerpt: "GitKraken's service level agreements for Git Integration for Jira Cloud set support hours, response times for each edition, and what support covers."
 product: "Git Integration for Jira Cloud"
 feature: "GIJ Terms and Conditions"
 content_type: "policy"
@@ -22,10 +24,11 @@ custom_fields:
     nav_order: 140
     nav_parent: ""
     page_type: "content"
+    rank_math_description: "GitKraken's service level agreements for Git Integration for Jira Cloud set support hours, response times for each edition, and what support covers."
 ---
 <kbd>Last updated: March 2026</kbd>
 
-GitKraken's goal is to ensure you can use Git Integration for Jira (GIJ) effortlessly and with minimal friction. This page covers terms and conditions for Git Integration for Jira Cloud.
+The terms and conditions for Git Integration for Jira Cloud (GIJ) set out GitKraken's support hours, response times for each edition, the scope of technical support, and what the SLA does not cover.
 
 Contact us via [Support](https://help.gitkraken.com/git-integration-for-jira-cloud/gij-cloud-contact-support/).
 

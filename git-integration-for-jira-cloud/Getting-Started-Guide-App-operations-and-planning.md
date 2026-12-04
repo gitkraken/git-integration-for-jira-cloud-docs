@@ -1,6 +1,8 @@
 ---
-title: "Application Operations and Planning"
-description: "Understanding integration types, indexing behavior, and planning your Git Integration for Jira structure"
+title: "Plan Integrations and Indexing in Git Integration for Jira Cloud"
+description: "Before you create integrations in Git Integration for Jira Cloud, compare Full Featured and Webhook Indexing types and plan how to group your repositories."
+post_date: "2024-08-01 18:07:39"
+post_excerpt: "Before you create integrations in Git Integration for Jira Cloud, compare Full Featured and Webhook Indexing types and plan how to group your repositories."
 product: "Git Integration for Jira Cloud"
 feature: "Application Operations and Planning"
 content_type: "install"
@@ -22,8 +24,11 @@ custom_fields:
     nav_order: 10
     nav_parent: "getting-started-guide"
     page_type: "content"
+    rank_math_description: "Before you create integrations in Git Integration for Jira Cloud, compare Full Featured and Webhook Indexing types and plan how to group your repositories."
 ---
 <kbd>Last updated: March 2026</kbd>
+
+Full Featured and Webhook Indexing integrations in Git Integration for Jira Cloud differ in how they access and index your repositories. Choose a type and plan how to split your repositories across integrations before you create them.
 
 ## Integration Types
 
@@ -46,13 +51,13 @@ See our [Feature Matrix](/git-integration-for-jira-cloud/feature-matrix-of-git-i
 
 ### Plain Git Connections
 
-If you don't use a major Git service (GitHub, GitLab, Azure DevOps, Bitbucket, AWS), GIJ supports plain Git connections to individual repositories. See the Feature Matrix linked above for details on plain Git connection limitations.
+If you don't use a major Git service (GitHub, GitLab, Azure DevOps, Bitbucket, AWS), GIJ supports plain Git connections to individual repositories. See the Feature Matrix for details on plain Git connection limitations.
 
 &nbsp;
 
 ## Indexing Behavior
 
-Now that you understand integration types, let's examine how Git Integration for Jira indexes updates from your repositories.
+How Git Integration for Jira Cloud picks up updates from your repositories depends on the integration type.
 
 ### Full Featured Integrations
 
@@ -93,7 +98,7 @@ GIJ only updates Jira issues when it receives webhooks containing Jira issue key
 
 ## Integration Structure Planning
 
-Now that you understand what to expect with GIJ, take time to evaluate how to structure your integrations:
+Take time to evaluate how to structure your Git Integration for Jira Cloud integrations:
 
 1. **Total number of repositories** you want to connect to Jira
     - More connected repositories make management more challenging, especially when using project associations

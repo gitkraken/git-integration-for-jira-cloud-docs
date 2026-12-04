@@ -1,6 +1,8 @@
 ---
-title: "Features"
-description: "Overview of Git Integration for Jira Cloud features including deep linking, CI/CD integration, automation, and repository management."
+title: "Git Integration for Jira Cloud Features"
+description: "Git Integration for Jira Cloud shows Git data in Jira issues and projects and works with JQL search, Smart Commits, CI/CD for Jira, and Jira Automation."
+post_date: "2022-05-02 17:12:53"
+post_excerpt: "Git Integration for Jira Cloud shows Git data in Jira issues and projects and works with JQL search, Smart Commits, CI/CD for Jira, and Jira Automation."
 product: "Git Integration for Jira Cloud"
 feature: "Features"
 content_type: "overview"
@@ -22,10 +24,11 @@ custom_fields:
     nav_order: 90
     nav_parent: ""
     page_type: "index"
+    rank_math_description: "Git Integration for Jira Cloud shows Git data in Jira issues and projects and works with JQL search, Smart Commits, CI/CD for Jira, and Jira Automation."
 ---
 <kbd>Last updated: March 2026</kbd>
 
-The Features hub explains what Jira administrators and Jira users can do with Git Integration for Jira Cloud after repositories are connected. Use this page to jump to the feature area you need, such as issue views, repository workflows, search, deep linking, or app settings.
+Once repositories are connected, Git Integration for Jira Cloud shows commits, branches, pull requests, and source changes in Jira issues and projects. Jira users can also create branches and pull requests from Jira, search with JQL, and trigger workflow transitions with Smart Commits.
 
 ---
 

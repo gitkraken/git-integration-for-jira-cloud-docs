@@ -1,6 +1,8 @@
 ---
-title: "Adding webhooks for Azure DevOps Server | TFS"
-description: "Configure webhooks for Azure DevOps Server (TFS) in Git Integration for Jira Cloud."
+title: "Adding Azure DevOps Server (TFS) Webhooks for Jira Cloud"
+description: "Service hooks in Azure DevOps Server send code push and pull request events to the indexing triggers URL in Git Integration for Jira Cloud."
+post_date: "2022-05-04 18:59:37"
+post_excerpt: "Service hooks in Azure DevOps Server send code push and pull request events to the indexing triggers URL in Git Integration for Jira Cloud."
 product: "Git Integration for Jira Cloud"
 feature: "Adding webhooks for Azure DevOps Server | TFS"
 content_type: "how-to"
@@ -23,8 +25,11 @@ custom_fields:
     nav_parent: "indexing-triggers-gij-cloud"
     page_type: "content"
     git_hosts: ["azure-devops-server"]
+    rank_math_description: "Service hooks in Azure DevOps Server send code push and pull request events to the indexing triggers URL in Git Integration for Jira Cloud."
 ---
 <kbd>Last updated: March 2026</kbd>
+
+On Azure DevOps Server, create a Web Hooks service hook in your project settings for each event that Git Integration for Jira Cloud should receive.
 
 > **Note:** **Supported webhook events:**
 >

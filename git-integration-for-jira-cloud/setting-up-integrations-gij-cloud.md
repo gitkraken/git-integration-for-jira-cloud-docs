@@ -1,6 +1,8 @@
 ---
-title: "Setting up integrations"
-description: "How to set up and manage Git repository integrations in Jira Cloud"
+title: "Setting Up Git Repository Integrations in Jira Cloud"
+description: "Choose between Git service, webhook indexing, and plain Git integrations to connect your repositories to Git Integration for Jira Cloud."
+post_date: "2022-05-03 15:02:03"
+post_excerpt: "Choose between Git service, webhook indexing, and plain Git integrations to connect your repositories to Git Integration for Jira Cloud."
 product: "Git Integration for Jira Cloud"
 feature: "Setting up integrations"
 content_type: "concept"
@@ -25,10 +27,11 @@ custom_fields:
     card_icon: "plug-connected"
     card_color: "blue"
     card_description: "How to set up and manage Git repository integrations in Jira Cloud"
+    rank_math_description: "Choose between Git service, webhook indexing, and plain Git integrations to connect your repositories to Git Integration for Jira Cloud."
 ---
 <kbd>Last updated: March 2026</kbd>
 
-Set up repositories and manage them in the Git Integration app configuration in Jira.
+Set up repositories and manage them in the Git Integration for Jira Cloud app configuration.
 
 ![](/wp-content/uploads/gij-gitcloud-managed-ui-integrations-page-2025.png)
 

@@ -1,6 +1,8 @@
 ---
-title: "Licensing notice"
-description: "License information for Git Integration for Jira Cloud"
+title: "Git Integration for Jira Cloud Licensing Notice"
+description: "Read the license that covers the Atlassian Pty Ltd code included in Git Integration for Jira Cloud."
+post_date: "2022-05-03 15:02:03"
+post_excerpt: "Read the license that covers the Atlassian Pty Ltd code included in Git Integration for Jira Cloud."
 product: "Git Integration for Jira Cloud"
 feature: "Licensing notice"
 content_type: "reference"
@@ -25,6 +27,7 @@ custom_fields:
     card_icon: "license"
     card_color: "blue"
     card_description: "License information for Git Integration for Jira Cloud"
+    rank_math_description: "Read the license that covers the Atlassian Pty Ltd code included in Git Integration for Jira Cloud."
 ---
 <kbd>Last updated: March 2026</kbd>
 

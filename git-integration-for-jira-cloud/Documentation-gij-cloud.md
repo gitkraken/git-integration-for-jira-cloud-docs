@@ -1,6 +1,8 @@
 ---
-title: "Documentation"
-description: "Complete documentation for Git Integration for Jira Cloud"
+title: "Git Integration for Jira Cloud Documentation"
+description: "Find the Git Integration for Jira Cloud guides for installing the app, setting permissions, and working with Git data on the Jira issue page."
+post_date: "2022-12-03 15:38:26"
+post_excerpt: "Find the Git Integration for Jira Cloud guides for installing the app, setting permissions, and working with Git data on the Jira issue page."
 product: "Git Integration for Jira Cloud"
 feature: "Documentation"
 content_type: "overview"
@@ -22,10 +24,11 @@ custom_fields:
     nav_order: 60
     nav_parent: ""
     page_type: "index"
+    rank_math_description: "Find the Git Integration for Jira Cloud guides for installing the app, setting permissions, and working with Git data on the Jira issue page."
 ---
 <kbd>Last updated: March 2026</kbd>
 
-Git Integration for Jira Cloud documentation explains how Jira administrators and Jira users install the app, connect repositories, and work with Git data inside Jira Cloud. Use this page as the entry point when you need the correct guide for setup, permissions, repository access, or issue-level Git workflows.
+Git Integration for Jira Cloud shows Git data from your repositories in Jira Cloud issues and projects. Jira administrators install the app and connect repositories, and Jira users then work with commits, branches, and pull/merge requests from the Jira issue page.
 
 ---
 
@@ -58,8 +61,6 @@ If you are the Git administrator, define a new Git user for this Jira Server/Dat
 
 Git Integration for Jira is available for Jira Server, Jira Data Center, and Cloud. It supports seamless integration with most git hosts and can be configured with ease.
 
-Click a topic in the sidebar or continue to the next article by clicking the next topic link at the bottom of the page.
-
 For permissions requirements, see [App platform and system permissions requirement](/git-integration-for-jira-cloud/permissions-gij-cloud).
 
 &nbsp;
@@ -80,7 +81,7 @@ Follow the link below for the quick installation guide, or choose topics from th
 
 ## How to choose the Git Integration for Jira Cloud guide you need
 
-Jump to a topic you are interested in by clicking the links below. Learn about administrative requirements, installation, and integration setup, or scroll to the topic you want to view.
+Jump to a topic you are interested in by clicking the links below.
 
 #### [Permissions](/git-integration-for-jira-cloud/permissions-gij-cloud)
 

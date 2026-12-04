@@ -1,6 +1,8 @@
 ---
-title: "Adding webhooks to AWS CodeCommit"
-description: "Configure webhooks for AWS CodeCommit repositories in Git Integration for Jira Cloud."
+title: "Adding Webhooks to AWS CodeCommit for Jira Cloud"
+description: "AWS CodeCommit sends webhook notifications through an Amazon SNS topic, which you subscribe to the Git Integration for Jira Cloud webhook URL."
+post_date: "2022-05-04 18:59:37"
+post_excerpt: "AWS CodeCommit sends webhook notifications through an Amazon SNS topic, which you subscribe to the Git Integration for Jira Cloud webhook URL."
 product: "Git Integration for Jira Cloud"
 feature: "Adding webhooks to AWS CodeCommit"
 content_type: "how-to"
@@ -23,6 +25,7 @@ custom_fields:
     nav_parent: "indexing-triggers-gij-cloud"
     page_type: "content"
     git_hosts: ["aws-codecommit"]
+    rank_math_description: "AWS CodeCommit sends webhook notifications through an Amazon SNS topic, which you subscribe to the Git Integration for Jira Cloud webhook URL."
 ---
 <kbd>Last updated: March 2026</kbd>
 
@@ -40,7 +43,7 @@ custom_fields:
 
 ## Create an SNS Topic
 
-AWS CodeCommit uses SNS (Simple Notification Service) topics to send webhook notifications.
+AWS CodeCommit uses SNS (Simple Notification Service) topics to send webhook notifications to Git Integration for Jira Cloud.
 
 1. Log in to your AWS Console with an admin or poweruser account.
 

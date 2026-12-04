@@ -1,6 +1,8 @@
 ---
 title: "Feature matrix of Git Integration for Jira Cloud"
-description: "Compare features available across different integration types including git service integrations, single repositories, and webhook indexing."
+description: "See which Git Integration for Jira Cloud features work with git service integrations, single git repository integrations, and webhook indexing integrations."
+post_date: "2022-05-04 19:35:45"
+post_excerpt: "See which Git Integration for Jira Cloud features work with git service integrations, single git repository integrations, and webhook indexing integrations."
 product: "Git Integration for Jira Cloud"
 feature: "Feature matrix of Git Integration for Jira Cloud"
 content_type: "reference"
@@ -25,8 +27,11 @@ custom_fields:
     card_icon: "table"
     card_color: "green"
     card_description: "Compare features available across different integration types including git service integrations, single repositories, and webhook indexing"
+    rank_math_description: "See which Git Integration for Jira Cloud features work with git service integrations, single git repository integrations, and webhook indexing integrations."
 ---
 <kbd>Last updated: March 2026</kbd>
+
+In Git Integration for Jira Cloud, the features you get depend on the integration type: a git service integration, a single git repository integration, or a webhook indexing integration.
 
 See also [Feature Comparison](/git-integration-for-jira-cloud/git-integration-server-data-center-vs-jira-cloud-feature-comparison-gij-cloud) for information on features and differences between Git Integration for Server/Data Center versus Git Integration for Jira Cloud.
 

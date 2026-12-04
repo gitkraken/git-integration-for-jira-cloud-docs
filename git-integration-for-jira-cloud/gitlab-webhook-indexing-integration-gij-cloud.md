@@ -1,6 +1,8 @@
 ---
-title: "GitLab webhook indexing integration"
-description: "Configure webhook indexing integration for GitLab.com or GitLab CE/EE to work with Git Integration for Jira Cloud behind firewalls."
+title: "GitLab Webhook Indexing Integration for Jira Cloud"
+description: "GitLab webhooks at the repository or group level send commits, branches, and merge requests to Git Integration for Jira Cloud, even from behind a firewall."
+post_date: "2022-05-04 18:08:18"
+post_excerpt: "GitLab webhooks at the repository or group level send commits, branches, and merge requests to Git Integration for Jira Cloud, even from behind a firewall."
 product: "Git Integration for Jira Cloud"
 feature: "GitLab webhook indexing integration"
 content_type: "install"
@@ -23,8 +25,11 @@ custom_fields:
     nav_parent: "webhook-indexing-integration-gij-cloud"
     page_type: "content"
     git_hosts: ["gitlab-self-managed", "gitlab"]
+    rank_math_description: "GitLab webhooks at the repository or group level send commits, branches, and merge requests to Git Integration for Jira Cloud, even from behind a firewall."
 ---
 <kbd>Last updated: March 2026</kbd>
+
+GitLab can send commits, branches, and merge requests to Git Integration for Jira Cloud through webhooks, so a self-hosted GitLab server behind a firewall still shows its git data in Jira. Set up the webhook on one repository, or on a GitLab group to cover all of its repositories.
 
 > **Note:** **More information:**
 >

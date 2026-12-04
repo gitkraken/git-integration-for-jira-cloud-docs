@@ -1,6 +1,8 @@
 ---
-title: "Working with SSH keys"
-description: "How to generate and configure SSH keys for Git Integration for Jira Cloud"
+title: "SSH Keys for Git Integration for Jira Cloud"
+description: "SSH repositories in Git Integration for Jira Cloud need an RSA key pair in PEM format, with the public key on your git host and the private key in Jira."
+post_date: "2022-05-03 15:02:03"
+post_excerpt: "SSH repositories in Git Integration for Jira Cloud need an RSA key pair in PEM format, with the public key on your git host and the private key in Jira."
 product: "Git Integration for Jira Cloud"
 feature: "Working with SSH keys"
 content_type: "security"
@@ -25,12 +27,11 @@ custom_fields:
     card_icon: "key"
     card_color: "blue"
     card_description: "How to generate and configure SSH keys for Git Integration for Jira Cloud"
+    rank_math_description: "SSH repositories in Git Integration for Jira Cloud need an RSA key pair in PEM format, with the public key on your git host and the private key in Jira."
 ---
 <kbd>Last updated: March 2026</kbd>
 
 SSH keys provide a secure connection with the remote git host. Git Integration for Jira uses one set of keys for accessing all configured repositories.
-
-Follow this guide if you want to use SSH to securely connect to your git repositories.
 
 > **Note:** Features such as branch and pull/merge request creation are only available for repositories/git hosts connected via the Full feature integration (*formerly Auto-connect integration*).
 

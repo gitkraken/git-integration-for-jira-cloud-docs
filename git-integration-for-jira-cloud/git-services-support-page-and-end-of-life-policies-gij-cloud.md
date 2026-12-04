@@ -1,6 +1,8 @@
 ---
-title: "Git Services Support Page and End-of-Life Policies"
-description: "End-of-life policies and support information for git services compatible with Git Integration for Jira Cloud."
+title: "Git Service Versions Supported by Git Integration for Jira Cloud"
+description: "Check which git service versions Git Integration for Jira Cloud supports and find the end-of-life policy for each git host."
+post_date: "2022-05-02 17:12:53"
+post_excerpt: "Check which git service versions Git Integration for Jira Cloud supports and find the end-of-life policy for each git host."
 product: "Git Integration for Jira Cloud"
 feature: "Git Services Support Page and End-of-Life Policies"
 content_type: "reference"
@@ -22,6 +24,7 @@ custom_fields:
     nav_order: 30
     nav_parent: "git-integration-for-jira-cloud-release-notes-gij-cloud"
     page_type: "content"
+    rank_math_description: "Check which git service versions Git Integration for Jira Cloud supports and find the end-of-life policy for each git host."
 ---
 <kbd>Last updated: March 2026</kbd>
 

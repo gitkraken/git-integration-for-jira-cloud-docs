@@ -1,6 +1,8 @@
 ---
 title: "Connecting SSH Git Repositories to Jira Cloud"
-description: "Learn how to connect SSH git repositories to Jira Cloud, including SSH key generation and configuration."
+description: "Generate a 4096-bit RSA SSH key pair and connect an SSH git repository to Jira Cloud as a plain git repository with Git Integration for Jira."
+post_date: "2022-05-04 18:19:32"
+post_excerpt: "Generate a 4096-bit RSA SSH key pair and connect an SSH git repository to Jira Cloud as a plain git repository with Git Integration for Jira."
 product: "Git Integration for Jira Cloud"
 feature: "Connecting SSH Git Repositories to Jira Cloud"
 content_type: "security"
@@ -25,6 +27,7 @@ custom_fields:
     card_icon: "terminal-2"
     card_color: "amber"
     card_description: "Learn how to connect SSH git repositories to Jira Cloud, including SSH key generation and configuration"
+    rank_math_description: "Generate a 4096-bit RSA SSH key pair and connect an SSH git repository to Jira Cloud as a plain git repository with Git Integration for Jira."
 ---
 <kbd>Last updated: March 2026</kbd>
 
