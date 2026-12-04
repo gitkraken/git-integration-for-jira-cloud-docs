@@ -1,6 +1,8 @@
 ---
-title: "General settings for administrators"
-description: "Overview of general settings configuration for Jira administrators using Git Integration for Jira Cloud."
+title: "Access General Settings in Git Integration for Jira Cloud"
+description: "Only Jira administrators can open the General settings page of Git Integration for Jira Cloud, which holds the app's performance and feature options."
+post_date: "2022-05-02 14:00:26"
+post_excerpt: "Only Jira administrators can open the General settings page of Git Integration for Jira Cloud, which holds the app's performance and feature options."
 product: "Git Integration for Jira Cloud"
 feature: "General settings for administrators"
 content_type: "how-to"
@@ -25,6 +27,7 @@ custom_fields:
     card_icon: "settings"
     card_color: "blue"
     card_description: "Overview of general settings configuration for Jira administrators using Git Integration for Jira Cloud"
+    rank_math_description: "Only Jira administrators can open the General settings page of Git Integration for Jira Cloud, which holds the app's performance and feature options."
 ---
 <kbd>Last updated: March 2026</kbd>
 

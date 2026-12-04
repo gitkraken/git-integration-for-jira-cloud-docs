@@ -1,6 +1,8 @@
 ---
-title: "Working with Custom API Path"
+title: "Working with Custom API Path in Git Integration for Jira Cloud"
 description: "Configure Custom API Path to filter and retrieve specific repositories from GitHub, GitLab, and Bitbucket integrations in Git Integration for Jira Cloud."
+post_date: "2022-05-04 18:33:27"
+post_excerpt: "Configure Custom API Path to filter and retrieve specific repositories from GitHub, GitLab, and Bitbucket integrations in Git Integration for Jira Cloud."
 product: "Git Integration for Jira Cloud"
 feature: "Working with Custom API Path"
 content_type: "integration"
@@ -26,6 +28,7 @@ custom_fields:
     card_color: "amber"
     card_description: "Configure Custom API Path to filter and retrieve specific repositories from GitHub, GitLab, and Bitbucket integrations in Git Integration for Jira Cloud"
     git_hosts: ["github", "github-enterprise", "gitlab", "gitlab-self-managed", "bitbucket"]
+    rank_math_description: "Configure Custom API Path to filter and retrieve specific repositories from GitHub, GitLab, and Bitbucket integrations in Git Integration for Jira Cloud."
 ---
 <kbd>Last updated: March 2026</kbd>
 
@@ -246,7 +249,7 @@ For more information, see the [GitLab API documentation](https://docs.gitlab.com
 
 ## Bitbucket Cloud Examples
 
-The default behavior now is scanning all available workspaces and fetching repositories for each one of those if no api is specified.
+When no Custom API Path is specified for Bitbucket Cloud, Git Integration for Jira scans all available workspaces and fetches the repositories in each one.
 
 ### List Repositories for a Workspace
 

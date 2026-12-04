@@ -1,6 +1,8 @@
 ---
-title: "Sales"
+title: "Git Integration for Jira Cloud Pricing and Quotes"
 description: "Get a quote and calculate pricing for Git Integration for Jira Cloud"
+post_date: "2026-11-11 04:11:21"
+post_excerpt: "Get a quote and calculate pricing for Git Integration for Jira Cloud"
 product: "Git Integration for Jira Cloud"
 feature: "Sales"
 content_type: "overview"
@@ -25,6 +27,7 @@ custom_fields:
     card_icon: "currency-dollar"
     card_color: "amber"
     card_description: "Get a quote and calculate pricing for Git Integration for Jira Cloud"
+    rank_math_description: "Get a quote and calculate pricing for Git Integration for Jira Cloud"
 ---
 <kbd>Last updated: November 2026</kbd>
 

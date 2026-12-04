@@ -1,6 +1,8 @@
 ---
-title: "App Support"
+title: "Git Integration for Jira Cloud App Support"
 description: "Get help with Git Integration for Jira Cloud including installation, migration, and troubleshooting."
+post_date: "2022-05-03 21:22:08"
+post_excerpt: "Get help with Git Integration for Jira Cloud including installation, migration, and troubleshooting."
 product: "Git Integration for Jira Cloud"
 feature: "App Support"
 content_type: "troubleshooting"
@@ -25,10 +27,11 @@ custom_fields:
     card_icon: "lifebuoy"
     card_color: "blue"
     card_description: "Get help with Git Integration for Jira Cloud including installation, migration, and troubleshooting"
+    rank_math_description: "Get help with Git Integration for Jira Cloud including installation, migration, and troubleshooting."
 ---
 <kbd>Last updated: March 2026</kbd>
 
-We are committed to providing efficient and reliable support. This page contains helpful tips to get started.
+Git Integration for Jira Cloud needs no changes to your Git server, and a Jira administrator installs it from Atlassian Marketplace in the browser. The app supports the desktop browsers that Atlassian supports for Jira Cloud.
 
 &nbsp;
 * * *

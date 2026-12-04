@@ -1,6 +1,8 @@
 ---
 title: "Git Integration for Jira Cloud Support Home"
-description: "Your source for Git Integration for Jira Cloud documentation"
+description: "Set up Git Integration for Jira Cloud with the guide for your git provider, then find its features, how-to articles, FAQ, troubleshooting, and known issues."
+post_date: "2022-06-08 20:57:38"
+post_excerpt: "Set up Git Integration for Jira Cloud with the guide for your git provider, then find its features, how-to articles, FAQ, troubleshooting, and known issues."
 product: "Git Integration for Jira Cloud"
 feature: "Git Integration for Jira Cloud Support Home"
 content_type: "home"
@@ -22,10 +24,11 @@ custom_fields:
     nav_order: 10
     nav_parent: ""
     page_type: "main-index"
+    rank_math_description: "Set up Git Integration for Jira Cloud with the guide for your git provider, then find its features, how-to articles, FAQ, troubleshooting, and known issues."
 ---
 <kbd>Last updated: March 2026</kbd>
 
-Welcome to the Git Integration for Jira Cloud documentation. Use the links below to get started, or explore the left navigation for more topics.
+Git Integration for Jira Cloud connects Jira Cloud to your git provider. Start with the integration guide for that provider.
 
 ---
 

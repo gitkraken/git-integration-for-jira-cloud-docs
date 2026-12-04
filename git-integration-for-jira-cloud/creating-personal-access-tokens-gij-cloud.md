@@ -1,6 +1,8 @@
 ---
-title: "Creating Personal Access Tokens"
+title: "Creating Personal Access Tokens for Jira Cloud"
 description: "Create personal access tokens (PATs) for GitHub, GitLab, Azure DevOps, TFS, and AWS CodeCommit to authenticate with Git Integration for Jira Cloud."
+post_date: "2022-05-04 18:19:32"
+post_excerpt: "Create personal access tokens (PATs) for GitHub, GitLab, Azure DevOps, TFS, and AWS CodeCommit to authenticate with Git Integration for Jira Cloud."
 product: "Git Integration for Jira Cloud"
 feature: "Creating Personal Access Tokens"
 content_type: "security"
@@ -26,10 +28,11 @@ custom_fields:
     card_color: "amber"
     card_description: "Create personal access tokens (PATs) for GitHub, GitLab, Azure DevOps, TFS, and AWS CodeCommit to authenticate with Git Integration for Jira Cloud"
     git_hosts: ["github", "github-enterprise", "gitlab", "gitlab-self-managed", "azure-devops-server", "aws-codecommit"]
+    rank_math_description: "Create personal access tokens (PATs) for GitHub, GitLab, Azure DevOps, TFS, and AWS CodeCommit to authenticate with Git Integration for Jira Cloud."
 ---
 <kbd>Last updated: March 2026</kbd>
 
-Personal access tokens (PATs) provide secure authentication for connecting git services to Git Integration for Jira Cloud. This page provides step-by-step instructions for creating PATs on each supported git host.
+Personal access tokens (PATs) provide secure authentication for connecting git services to Git Integration for Jira Cloud.
 
 &nbsp;
 * * *

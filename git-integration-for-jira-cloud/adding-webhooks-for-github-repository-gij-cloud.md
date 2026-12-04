@@ -1,6 +1,8 @@
 ---
-title: "Adding webhooks for GitHub repository"
-description: "Configure webhooks for GitHub repositories in Git Integration for Jira Cloud."
+title: "Adding Webhooks for GitHub Repositories in Jira Cloud"
+description: "Add a GitHub webhook for pushes and pull requests, or let Git Integration for Jira Cloud register it automatically if you connect GitHub as a repository admin."
+post_date: "2022-05-04 18:59:37"
+post_excerpt: "Add a GitHub webhook for pushes and pull requests, or let Git Integration for Jira Cloud register it automatically if you connect GitHub as a repository admin."
 product: "Git Integration for Jira Cloud"
 feature: "Adding webhooks for GitHub repository"
 content_type: "how-to"
@@ -23,8 +25,11 @@ custom_fields:
     nav_parent: "indexing-triggers-gij-cloud"
     page_type: "content"
     git_hosts: ["github", "github-enterprise"]
+    rank_math_description: "Add a GitHub webhook for pushes and pull requests, or let Git Integration for Jira Cloud register it automatically if you connect GitHub as a repository admin."
 ---
 <kbd>Last updated: March 2026</kbd>
+
+Add a webhook to a GitHub repository so Git Integration for Jira Cloud receives its push and pull request events. When the connecting GitHub user is the organization owner or has repository admin rights, Git Integration for Jira Cloud registers these indexing triggers automatically.
 
 > **Note:** **Supported webhook events:**
 >

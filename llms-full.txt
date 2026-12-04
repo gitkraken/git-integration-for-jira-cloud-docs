@@ -2,18 +2,18 @@
 
 > Git Integration for Jira Cloud documentation — connect your Git repositories to Jira Cloud for seamless issue tracking and development visibility.
 
-Generated: 2026-12-02
+Generated: 2026-12-04
 
 ---
 
 ## Git Integration for Jira Cloud Support Home
 
 URL: https://help.gitkraken.com/git-integration-for-jira-cloud/git-integration-for-jira-home-gij-cloud/
-Description: Your source for Git Integration for Jira Cloud documentation
+Description: Set up Git Integration for Jira Cloud with the guide for your git provider, then find its features, how-to articles, FAQ, troubleshooting, and known issues.
 
 Last updated: March 2026
 
-Welcome to the Git Integration for Jira Cloud documentation. Use the links below to get started, or explore the left navigation for more topics.
+Git Integration for Jira Cloud connects Jira Cloud to your git provider. Start with the integration guide for that provider.
 
 ---
 
@@ -52,10 +52,10 @@ Have an idea for improving Git Integration for Jira, found a bug, or need techni
 
 ---
 
-## App Editions: Standard vs. Advanced
+## Git Integration for Jira Cloud Editions
 
 URL: https://help.gitkraken.com/git-integration-for-jira-cloud/gijc-app-editions-standard-vs-advanced/
-Description: The differences between the Standard and Advanced editions of Git Integration for Jira Cloud
+Description: Git Integration for Jira Cloud comes in Standard and Advanced editions, which differ in usage limits, support, and the features each one includes.
 
 Last updated: November 2026
 
@@ -63,14 +63,14 @@ Compare the Standard and Advanced editions of Git Integration for Jira Cloud.
 
 ---
 
-## GIJ Standard vs Advanced
+## Git Integration for Jira Cloud Standard vs Advanced Limits and Support
 
 URL: https://help.gitkraken.com/git-integration-for-jira-cloud/gij standard vs advanced/
-Description: Learn about the differences between the Standard and Advanced versions of Git Integration for Jira
+Description: Compare usage limits and support entitlements in the Standard and Advanced editions of Git Integration for Jira Cloud.
 
 Last updated: March 2026
 
-Git Integration for Jira (GIJ) Advanced is a higher-tier edition designed for organizations that need greater indexing performance, reduced maintenance, and enhanced monitoring capabilities. Product and Engineering teams use the Advanced edition to monitor risks and consistently meet deadlines. Advanced edition users also benefit from higher configuration limits for repositories.
+Git Integration for Jira Cloud (GIJ) comes in Standard and Advanced editions, which differ in usage limits, support entitlements, and features. The Advanced edition has higher limits on connected repositories, commits, and daily indexing, and faster support response times.
 
 ## Standard vs Advanced Usage Limits
 
@@ -104,12 +104,14 @@ For a detailed breakdown of feature differences between the two editions, see [G
 
 ---
 
-## GIJ Standard vs Advanced Feature matrix
+## Git Integration for Jira Cloud Standard vs Advanced Features
 
 URL: https://help.gitkraken.com/git-integration-for-jira-cloud/gij standard vs advanced features/
-Description: Reference documentation for GIJ Standard vs Advanced Feature matrix in Git Integration for Jira Cloud, for Jira users and developers.
+Description: The Advanced edition of Git Integration for Jira Cloud adds Signals, the Visual Commit Graph, and Priority Support to the features in the Standard edition.
 
 Last updated: March 2026
+
+Git Integration for Jira Cloud is available in Standard and Advanced editions. All Signals features, the Visual Commit Graph, and Priority Support are included only in the Advanced edition.
 
 # Feature availability between versions
 
@@ -135,29 +137,27 @@ For a more detailed breakdown of the Usage limits between the two App Editions, 
 
 ---
 
-## Getting Started
+## Getting Started with Git Integration for Jira Cloud
 
 URL: https://help.gitkraken.com/git-integration-for-jira-cloud/gijc-getting-started/
-Description: Get started with Git Integration for Jira Cloud: the admin setup guide, the user guide and known performance limitations
+Description: Jira admins and Jira users each have a getting started guide for Git Integration for Jira Cloud, alongside the app's known performance limitations.
 
 Last updated: November 2026
 
-Start here to set up Git Integration for Jira Cloud as a Jira admin, or to learn how to view and create Git data in Jira.
+Jira admins set up Git Integration for Jira Cloud with the Admin Getting Started Guide, and Jira users view and create Git data in Jira with the User Guide.
 
 ---
 
-## Admin Getting Started Guide
+## Git Integration for Jira Cloud Admin Getting Started Guide
 
 URL: https://help.gitkraken.com/git-integration-for-jira-cloud/getting-started-guide/
-Description: Essential configuration guide for Jira Admins setting up Git Integration for Jira Cloud
+Description: Before you configure Git Integration for Jira Cloud, see what it shows in Jira issues and check your team's rules on code cloning and project visibility.
 
 Last updated: March 2026
 
 ## Application Overview
 
-Thank you for choosing Git Integration for Jira Cloud (GIJ). This guide provides Jira Admins with essential information for configuring Git Integration for Jira effectively.
-
-GIJ is designed as a "set it and forget it" application. Jira Admins who read each page of this guide can expect to save significant time on configuration. Let's get started.
+Git Integration for Jira Cloud (GIJ) is designed as a "set it and forget it" application: once a Jira Admin configures it, the app shows commits, branches, and pull/merge requests on each Jira issue whose key they include.
 
 ## What to Expect
 
@@ -201,12 +201,14 @@ Use [Project Association Permissions](/git-integration-for-jira-cloud/setting-pr
 
 ---
 
-## Application Operations and Planning
+## Plan Integrations and Indexing in Git Integration for Jira Cloud
 
 URL: https://help.gitkraken.com/git-integration-for-jira-cloud/getting-started-guide-app-operations-and-planning/
-Description: Understanding integration types, indexing behavior, and planning your Git Integration for Jira structure
+Description: Before you create integrations in Git Integration for Jira Cloud, compare Full Featured and Webhook Indexing types and plan how to group your repositories.
 
 Last updated: March 2026
+
+Full Featured and Webhook Indexing integrations in Git Integration for Jira Cloud differ in how they access and index your repositories. Choose a type and plan how to split your repositories across integrations before you create them.
 
 ## Integration Types
 
@@ -229,11 +231,11 @@ See our [Feature Matrix](/git-integration-for-jira-cloud/feature-matrix-of-git-i
 
 ### Plain Git Connections
 
-If you don't use a major Git service (GitHub, GitLab, Azure DevOps, Bitbucket, AWS), GIJ supports plain Git connections to individual repositories. See the Feature Matrix linked above for details on plain Git connection limitations.
+If you don't use a major Git service (GitHub, GitLab, Azure DevOps, Bitbucket, AWS), GIJ supports plain Git connections to individual repositories. See the Feature Matrix for details on plain Git connection limitations.
 
 ## Indexing Behavior
 
-Now that you understand integration types, let's examine how Git Integration for Jira indexes updates from your repositories.
+How Git Integration for Jira Cloud picks up updates from your repositories depends on the integration type.
 
 ### Full Featured Integrations
 
@@ -272,7 +274,7 @@ GIJ only updates Jira issues when it receives webhooks containing Jira issue key
 
 ## Integration Structure Planning
 
-Now that you understand what to expect with GIJ, take time to evaluate how to structure your integrations:
+Take time to evaluate how to structure your Git Integration for Jira Cloud integrations:
 
 1. **Total number of repositories** you want to connect to Jira
     - More connected repositories make management more challenging, especially when using project associations
@@ -298,12 +300,14 @@ Rate limiting can become an issue for large instances with many repositories or 
 
 ---
 
-## Integration Creation and Post Integration Configuration
+## Create and Configure Integrations in Git Integration for Jira Cloud
 
 URL: https://help.gitkraken.com/git-integration-for-jira-cloud/getting-started-guide-integration-creation-post-integration-config/
-Description: Step-by-step guidance for creating integrations and configuring post-integration settings
+Description: Create Git Integration for Jira Cloud integrations one or two at a time with PAT or OAuth, then rename each one and turn on Require User PAT.
 
 Last updated: March 2026
+
+Full Featured integrations in Git Integration for Jira Cloud authenticate with a personal access token (PAT) or OAuth, depending on the Git service. After creating them, edit each integration's display name and turn on the "Require User PAT" setting so new branches and pull/merge requests are attributed to the right user.
 
 ## Integration Creation
 
@@ -318,8 +322,6 @@ We recommend OAuth authentication when available. OAuth allows GIJ to perform ce
 PAT authentication is easier to maintain at an organizational level, especially when using multiple service accounts. Git Service Admins typically have easy access to generate PATs for accounts. For detailed instructions, see [Creating Personal Access Tokens](/git-integration-for-jira-cloud/creating-personal-access-tokens-gij-cloud).
 
 ### Creating Your Integrations
-
-Ready for the fun part? It's time to create your integrations.
 
 For detailed step-by-step instructions by Git service, refer to our [Integration Guides](/git-integration-for-jira-cloud/integration-guide-gij-cloud/). See the [Webhook Indexing Integration Guides](/git-integration-for-jira-cloud/webhook-indexing-integration-gij-cloud/) for instructions on supported Git services.
 
@@ -355,14 +357,14 @@ See [Require Personal Access Tokens](/git-integration-for-jira-cloud/require-per
 
 ---
 
-## Optional Features and Add-on Extensions
+## Optional Features for Git Integration for Jira Cloud
 
 URL: https://help.gitkraken.com/git-integration-for-jira-cloud/getting-started-guide-optional-features/
-Description: Explore optional features and free add-on applications that extend Git Integration for Jira functionality
+Description: Add Jira Automation triggers and CI/CD for Jira build and deployment data to a working Git Integration for Jira Cloud setup.
 
 Last updated: March 2026
 
-Congratulations! You have successfully completed your base GIJ configuration. The following features and free add-on extension applications aren't required for GIJ to operate, but they provide additional value on top of the base functionality. We recommend exploring them.
+After your base Git Integration for Jira Cloud configuration is done, you can add Jira Automation triggers and show build and deployment data with CI/CD for Jira. The app works without either one.
 
 We have created an [End User Guide](/git-integration-for-jira-cloud/End-User-Guide-cloud/) that you can share with your users.
 
@@ -394,14 +396,14 @@ Team Insights for Jira is a free standalone application designed for planning an
 
 ---
 
-## User Guide - GIJ Cloud
+## Git Integration for Jira Cloud User Guide
 
 URL: https://help.gitkraken.com/git-integration-for-jira-cloud/end-user-guide-cloud/
-Description: End user guide for Git Integration for Jira Cloud - learn how to view and create Git data in Jira
+Description: With Git Integration for Jira Cloud, Jira users see commits, branches, and pull requests on their issues and create branches or pull requests from Jira.
 
 Last updated: March 2026
 
-Git Integration for Jira Cloud helps Jira users view commits, branches, pull requests, and repository actions directly from Jira Cloud issues and projects. Use this guide when you need the end-user workflows for linking Git activity to Jira issues, creating branches or pull requests, and managing your personal Git Integration settings.
+Git Integration for Jira Cloud helps Jira users view commits, branches, pull requests, and repository actions directly from Jira Cloud issues and projects. You link Git activity to an issue by including its Jira issue key, create branches or pull requests from the Git Integration panel, and manage your personal settings in **Git Integration: User Settings**.
 
 **Requirements**
 
@@ -411,13 +413,13 @@ Git Integration for Jira Cloud helps Jira users view commits, branches, pull req
 
 ## How Git Integration for Jira Cloud appears in Jira
 
-Thank you for using Git Integration for Jira! This guide explains how Git information displays in Jira through our application.
+In Jira issues, Git information from Git Integration for Jira Cloud appears in the Git Commits tab, the Git Roll Up tab, and the Git Integration panel.
 
 > **Note:** Have an idea for an improvement or want to request a specific feature? Submit a feature request on our [Feature Request Board](https://gitkraken.canny.io/git-integration-for-jira-feedback).
 
 ## How to review Git activity on the Jira issue view
 
-GIJ displays commits, branches, and pull/merge requests associated with a specific Jira issue. To link items to a Jira issue, include the Jira issue key in the commit message, branch name, or pull/merge request title.
+Git Integration for Jira Cloud displays commits, branches, and pull/merge requests associated with a specific Jira issue. To link items to a Jira issue, include the Jira issue key in the commit message, branch name, or pull/merge request title.
 
 See [Linking Git Commits](/git-integration-for-jira-cloud/linking-git-commits-to-jira-issues-gij-cloud/) for more details.
 
@@ -537,14 +539,14 @@ See [Creating Personal Access Tokens](/git-integration-for-jira-cloud/creating-p
 
 ---
 
-## Known Performance Limitations
+## Known Performance Limitations in Git Integration for Jira Cloud
 
 URL: https://help.gitkraken.com/git-integration-for-jira-cloud/known-performance-limitations-gij-cloud/
-Description: Soft limits and performance guidelines for Git Integration for Jira Cloud
+Description: If Git Integration for Jira Cloud indexes slowly, check the soft limits for tags, repositories, branches, pull requests, builds, and repository size.
 
 Last updated: March 2026
 
-Git Integration for Jira Cloud runs on AWS instances and has fewer configuration options compared to a self-hosted Jira/GIJ instance. This document details soft limits beyond which some customers experience performance issues.
+Git Integration for Jira Cloud has soft limits beyond which some customers experience performance issues, such as slow indexing or timeouts when loading development data. The app runs on AWS instances and has fewer configuration options than Git Integration for Jira on a self-hosted Jira instance.
 
 > **Warning:** The thresholds below are guidelines rather than hard limits. In most cases, you can exceed these limits, but depending on severity, this could lead to degraded performance or halted operation. If you experience issues due to exceeding these limits, our support team will suggest alternative configurations, but we cannot guarantee performance or operation when limits are breached.
 
@@ -572,7 +574,7 @@ Git Integration for Jira Cloud runs on AWS instances and has fewer configuration
 
 ## Individual File Size in a Repository
 
-This is a hard limit due to a restriction in an internal component used by Git Integration for Jira. If the file size limit is exceeded, the repository cannot be indexed.
+The 2 GB file size limit is a hard limit due to a restriction in an internal component used by Git Integration for Jira. If the file size limit is exceeded, the repository cannot be indexed.
 
 See [Max Object Error](/git-integration-for-jira-cloud/error-while-reindexing-java-heap-space-object-too-large-rejecting-the-pack-gij-cloud) for further details.
 
@@ -1079,14 +1081,14 @@ Jira administrators can now edit the names of integrations and repositories that
 
 ---
 
-## BigBrassBand Acquisition Info & FAQs
+## BigBrassBand Acquisition FAQs for Git Integration for Jira
 
 URL: https://help.gitkraken.com/git-integration-for-jira-cloud/bigbrassband-acquisition-info-faqs-gij-cloud/
-Description: Information and frequently asked questions about GitKraken's acquisition of BigBrassBand and Git Integration for Jira
+Description: Find out what GitKraken's acquisition of BigBrassBand meant for Git Integration for Jira customers, Marketplace licenses, and Atlassian Solution Partners.
 
 Last updated: March 2026
 
-BigBrassBand has been acquired by [GitKraken](https://www.gitkraken.com), maker of Git collaboration tools for development teams. GitKraken is the world's most popular graphical user interface for Git, helping over 2.5 million developers in 75,000 companies worldwide develop code faster by making Git easier, safer, and more powerful. This acquisition brings together over 6 million Git users worldwide and represents an exciting move for developers and DevOps teams centered around Git.
+BigBrassBand, which developed Git Integration for Jira, has been acquired by [GitKraken](https://www.gitkraken.com), maker of Git collaboration tools for development teams. GitKraken is the world's most popular graphical user interface for Git, helping over 2.5 million developers in 75,000 companies worldwide develop code faster by making Git easier, safer, and more powerful. This acquisition brings together over 6 million Git users worldwide and represents an exciting move for developers and DevOps teams centered around Git.
 
 ## Frequently Asked Questions
 
@@ -1128,14 +1130,14 @@ Questions? Contact us at [support@gitkraken.com](mailto:support@gitkraken.com).
 
 ---
 
-## Deprecation notice (GIJ Cloud)
+## Git Integration for Jira Cloud Deprecation Notice
 
 URL: https://help.gitkraken.com/git-integration-for-jira-cloud/deprecation-notice-gij-cloud/
-Description: Features and functionality being deprecated or removed from Git Integration for Jira Cloud.
+Description: Check which Git Integration for Jira Cloud features are deprecated or removed, with the date and details for each.
 
 Last updated: March 2026
 
-This page lists features and functionality that are deprecated or scheduled for removal from Git Integration for Jira Cloud.
+The following features and functionality of Git Integration for Jira Cloud are deprecated or removed.
 
 | Feature | Date | Details |
 |---------|------|---------|
@@ -1147,10 +1149,10 @@ This page lists features and functionality that are deprecated or scheduled for 
 
 ---
 
-## Git Services Support Page and End-of-Life Policies
+## Git Service Versions Supported by Git Integration for Jira Cloud
 
 URL: https://help.gitkraken.com/git-integration-for-jira-cloud/git-services-support-page-and-end-of-life-policies-gij-cloud/
-Description: End-of-life policies and support information for git services compatible with Git Integration for Jira Cloud.
+Description: Check which git service versions Git Integration for Jira Cloud supports and find the end-of-life policy for each git host.
 
 Last updated: March 2026
 
@@ -1231,14 +1233,14 @@ For more information, see the [Gerrit support page](https://www.gerritcodereview
 
 ---
 
-## Permissions
+## Jira Permissions for Git Integration for Jira Cloud
 
 URL: https://help.gitkraken.com/git-integration-for-jira-cloud/permissions-gij-cloud/
-Description: Permission requirements for viewing commit information and Git data in Jira
+Description: Users need the View Development Tools permission to see Git Integration for Jira Cloud commits, branches, and pull requests on Jira issue pages.
 
 Last updated: March 2026
 
-The Permissions guide explains the Jira permissions required for users and administrators to view Git Integration for Jira Cloud data on Jira issue and project pages. Use this page when Git data is missing from Jira or when you need to confirm which Jira permission grants access to commit and diff information.
+Users and administrators need the **View Development Tools** permission in Jira to see Git Integration for Jira Cloud commits, branches, and pull requests on Jira issue pages. To view code diffs with the default permission scheme, users must also belong to the `developers` group.
 
 | Access need | Required Jira permission or group | Notes |
 | :--- | :--- | :--- |
@@ -1264,14 +1266,14 @@ When setting permissions, keep the following in mind:
 
 ---
 
-## Documentation
+## Git Integration for Jira Cloud Documentation
 
 URL: https://help.gitkraken.com/git-integration-for-jira-cloud/documentation-gij-cloud/
-Description: Complete documentation for Git Integration for Jira Cloud
+Description: Find the Git Integration for Jira Cloud guides for installing the app, setting permissions, and working with Git data on the Jira issue page.
 
 Last updated: March 2026
 
-Git Integration for Jira Cloud documentation explains how Jira administrators and Jira users install the app, connect repositories, and work with Git data inside Jira Cloud. Use this page as the entry point when you need the correct guide for setup, permissions, repository access, or issue-level Git workflows.
+Git Integration for Jira Cloud shows Git data from your repositories in Jira Cloud issues and projects. Jira administrators install the app and connect repositories, and Jira users then work with commits, branches, and pull/merge requests from the Jira issue page.
 
 ---
 
@@ -1298,8 +1300,6 @@ If you are the Git administrator, define a new Git user for this Jira Server/Dat
 
 Git Integration for Jira is available for Jira Server, Jira Data Center, and Cloud. It supports seamless integration with most git hosts and can be configured with ease.
 
-Click a topic in the sidebar or continue to the next article by clicking the next topic link at the bottom of the page.
-
 For permissions requirements, see [App platform and system permissions requirement](/git-integration-for-jira-cloud/permissions-gij-cloud).
 
 > **Note:** Get new product notifications and feature updates for Git Integration for Jira.
@@ -1314,7 +1314,7 @@ Follow the link below for the quick installation guide, or choose topics from th
 
 ## How to choose the Git Integration for Jira Cloud guide you need
 
-Jump to a topic you are interested in by clicking the links below. Learn about administrative requirements, installation, and integration setup, or scroll to the topic you want to view.
+Jump to a topic you are interested in by clicking the links below.
 
 #### [Permissions](/git-integration-for-jira-cloud/permissions-gij-cloud)
 
@@ -1330,12 +1330,14 @@ See git tags support information and how to work with them.
 
 ---
 
-## Installation via Atlassian Marketplace
+## Install Git Integration for Jira Cloud via Atlassian Marketplace
 
 URL: https://help.gitkraken.com/git-integration-for-jira-cloud/installation-via-atlassian-marketplace-gij-cloud/
-Description: How to install Git Integration for Jira Cloud from the Atlassian Marketplace
+Description: Start a 30-day free trial of Git Integration for Jira Cloud from the Atlassian Marketplace, then go to Manage integrations to connect your git repositories.
 
 Last updated: March 2026
+
+Git Integration for Jira Cloud installs from its Atlassian Marketplace page with a 30-day free trial, and the app configures the trial license key automatically.
 
 1.  Go to the [**Git Integration for Jira**](https://marketplace.atlassian.com/apps/4984/git-integration-for-jira?tab=overview&hosting=cloud) app Atlassian Marketplace page.
 
@@ -1363,16 +1365,14 @@ Last updated: March 2026
 
 ---
 
-## Working with SSH keys
+## SSH Keys for Git Integration for Jira Cloud
 
 URL: https://help.gitkraken.com/git-integration-for-jira-cloud/working-with-ssh-keys-gij-cloud/
-Description: How to generate and configure SSH keys for Git Integration for Jira Cloud
+Description: SSH repositories in Git Integration for Jira Cloud need an RSA key pair in PEM format, with the public key on your git host and the private key in Jira.
 
 Last updated: March 2026
 
 SSH keys provide a secure connection with the remote git host. Git Integration for Jira uses one set of keys for accessing all configured repositories.
-
-Follow this guide if you want to use SSH to securely connect to your git repositories.
 
 > **Note:** Features such as branch and pull/merge request creation are only available for repositories/git hosts connected via the Full feature integration (*formerly Auto-connect integration*).
 
@@ -1573,14 +1573,14 @@ If a new SSH key pair is generated for the configured repository, follow these s
 
 ---
 
-## Git URL Ports
+## Git URL Ports for Jira Cloud
 
 URL: https://help.gitkraken.com/git-integration-for-jira-cloud/git-url-ports-gij-cloud/
-Description: Default port configurations for Git URL protocols
+Description: Allow the default Git URL ports (22 for SSH, 9418 for git, 80 for HTTP, and 443 for HTTPS) through your firewall for Git Integration for Jira Cloud.
 
 Last updated: March 2026
 
-If your Git servers are running through a firewall, configure the firewall to allow access using the URL schemes for git repositories. For authentication issues, make sure to check the correct port for the connection.
+If your Git servers are running through a firewall, configure the firewall to allow Git Integration for Jira Cloud to connect using the URL schemes for git repositories. For authentication issues, make sure to check the correct port for the connection.
 
 Below are the default ports for common git URL protocols:
 
@@ -1601,20 +1601,20 @@ Test the git connection and repository URL by doing the following:
 
 3.  Clone the repository (or run `git clone <your_repository_url>`).
 
-Git Integration for Jira will run successfully if the above connection test completes without errors.
+Git Integration for Jira will run successfully if the connection test completes without errors.
 
 For detailed information on whitelisting your Git server, see [Allow list (whitelist) BigBrassBand Cloud](/git-integration-for-jira-cloud/allow-list-whitelist-bigbrassband-cloud-gij-cloud).
 
 ---
 
-## Setting up integrations
+## Setting Up Git Repository Integrations in Jira Cloud
 
 URL: https://help.gitkraken.com/git-integration-for-jira-cloud/setting-up-integrations-gij-cloud/
-Description: How to set up and manage Git repository integrations in Jira Cloud
+Description: Choose between Git service, webhook indexing, and plain Git integrations to connect your repositories to Git Integration for Jira Cloud.
 
 Last updated: March 2026
 
-Set up repositories and manage them in the Git Integration app configuration in Jira.
+Set up repositories and manage them in the Git Integration for Jira Cloud app configuration.
 
 ![](/wp-content/uploads/gij-gitcloud-managed-ui-integrations-page-2025.png)
 
@@ -1768,14 +1768,14 @@ The rest of the features can also be accessed on the left sidebar of the Manage 
 
 ---
 
-## Using the Git service integration wizard
+## Using the Git Service Integration Wizard in Jira Cloud
 
 URL: https://help.gitkraken.com/git-integration-for-jira-cloud/using-the-git-service-integration-wizard-gij-cloud/
-Description: How to use the Git service integration wizard to connect repositories
+Description: Connect multiple repositories from one git host to Git Integration for Jira Cloud with the Git service integration wizard.
 
 Last updated: March 2026
 
-The Git service integration (formerly full feature integration panel) contains special integration for specific git hosts, supports multiple connected repositories, and automates git integration.
+The Git service integration (formerly full feature integration panel) in Git Integration for Jira Cloud contains special integration for specific git hosts, supports multiple connected repositories, and automates git integration.
 
 > **Tip:** We highly recommend this feature for multiple repository configuration.
 
@@ -1807,10 +1807,10 @@ For more detailed information on specific integration steps for supported git ho
 
 ---
 
-## Using the Single git integration wizard
+## Using the Single Git Integration Wizard in Jira Cloud
 
 URL: https://help.gitkraken.com/git-integration-for-jira-cloud/using-the-single-git-integration-wizard-gij-cloud/
-Description: How to connect single git repositories using the integration wizard
+Description: The single git integration wizard in Git Integration for Jira Cloud connects one repository by its clone URL, with HTTPS credentials or an SSH private key.
 
 Last updated: March 2026
 
@@ -1868,14 +1868,14 @@ After completing the setup, the wizard indexes the git repository to build chang
 
 ---
 
-## Using the Webhook indexing integration wizard
+## Using the Webhook Indexing Integration Wizard in Jira Cloud
 
 URL: https://help.gitkraken.com/git-integration-for-jira-cloud/using-the-webhooks-indexing-integration-wizard-gij-cloud/
-Description: How to use the Webhook indexing integration wizard for Git Integration for Jira Cloud.
+Description: Copy the Webhook URL and Secret key from the Webhook indexing integration wizard in Git Integration for Jira Cloud into a webhook on your git host.
 
 Last updated: March 2026
 
-Webhook indexing integration enables git servers behind firewalls to send data to Jira. This integration type has limited features, including no branch or pull/merge request creation from Jira.
+Webhook indexing integration in Git Integration for Jira Cloud enables git servers behind firewalls to send data to Jira. This integration type has limited features, including no branch or pull/merge request creation from Jira.
 
 > **Note:** Supported git host services: GitHub, GitLab, Microsoft, and Gerrit.
 
@@ -1918,14 +1918,14 @@ For detailed information, see [Webhook indexing integration guide](/git-integrat
 
 ---
 
-## Nested repository
+## Nested Repositories in Git Integration for Jira Cloud
 
 URL: https://help.gitkraken.com/git-integration-for-jira-cloud/nested-repository-gij-cloud/
-Description: Understanding and configuring nested repositories in Git Integration for Jira Cloud
+Description: Connect a nested repository to Git Integration for Jira Cloud on its own or through an integration, and check the access each Git host needs for submodules.
 
 Last updated: March 2026
 
-A nested repository is a Git repository that exists inside the working directory of another Git repository. In other words, it's a repository within a repository. Each nested repository functions independently, with its own commit history, branches, and remote configurations.
+A nested repository is a Git repository that exists inside the working directory of another Git repository. Each nested repository functions independently, with its own commit history, branches, and remote configurations. Git Integration for Jira Cloud can connect a nested repository on its own, like a plain Git repository, or as part of an integration that contains nested repositories.
 
 * * *
 
@@ -2088,20 +2088,18 @@ To view the nested repository settings, go to the Manage repositories page and n
 
 ---
 
-## Self-signed HTTPS integration
+## Self-Signed HTTPS Integration with Jira Cloud
 
 URL: https://help.gitkraken.com/git-integration-for-jira-cloud/self-signed-https-integration-gij-cloud/
-Description: How to integrate repositories using self-signed HTTPS certificates
+Description: Connect privately hosted HTTPS Git repositories with self-signed certificates to Git Integration for Jira Cloud by disabling sslVerify per repository.
 
 Last updated: March 2026
 
-Self-signed certificates are common in HTTPS Git repositories that are hosted privately. Even for an administrator, setting the HTTP `sslVerify` option to connect to this repository can be challenging.
+Git Integration for Jira Cloud can connect privately hosted HTTPS Git repositories that use self-signed certificates. Setting the HTTP `sslVerify` option to connect to these repositories can be challenging, even for an administrator.
 
 > **Tip:** Jira administrators can now disable `sslVerify` for specific repositories from within Jira.
 
 This feature is available in the **Connect to Git Repository** wizard and the **Full feature integration** panel for GitHub and GitLab.
-
-Continue to the next topic for further information on setup and integration.
 
 * * *
 
@@ -2111,16 +2109,16 @@ Continue to the next topic for further information on setup and integration.
 
 ---
 
-## Automatically connect to HTTPS git repositories with self-signed SSL certificates or other SSL issues
+## Automatically Connect Self-Signed HTTPS Git Repositories to Jira Cloud
 
 URL: https://help.gitkraken.com/git-integration-for-jira-cloud/automatically-connect-to-https-git-repositories-with-self-signed-ssl-certificates-or-other-ssl-issues-gij-cloud/
-Description: How to set up integrations with self-signed SSL certificates using automatic connection
+Description: When an HTTPS Git server's SSL certificate is self-signed or expired, Git Integration for Jira Cloud can ignore certificate errors and connect its repositories.
 
 Last updated: March 2026
 
 <b style='background-color:#EAE5FE; padding:1px 5px; color:#412C92; border-radius:3px; margin: 0 5px; font-size: small;'>GITHUB ENTERPRISE** <b style='background-color:#FFE3B2; padding:1px 5px; color:#A35F00; border-radius:3px; margin: 0 5px; font-size: small;'>GITLAB CE/EE**
 
-Perform full feature integration with HTTPS git repositories that have self-signed SSL certificates or other SSL issues.
+Perform full feature integration in Git Integration for Jira Cloud with HTTPS git repositories that have self-signed SSL certificates or other SSL issues.
 
 For this guide, we use GitLab Server as an example:
 
@@ -2155,16 +2153,16 @@ This integration appears in the Manage integrations list. Go to ![](/wp-content/
 
 ---
 
-## Manually connect to HTTPS git repositories with self-signed SSL certificates or other SSL issues
+## Manually Connect HTTPS Git Repositories with SSL Issues to Jira Cloud
 
 URL: https://help.gitkraken.com/git-integration-for-jira-cloud/manually-connect-to-https-git-repositories-with-self-signed-ssl-certificates-or-other-ssl-issues-gij-cloud/
-Description: How to manually set up git repository connections with self-signed SSL certificates
+Description: If a self-signed certificate blocks a private HTTPS git repository, add it to Git Integration for Jira Cloud and ignore the certificate errors.
 
 Last updated: March 2026
 
 <b style='background-color:#EAE5FE; padding:1px 5px; color:#412C92; border-radius:3px; margin: 0 5px; font-size: small;'>GITHUB ENTERPRISE** <b style='background-color:#FFE3B2; padding:1px 5px; color:#A35F00; border-radius:3px; margin: 0 5px; font-size: small;'>GITLAB CE/EE**
 
-When connecting to a private HTTPS git repository, a custom (self-signed) certificate may cause problems. Follow these steps to work around this issue:
+When connecting Git Integration for Jira Cloud to a private HTTPS git repository, a custom (self-signed) certificate may cause problems. Follow these steps to work around this issue:
 
 1.  Configure the repository to disable verification of the SSL certificate:
 
@@ -2209,10 +2207,10 @@ For related topics on connecting repositories from other git hosts, see [Integra
 
 ---
 
-## Managing integration or repository configuration
+## Managing Integration or Repository Configuration in Jira Cloud
 
 URL: https://help.gitkraken.com/git-integration-for-jira-cloud/managing-integration-or-repository-configuration-gij-cloud/
-Description: How to manage Git integrations and repositories in Jira Cloud
+Description: The Manage integrations and Manage repositories pages in Git Integration for Jira Cloud show each connection's index status, features, and actions.
 
 Last updated: March 2026
 
@@ -2281,7 +2279,7 @@ For more information, see [Managing integrations via Actions](/git-integration-f
 
 ## Introduction to Action Commands
 
-Manage connected integrations or repositories using the  **Actions** commands on the git configuration page. To learn more about these functions, proceed to the next page.
+Manage connected integrations or repositories using the  **Actions** commands on the git configuration page.
 
 ![](/wp-content/uploads/gij-gitcloud-managed-ui-manage-integrations-actions-sel-2025.png)
 
@@ -2296,11 +2294,11 @@ Manage connected integrations or repositories using the  **Actions** commands on
 ## Managing integrations via Actions (Jira Cloud)
 
 URL: https://help.gitkraken.com/git-integration-for-jira-cloud/managing-integrations-via-actions-jira-cloud-gij-cloud/
-Description: How to use Actions to manage Git integrations and repositories
+Description: Use the Actions menu in Git Integration for Jira Cloud to reindex, edit, disable, or view the logs of a connected integration or repository.
 
 Last updated: March 2026
 
-After integrating your repository or git host service, you can perform a set of Actions by clicking the Gear icon under the **Actions** column on the integration/repository configuration list.
+After integrating your repository or git host service with Git Integration for Jira Cloud, you can perform a set of Actions by clicking the Gear icon under the **Actions** column on the integration/repository configuration list.
 
 ## Action Commands (Integration)
 
@@ -2377,14 +2375,14 @@ Group action becomes available when selecting multiple integrations and reposito
 
 ---
 
-## Edit integration settings
+## Edit Integration Settings in Git Integration for Jira Cloud
 
 URL: https://help.gitkraken.com/git-integration-for-jira-cloud/edit-integration-gij-cloud/
-Description: How to configure integration connection and feature settings
+Description: Change an integration's connection settings, feature settings, and chosen repositories in Git Integration for Jira Cloud.
 
 Last updated: March 2026
 
-On the Manage integrations page, click  Actions ➜ **Edit integration** for the selected integration to open its configuration page.
+On the Manage integrations page of Git Integration for Jira Cloud, click  Actions ➜ **Edit integration** for the selected integration to open its configuration page.
 
 ![](/wp-content/uploads/gij-gitcloud-manage-integration-actions-edit-cfg-2025.png)
 
@@ -2472,16 +2470,16 @@ Click **Save** to save the changes and apply the integration settings.
 
 ---
 
-## Edit repository settings
+## Edit Repository Settings in Git Integration for Jira Cloud
 
 URL: https://help.gitkraken.com/git-integration-for-jira-cloud/edit-repository-gij-cloud/
-Description: How to configure repository connection and feature settings
+Description: Update a repository's password, token, or SSH key in Git Integration for Jira Cloud, and set its main branch, tags, Smart Commits, and project permissions.
 
 Last updated: March 2026
 
 <b style='background-color:#DEE0E5; padding:1px 5px; color:#44516C; border-radius:3px; margin: 0 5px; font-size: small;'>HOSTED** <b style='background-color:#DEEAFE; padding:1px 5px; color:#0C42A3; border-radius:3px; margin: 0 5px; font-size: small;'>EXTERNAL**
 
-On the Manage repositories page, click ![](/wp-content/uploads/actions-icon.png) Actions ➜ **Edit repository** for the selected repository to open its repository configuration page where you can change connection settings.
+On the Manage repositories page in Git Integration for Jira Cloud, click ![](/wp-content/uploads/actions-icon.png) Actions ➜ **Edit repository** for the selected repository to open its repository configuration page where you can change connection settings.
 
 ![](/wp-content/uploads/gij-gitcloud-edit-repo-cfg-single-repo-2025.png)
 
@@ -2557,14 +2555,14 @@ Click **Cancel** to return to the manage git configuration page and discard the 
 
 ---
 
-## Edit nested repository settings
+## Edit Nested Repository Settings in Git Integration for Jira Cloud
 
 URL: https://help.gitkraken.com/git-integration-for-jira-cloud/edit-nested-repository-settings-gij-cloud/
-Description: How to modify nested repository configuration settings
+Description: Nested repository settings in Git Integration for Jira Cloud cover the display name, origin, credentials, main branch, tags, and Smart Commits.
 
 Last updated: March 2026
 
-Modify nested repository settings via the Manage repositories page.
+Modify nested repository settings in Git Integration for Jira Cloud via the Manage repositories page.
 
 1.  Go to the **Manage repositories** configuration page and navigate to the nested repository to manage. Click   Action ➜ **Edit repository**.
 
@@ -2639,14 +2637,14 @@ EXTERNAL |
 
 ---
 
-## SSL verify
+## SSL Verify in Git Integration for Jira Cloud
 
 URL: https://help.gitkraken.com/git-integration-for-jira-cloud/ssl-verify-gij-cloud/
-Description: How to configure SSL verification for Git integrations
+Description: SSL Verify in Git Integration for Jira Cloud is enabled by default and can be turned off for a private git server with a custom SSL certificate.
 
 Last updated: March 2026
 
-Access this feature at the following locations on the Manage Git repositories page:
+The **SSL Verify** setting in Git Integration for Jira Cloud controls whether the app verifies SSL certificates when it connects to a git server. Access this setting at the following locations on the Manage Git repositories page:
 
 <ul style='line-height:2;'>
     <li>
@@ -2709,16 +2707,16 @@ The **SSL Verify** option is set to `Enabled` by default. If set to `Disabled`, 
 
 ---
 
-## View repository indexing logs
+## View Repository Indexing Logs in Git Integration for Jira Cloud
 
 URL: https://help.gitkraken.com/git-integration-for-jira-cloud/view-repository-indexing-logs-gij-cloud/
-Description: How to view and download repository indexing logs
+Description: Git Integration for Jira Cloud shows part of a repository's indexing log in a dialog, and you can download the full log to send to support.
 
 Last updated: March 2026
 
 ![](/wp-content/uploads/gij-gitcloud-actions-view-logs-2025.png)
 
-Access the repository indexing logs via ![](/wp-content/uploads/actions-icon.png) Actions ➜ **View log**. The Integration indexing log dialog appears.
+Access the repository indexing logs in Git Integration for Jira Cloud via ![](/wp-content/uploads/actions-icon.png) Actions ➜ **View log**. The Integration indexing log dialog appears.
 
 ![](/wp-content/uploads/gij-gitcloud-actions-view-logs-dialog-2025.png)
 
@@ -2756,10 +2754,10 @@ If you encounter issues, send this log to [gijsupport@gitkraken.com](mailto:gijs
 
 ---
 
-## Disconnecting integrations or repositories
+## Disconnecting Integrations or Repositories from Jira Cloud
 
 URL: https://help.gitkraken.com/git-integration-for-jira-cloud/removing-integration-or-repository-configuration-gij-cloud/
-Description: How to disconnect and remove integrations or repositories from Git Integration for Jira Cloud
+Description: When an integration or repository is no longer needed or is broken, disconnect it from the Manage integrations list in Git Integration for Jira Cloud.
 
 Last updated: March 2026
 
@@ -2825,14 +2823,14 @@ Go to the **Manage integrations** configuration page and choose a plain git inte
 
 ---
 
-## Associating project permissions
+## Associating Project Permissions in Git Integration for Jira Cloud
 
 URL: https://help.gitkraken.com/git-integration-for-jira-cloud/associating-project-permissions-gij-cloud/
-Description: How to configure project-level permissions for Git integrations and repositories
+Description: Restrict which users see development information by associating Git Integration for Jira Cloud integrations and repositories with specific Jira projects.
 
 Last updated: March 2026
 
-Integrations and repositories can be associated with one or more Jira projects to restrict which users can view development information. All newly-connected repositories or integrations are associated with all Jira projects by default.
+In Git Integration for Jira Cloud, integrations and repositories can be associated with one or more Jira projects to restrict which users can view development information. All newly-connected repositories or integrations are associated with all Jira projects by default.
 
 This feature is displayed in the following locations:
 
@@ -2963,10 +2961,10 @@ Watch the video below to learn about different settings for each project permiss
 
 ---
 
-## General settings for administrators
+## Access General Settings in Git Integration for Jira Cloud
 
 URL: https://help.gitkraken.com/git-integration-for-jira-cloud/general-settings-for-administrators-gij-cloud/
-Description: Overview of general settings configuration for Jira administrators using Git Integration for Jira Cloud.
+Description: Only Jira administrators can open the General settings page of Git Integration for Jira Cloud, which holds the app's performance and feature options.
 
 Last updated: March 2026
 
@@ -2998,16 +2996,16 @@ For detailed information about available settings, see [General settings](/git-i
 
 ---
 
-## Web linking
+## Web Linking in Git Integration for Jira Cloud
 
 URL: https://help.gitkraken.com/git-integration-for-jira-cloud/web-linking-gij-cloud/
-Description: Configuring web links to your git hosting provider in Git Integration for Jira Cloud
+Description: For single git repository integrations, set up web links in Git Integration for Jira Cloud so commits in the Git Commits tab link to your git host.
 
 Last updated: March 2026
 
 <b style='background-color:#FFF1B6; padding:1px 5px; color:#172A4C; border-radius:3px; margin: 0 5px; font-size: small;'>OPTIONAL**
 
-The web linking feature adds links to your git hosting provider directly into the **Git Commits** tab. Configure web linking options while editing **repository settings** (![](/wp-content/uploads/actions-icon.png) _Actions ➜ Edit integration_ \| ![](/wp-content/uploads/actions-icon.png) _Actions_ ➜ _Edit repository_) so that commits can include links to the git host pages.
+The web linking feature in Git Integration for Jira Cloud adds links to your git hosting provider directly into the **Git Commits** tab. Configure web linking options while editing **repository settings** (![](/wp-content/uploads/actions-icon.png) _Actions ➜ Edit integration_ \| ![](/wp-content/uploads/actions-icon.png) _Actions_ ➜ _Edit repository_) so that commits can include links to the git host pages.
 
 > **Note:** Git Integration for Jira Cloud automatically configures web links for most git hosts via Git service integration panel.
 
@@ -3084,14 +3082,14 @@ Web Linking section when editing repository settings.*
 
 ---
 
-## Linking git commits to Jira issues
+## Linking Git Commits to Jira Cloud Issues
 
 URL: https://help.gitkraken.com/git-integration-for-jira-cloud/linking-git-commits-to-jira-issues-gij-cloud/
-Description: How to link Git commits, branches, and pull requests to Jira issues
+Description: Link Git commits, branches, and pull requests to Jira issues with Git Integration for Jira Cloud by adding the issue key, or associate commits manually.
 
 Last updated: March 2026
 
-Link your git commits to Jira issues by including the issue key in the commit message.
+With Git Integration for Jira Cloud, link your git commits to Jira issues by including the issue key in the commit message.
 
 * * *
 
@@ -3228,14 +3226,14 @@ Include the Jira issue key in the pull request title or description when you cre
 
 ---
 
-## Smart commits
+## Smart Commits with Git Integration for Jira Cloud
 
 URL: https://help.gitkraken.com/git-integration-for-jira-cloud/smart-commits-gij-cloud/
-Description: Use Smart commits to perform actions on Jira issues directly from Git commit messages
+Description: Smart Commits in Git Integration for Jira Cloud let you comment, log time, transition, assign, or label Jira issues from a Git commit message.
 
 Last updated: March 2026
 
-Smart commits allow your team to perform actions on Jira issues from a single commit. Users can enter the issue key and the desired action such as time tracking or closing an issue.
+Smart commits in Git Integration for Jira Cloud allow your team to perform actions on Jira issues from a single commit. Users can enter the issue key and the desired action such as time tracking or closing an issue.
 
 * * *
 
@@ -3663,14 +3661,14 @@ _The above example moves the stage of the Jira issue to CLOSED._
 
 ---
 
-## Repository browser
+## Repository Browser in Git Integration for Jira Cloud
 
 URL: https://help.gitkraken.com/git-integration-for-jira-cloud/repository-browser-gij-cloud/
-Description: View and browse Git repositories in Jira Cloud using the Repository browser
+Description: The Repository Browser in Git Integration for Jira Cloud lists your connected repositories and lets you browse their commits and compare branches or tags.
 
 Last updated: March 2026
 
-The **Repository Browser** allows users to view git repositories of configured projects via the **Git** menu on the Jira dashboard.
+The **Repository Browser** in Git Integration for Jira Cloud allows users to view git repositories of configured projects from the **Apps** menu in Jira.
 
 * * *
 
@@ -3708,7 +3706,7 @@ On any Jira Cloud page, go to Side Menu ➜ Apps ➜ **Git Integration for Jira*
 - The list table displays git repositories, recent issues updated by users, and the last commits made.
 - Click **Manage integrations** at the top right of the screen to open the git integration configuration page.
 - Use the search bar to find repositories that contain the specified name.
-- Click a git repository name to browse its contents. See [Repository view](#repository-view---viewing-list-of-commits) below.
+- Click a git repository name to browse its contents. See [Repository view](#repository-view---viewing-list-of-commits).
 - Click the GitKraken icon under the Actions column to view the selected repository in the GitKraken git client app.
 - Use the page navigation at the bottom right of the list to display the next page.
 - Click **User Settings** to access the [User settings](/git-integration-for-jira-cloud/user-settings-gij-cloud) page for setting up connected apps, default repositories, default branches, and personal access tokens configuration.
@@ -3783,14 +3781,14 @@ On the **Issues** page, clicking the **View in issue navigator** label opens the
 
 ---
 
-## Viewing commit code diffs
+## Viewing Commit Code Diffs in Git Integration for Jira Cloud
 
 URL: https://help.gitkraken.com/git-integration-for-jira-cloud/viewing-commit-code-diffs-gij-cloud/
-Description: How to view commit code differences in Git Integration for Jira Cloud
+Description: Open the commit code diff dialog in Git Integration for Jira Cloud from the Repository browser, a project's Git Commits page, or the Git tabs of a Jira issue.
 
 Last updated: March 2026
 
-Access the commit code diff dialog from the following locations:
+The commit code diff dialog in Git Integration for Jira Cloud shows the code changes in a commit. Access the dialog from the following locations:
 
 *   View a commit on the **Repository Browser** Commits tab via GitKraken integration.
 
@@ -3816,14 +3814,14 @@ Each click on the **# lines hidden** label expands up to 20 lines of code in tha
 
 ---
 
-## Git User Identity
+## Git User Identity in Git Integration for Jira Cloud
 
 URL: https://help.gitkraken.com/git-integration-for-jira-cloud/git-user-identity-gij-cloud/
-Description: How Git user identity is configured and displayed in Jira
+Description: Set your git user name and email so Git Integration for Jira Cloud can match your commits to your Jira profile and avatar.
 
 Last updated: March 2026
 
-A git user can identify themselves on their local computer using the following commands:
+Git Integration for Jira Cloud matches the email address in each commit to a Jira user, and shows that user's Jira profile link and avatar when it finds one. A git user can identify themselves on their local computer using the following commands:
 
 ```bash
 $ git config --global user.name "John Doe"
@@ -3859,14 +3857,14 @@ Hosting services (like GitHub and Bitbucket, for example) try to match this data
 
 ---
 
-## Jira user information card
+## Jira User Information Card in Git Integration for Jira Cloud
 
 URL: https://help.gitkraken.com/git-integration-for-jira-cloud/jira-user-information-card-gij-cloud/
-Description: How to view user information cards in Git Integration for Jira Cloud
+Description: Hover over a user's name on a Jira issue to see their Git Integration for Jira Cloud user card, with email, time zone, avatar, and reported issues.
 
 Last updated: March 2026
 
-The Jira user card is available on the following screens:
+The Jira user card in Git Integration for Jira Cloud shows details such as a user's email, time zone, and avatar. The card is available on the following screens:
 
 *   Jira issue → Developer panel (_Assignee / Reporter_)
 
@@ -3886,14 +3884,14 @@ Click **View profile** to view this user's profile.
 
 ---
 
-## Jira issue page
+## Git Integration for Jira Cloud on the Jira Issue Page
 
 URL: https://help.gitkraken.com/git-integration-for-jira-cloud/jira-issue-page-gij-cloud/
-Description: Git development information displayed on the Jira issue page
+Description: Git Integration for Jira Cloud adds Git Commits and Git Roll Up tabs and a panel for branches, pull requests, and Git tags to each Jira issue page.
 
 Last updated: March 2026
 
-If the Git Integration for Jira app is configured and licensed successfully, new tabs and panels are added to each Jira issue.
+If the Git Integration for Jira Cloud app is configured and licensed successfully, new tabs and panels are added to each Jira issue.
 
 * * *
 
@@ -4164,14 +4162,14 @@ A 'next-gen' project can be created in the Projects screen:
 
 ---
 
-## Jira project page
+## Git Commits on the Jira Cloud Project Page
 
 URL: https://help.gitkraken.com/git-integration-for-jira-cloud/jira-project-page-gij-cloud/
-Description: How to view Git commits on the Jira project page
+Description: View the commit history of a whole Jira project, with code diffs and linked issues, on the Git Commits tab that Git Integration for Jira Cloud adds.
 
 Last updated: March 2026
 
-The Project page allows you to manage project-related options.
+Git Integration for Jira Cloud adds a Git Commits tab to the Jira project page.
 
 You can view the history of commits within the entire project scope. Select a project, then click the Git Commits tab. The format of commits is similar to that on the issue page.
 
@@ -4195,10 +4193,10 @@ You can view the history of commits within the entire project scope. Select a pr
 
 ---
 
-## Reindexing
+## Reindexing in Git Integration for Jira Cloud
 
 URL: https://help.gitkraken.com/git-integration-for-jira-cloud/reindexing-gij-cloud/
-Description: How to manually reindex repositories in Git Integration for Jira Cloud
+Description: When synchronization needs a manual start, reindex selected integrations or one repository from the Actions menu in Git Integration for Jira Cloud.
 
 Last updated: March 2026
 
@@ -4208,7 +4206,7 @@ Last updated: March 2026
 
 ## Getting Started
 
-Synchronization between the repository and app starts automatically. However, reindexing may be required to manually start the synchronization process.
+Synchronization between the repository and Git Integration for Jira Cloud starts automatically. However, reindexing may be required to manually start the synchronization process.
 
 There are two ways to do this:
 
@@ -4248,14 +4246,14 @@ The indexer shows an error message on the Jira issue ➜ Git Commits tab if inde
 
 ---
 
-## Indexing triggers (formerly Webhooks)
+## Indexing Triggers (formerly Webhooks) in Jira Cloud
 
 URL: https://help.gitkraken.com/git-integration-for-jira-cloud/indexing-triggers-formerly-webhooks-gij-cloud/
-Description: How to configure indexing triggers for faster repository updates in Git Integration for Jira Cloud.
+Description: Turn on indexing triggers in Git Integration for Jira Cloud and add the Webhook URL to your git host so repositories reindex as soon as git data changes.
 
 Last updated: March 2026
 
-Indexing triggers enable immediate reindexing of your repositories from remote systems. When your git data changes, triggers send near real-time data to Jira, eliminating the wait for the regular 5-minute polling interval.
+Indexing triggers (formerly webhooks) in Git Integration for Jira Cloud enable immediate reindexing of your repositories from remote systems. When your git data changes, triggers send near real-time data to Jira, eliminating the wait for the regular 5-minute polling interval.
 
 Most git providers also support account-level or organization-level webhooks. For details, see [About GitLab Webhooks](https://gitlab.com/gitlab-org/gitlab-ce/blob/master/doc/web_hooks/web_hooks.md).
 
@@ -4302,14 +4300,14 @@ The **Secret Key** is a secure, randomly-generated alphanumeric string created w
 
 ---
 
-## App Support
+## Git Integration for Jira Cloud App Support
 
 URL: https://help.gitkraken.com/git-integration-for-jira-cloud/app-support-gij-cloud/
 Description: Get help with Git Integration for Jira Cloud including installation, migration, and troubleshooting.
 
 Last updated: March 2026
 
-We are committed to providing efficient and reliable support. This page contains helpful tips to get started.
+Git Integration for Jira Cloud needs no changes to your Git server, and a Jira administrator installs it from Atlassian Marketplace in the browser. The app supports the desktop browsers that Atlassian supports for Jira Cloud.
 
 * * *
 
@@ -4374,14 +4372,14 @@ With the release of the Edge browser in 2015, IE has not received major updates.
 
 ---
 
-## Localization support
+## Localization Support in Git Integration for Jira Cloud
 
 URL: https://help.gitkraken.com/git-integration-for-jira-cloud/localization-support-gij-cloud/
-Description: Supported languages for Git Integration for Jira Cloud
+Description: Git Integration for Jira Cloud is available in German, Polish, French, Russian, Japanese, Chinese, and Spanish, which you choose in your account preferences.
 
 Last updated: March 2026
 
-Unicode characters are supported and displayed properly.
+Git Integration for Jira Cloud displays Unicode characters properly and is available in 7 languages, which you select under **Language & Region** in your account preferences.
 
 The following languages are available for Git Integration for Jira:
 
@@ -4413,12 +4411,14 @@ To switch to another language:
 
 ---
 
-## Glossary of terms
+## Git Integration for Jira Cloud Glossary
 
 URL: https://help.gitkraken.com/git-integration-for-jira-cloud/glossary-of-terms-gij-cloud/
-Description: Definitions of common terms used in Git Integration for Jira documentation
+Description: The Git Integration for Jira Cloud glossary defines the Git and Jira terms its documentation uses, such as branch, merge, issue key, and remote repository.
 
 Last updated: March 2026
+
+The Git Integration for Jira Cloud documentation uses the following Git and Jira terms.
 
 ### Git
 
@@ -4466,10 +4466,10 @@ This database stores information about all commits (comment, author, etc.) as we
 
 ---
 
-## Licensing notice
+## Git Integration for Jira Cloud Licensing Notice
 
 URL: https://help.gitkraken.com/git-integration-for-jira-cloud/licensing-notice-gij-cloud/
-Description: License information for Git Integration for Jira Cloud
+Description: Read the license that covers the Atlassian Pty Ltd code included in Git Integration for Jira Cloud.
 
 Last updated: March 2026
 
@@ -4498,14 +4498,14 @@ THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS" AND 
 
 ---
 
-## Administration
+## Git Integration for Jira Cloud Administration
 
 URL: https://help.gitkraken.com/git-integration-for-jira-cloud/administration-gij-cloud/
-Description: Administration resources for Git Integration for Jira Cloud including manager permissions, trusted users, and general settings.
+Description: Git Integration for Jira Cloud admin pages cover manager permissions, the Trusted role, General Settings, and GitLab server setup for incoming API calls.
 
 Last updated: March 2026
 
-The Administration hub collects the Git Integration for Jira Cloud pages Jira administrators use to delegate access, manage app-wide settings, and handle trusted-user administration. Use this page when you need to decide which admin guide applies to permissions, settings, or GitLab server API behavior.
+The Administration hub collects the Git Integration for Jira Cloud pages Jira administrators use to delegate access, manage app-wide settings, and handle trusted-user administration.
 
 | Administrative task | Use this page | When it applies |
 | :--- | :--- | :--- |
@@ -4534,7 +4534,7 @@ Configure your GitLab server to respond to incoming network API calls and provid
 
 ---
 
-## General Settings
+## General Settings in Git Integration for Jira Cloud
 
 URL: https://help.gitkraken.com/git-integration-for-jira-cloud/general-settings-gij-cloud/
 Description: Configure Git Integration for Jira Cloud general settings including development panel options, branch naming, and integration features.
@@ -4543,7 +4543,7 @@ Last updated: March 2026
 
 > **Warning:** The General Settings page is only accessible to Jira Administrators.
 
-The General Settings page lets Jira administrators control which Git Integration for Jira Cloud features appear in Jira and how some app-wide behaviors work. Use this page when you need to enable or disable issue tabs, repository browser features, beta functionality, branch naming rules, or connected-app visibility.
+The General Settings page lets Jira administrators control which Git Integration for Jira Cloud features appear in Jira and how some app-wide behaviors work. The settings include issue tabs, repository browser features, beta functionality, branch naming rules, and connected-app visibility.
 
 | Settings area | Use it to control | Typical reason to review it |
 | :--- | :--- | :--- |
@@ -4576,7 +4576,7 @@ Click **Update** to apply your changes.
 >
 > This setting is turned off by default in [**Dev Info for Jira Cloud**](https://marketplace.atlassian.com/apps/1219270/dev-info-for-jira?hosting=cloud&tab=overview) app.
 
-This toggle provides early access to upcoming features. Enable it to use new beta features and display them in General settings. Disable it to hide beta features.
+The beta features toggle provides early access to upcoming features. Enable it to use new beta features and display them in General settings. Disable it to hide beta features.
 
 > **Tip:** Share feedback and ideas to help us improve current beta features. We appreciate your suggestions. If you encounter bugs or performance issues, contact us through [GIJ Cloud Support](https://help.gitkraken.com/git-integration-for-jira-cloud/gij-cloud-contact-support/).
 
@@ -4661,7 +4661,7 @@ For introductory information on this feature, see [Jira git issue development pa
 
 ## Git Integration Options
 
-These settings take effect at the integration level for projects with connected GitLab/GitHub git hosts. Each setting is _enabled_ by default.
+The Git Integration Options settings take effect at the integration level for projects with connected GitLab/GitHub git hosts. Each setting is _enabled_ by default.
 
 ### Enable create and delete branch
 
@@ -4848,14 +4848,14 @@ Click **Update** to apply your configuration changes.
 
 ---
 
-## Setup GitLab Server to respond to incoming network API calls
+## Set Up GitLab Server for Incoming API Calls from Jira Cloud
 
 URL: https://help.gitkraken.com/git-integration-for-jira-cloud/setup-gitlab-server-to-respond-to-incoming-network-api-calls-gij-cloud/
-Description: Security and access guide for Setup GitLab Server to respond to incoming network API calls in Git Integration for Jira Cloud for GitLab, for Jira Cloud users.
+Description: Before you add a GitLab server to Git Integration for Jira Cloud, set its external_url so GitLab displays correct repository clone links.
 
 Last updated: March 2026
 
-In order for GitLab to display correct repository clone links to your users, it needs to know the URL under which it is reached by your users (e.g. `http://gitlab.example.com`)
+GitLab needs to know the URL your users reach it at (for example, `http://gitlab.example.com`) to display correct repository clone links. Set this URL as `external_url` on your GitLab server, and then add its repositories to Git Integration for Jira Cloud.
 
 To reconfigure:
 
@@ -4890,14 +4890,14 @@ You should be able to add the GitLab repositories via Git Integration for Jira a
 
 ---
 
-## Integration Guide
+## Connect Your Git Host to Git Integration for Jira Cloud
 
 URL: https://help.gitkraken.com/git-integration-for-jira-cloud/integration-guide-gij-cloud/
-Description: Guide to connecting Git repositories with Jira Cloud using Git Integration for Jira
+Description: When you connect git repositories to Git Integration for Jira Cloud, pick the setup guide for your git host or for a single Plain Git repository.
 
 Last updated: March 2026
 
-The Integration Guide helps Jira administrators choose the right setup document for each supported git host in Git Integration for Jira Cloud. Use this page when you need the correct host-specific guide for GitHub, GitLab, Azure DevOps, Bitbucket, AWS CodeCommit, or a Plain Git repository.
+Jira administrators connect git repositories to Git Integration for Jira Cloud by following the setup guide for their git host, such as GitHub, GitLab, Azure DevOps, Bitbucket, or AWS CodeCommit, or the guide for a single Plain Git repository.
 
 ---
 
@@ -4916,14 +4916,14 @@ Select the git host that matches the repository platform you want to connect. If
 
 ---
 
-## Introduction to Git integration
+## Introduction to Git Integration for Jira Cloud
 
 URL: https://help.gitkraken.com/git-integration-for-jira-cloud/introduction-to-git-integration-gij-cloud/
-Description: Learn how to integrate Git repositories with Jira Cloud
+Description: Compare the Git service, webhook indexing, and single repository integration types in Git Integration for Jira Cloud, then pick the guide for your git host.
 
 Last updated: March 2026
 
-Learn basic integration for most git hosts by connecting git repositories to Jira Cloud. This page contains information about the different integration types and how to get started.
+Git Integration for Jira Cloud connects git repositories from most git hosts to Jira Cloud. The integration type to choose depends on how many repositories you connect and whether your git host is behind a firewall.
 
 The Git Integration for Jira Cloud app offers three integration types:
 
@@ -5015,10 +5015,10 @@ Connect your git repositories via **Add integration** (_Apps_ ➜ _Git integrati
 
 ---
 
-## GitHub.com
+## Connect GitHub.com to Jira Cloud with Git Integration for Jira
 
 URL: https://help.gitkraken.com/git-integration-for-jira-cloud/github-com-gij-cloud/
-Description: Integrate GitHub.com repositories with Jira Cloud using Git Integration for Jira.
+Description: Integrate GitHub.com repositories with Jira Cloud through OAuth or a personal access token in Git Integration for Jira Cloud.
 
 Last updated: March 2026
 
@@ -5030,7 +5030,7 @@ Last updated: March 2026
 
 # Integrate GitHub.com with Jira Cloud
 
-Quickly learn how to connect GitHub.com git repositories via Git Integration for Jira Cloud app.
+Connect your GitHub.com repositories to Git Integration for Jira Cloud with OAuth or with a classic or fine-grained personal access token.
 
 <hr>
 
@@ -5158,7 +5158,7 @@ The GitHub.com repositories are now connected to Jira Cloud. There will be a sli
 
 ## Single git repository integration
 
-> **Tip:** This section is for users who are using SSH connections or those who wanted to only connect a single specific repository.
+> **Tip:** Single git repository integration is for SSH connections, or for connecting only one specific repository.
 
 This process requires an existing GitHub git repository. Look for the the GitHub repository URL on the repository project page. Choose between SSH or HTTPS.
 
@@ -5370,10 +5370,10 @@ The pull request is also ready for approval by the reviewers in your GitHub web 
 
 ---
 
-## GitHub Enterprise Server
+## GitHub Enterprise Server with Git Integration for Jira Cloud
 
 URL: https://help.gitkraken.com/git-integration-for-jira-cloud/github-enterprise-server-gij-cloud/
-Description: How to integrate GitHub Enterprise Server repositories with Jira Cloud
+Description: For self-hosted GitHub Enterprise Server, Git Integration for Jira Cloud connects repositories to Jira Cloud with the Host URL and a personal access token.
 
 Last updated: March 2026
 
@@ -5385,7 +5385,7 @@ Last updated: March 2026
 
 # Integrate GitHub Enterprise Server with Jira Cloud
 
-Quickly learn how to connect GitHub Enterprise Server git repositories via Git Integration for Jira Cloud.
+Self-hosted GitHub Enterprise Server connects to Git Integration for Jira Cloud through the **PAT GitHub Server** integration, using the server's Host URL and a personal access token.
 
 <hr>
 
@@ -5461,7 +5461,7 @@ GitHub Enterprise Server repositories are now connected to Jira Cloud.
 
 ## Single git repository integration
 
-> **Tip:** This section is for users who are using SSH connections or those who wanted to only connect a single specific repository.
+> **Tip:** Single git repository integration is for SSH connections, or for connecting only one specific repository.
 
 This process requires an existing GitHub Enterprise Server git repository. Look for the the repository clone URL on the repository project page.
 
@@ -5667,10 +5667,10 @@ The pull request is also ready for approval by the reviewers in your GitHub web 
 
 ---
 
-## GitLab.com
+## GitLab.com in Git Integration for Jira Cloud
 
 URL: https://help.gitkraken.com/git-integration-for-jira-cloud/gitlab-com-gij-cloud/
-Description: How to integrate GitLab.com repositories with Jira Cloud
+Description: Connect GitLab.com repositories to Git Integration for Jira Cloud with OAuth or a personal access token, and set the GitLab role and token scope Jira needs.
 
 Last updated: March 2026
 
@@ -5678,11 +5678,9 @@ Last updated: March 2026
 
 ## Integrate GitLab.com with Jira Cloud
 
-GitLab introduced personal access tokens (PAT) since version 8.8 and now (v10+) prefers this type of authentication for accessing the git repositories. Service users should switch from using username/password to using Personal Access Tokens (PAT) for GitLab.com.
+You can connect GitLab.com to Git Integration for Jira Cloud with OAuth or a personal access token; the user's GitLab role and token scope decide whether Jira only shows commits or can also create branches and merge requests. GitLab introduced personal access tokens (PAT) since version 8.8 and now (v10+) prefers this type of authentication for accessing the git repositories. Service users should switch from using username/password to using Personal Access Tokens (PAT) for GitLab.com.
 
 > **Warning:** Support for Gitlab API v3 is deprecated. We recommend using **GitLab API v4** when adding new integrations for increased security.
-
-Learn how to connect GitLab.com git repositories via the Git Integration for Jira Cloud app.
 
 <hr>
 
@@ -5747,8 +5745,6 @@ The automatic rotation occurs only for the tokens used to connect GitLab integra
 ### Using Git service integration
 
 This process requires an existing GitLab.com account. Multiple git repositories in a GitLab.com account will be connected via the Git Integration for Jira Cloud app.
-
-While instructions from GitLab work fine, here are some specific instructions to get you up and running.
 
 We recommend using the Git service integration panel[1](#logo) to connect multiple repositories from your GitLab.com account.
 
@@ -5988,10 +5984,10 @@ The merge request is also ready for approval by the reviewers in your GitLab web
 
 ---
 
-## GitLab CE/EE
+## Connect GitLab CE/EE to Git Integration for Jira Cloud
 
 URL: https://help.gitkraken.com/git-integration-for-jira-cloud/gitlab-ce-ee-gij-cloud/
-Description: How to integrate GitLab CE/EE repositories with Jira Cloud
+Description: Set up a GitLab CE/EE server in Git Integration for Jira Cloud with a personal access token and API v4, then create branches and merge requests from Jira.
 
 Last updated: March 2026
 
@@ -5999,7 +5995,7 @@ Last updated: March 2026
 
 ## Integrate GitLab CE/EE with Jira Cloud
 
-This feature tracks added or deleted repositories from a remote GitLab server (EE/CE) and automatically imports those Git repository references into Jira.
+The GitLab CE/EE integration in Git Integration for Jira Cloud tracks added or deleted repositories from a remote GitLab server (EE/CE) and automatically imports those Git repository references into Jira.
 
 GitLab v10+ stopped accepting username/password credentials for API access and will only recognize Personal Access Tokens (PAT) and OAuth authentications. Service users are strongly advised to switch from using username/password for newer versions of GitLab Server (CE/EE) to using PAT.
 
@@ -6016,8 +6012,6 @@ For GitLab Server service users, they won't see the issue until they upgrade the
 > - Connect a new GitLab integration to your GitLab CE/EE.
 
 > **Tip:** BigBrassBand recommends a dedicated user for this integration which has access permissions to the GitLab CE/EE git repositories.
-
-Quickly learn how to connect GitLab CE/EE git repositories via Git Integration for Jira Server app.
 
 <hr>
 
@@ -6291,10 +6285,10 @@ The merge request is also ready for approval by the reviewers in your GitLab web
 
 ---
 
-## Azure DevOps | Visual Studio Team Services (VSTS)
+## Azure DevOps (VSTS) with Git Integration for Jira Cloud
 
 URL: https://help.gitkraken.com/git-integration-for-jira-cloud/azure-devops-visual-studio-team-services-vsts-gij-cloud/
-Description: Learn how to integrate Azure DevOps and Visual Studio Team Services (VSTS) git repositories with Jira Cloud using Git Integration for Jira.
+Description: Use OAuth or a personal access token to connect Azure DevOps (VSTS) repositories to Git Integration for Jira Cloud and create branches and pull requests.
 
 Last updated: March 2026
 
@@ -6302,7 +6296,7 @@ Last updated: March 2026
 
 ### Integrate VSTS/Azure DevOps with Jira Cloud
 
-Quickly learn how to connect Azure DevOps/VSTS git repositories via Git Integration for Jira app.
+Git Integration for Jira Cloud connects Azure DevOps git repositories to Jira Cloud through OAuth or a personal access token. The Azure DevOps organization must have the **Third-party application access via OAuth** policy set to ON.
 
 The Git Integration for Jira app supports Azure Repos.
 
@@ -6681,10 +6675,10 @@ Not by itself, you need both [Git Integration for Jira Cloud app](https://market
 
 ---
 
-## Azure DevOps Server | Team Foundation Services (TFS)
+## Azure DevOps Server and TFS with Git Integration for Jira Cloud
 
 URL: https://help.gitkraken.com/git-integration-for-jira-cloud/azure-devops-server-team-foundation-services-tfs-gij-cloud/
-Description: Learn how to integrate Azure DevOps Server and Team Foundation Services (TFS) git repositories with Jira Cloud using Git Integration for Jira.
+Description: Connect Azure DevOps Server or TFS to Git Integration for Jira Cloud with a personal access token, or with a username and password on TFS 2013 and 2015.
 
 Last updated: March 2026
 
@@ -6692,7 +6686,7 @@ Last updated: March 2026
 
 # Integrate Azure DevOps Server/TFS with Jira Cloud
 
-Quickly learn how to connect Azure DevOps Server/TFS git repositories via Git Integration for Jira app.
+Git Integration for Jira Cloud connects to Azure DevOps Server or Team Foundation Server (TFS) by its Host URL and imports the git repositories from its collections into Jira Cloud. Use a personal access token (PAT) on TFS 2017 and newer, or a username and password on TFS 2013 and 2015.
 
 The Git Integration for Jira app supports Azure Repos.
 
@@ -7030,7 +7024,7 @@ Once approved, the team leader or reviewer can then complete the merge. The com
 ## AWS CodeCommit for Git Integration for Jira Cloud
 
 URL: https://help.gitkraken.com/git-integration-for-jira-cloud/aws-codecommit-gij-cloud/
-Description: Learn how to integrate AWS CodeCommit git repositories with Jira Cloud using Git Integration for Jira.
+Description: Connect AWS CodeCommit repositories to Jira Cloud with Git Integration for Jira Cloud, using an IAM user's access keys and the IAM policies each feature needs.
 
 Last updated: March 2026
 
@@ -7038,11 +7032,9 @@ Last updated: March 2026
 
 # Integrate AWS CodeCommit with Jira Cloud
 
-AWS CodeCommit is a git host service by Amazon Web Services to store and manage source code, related files and private Git repositories in the cloud.
+Git Integration for Jira Cloud connects AWS CodeCommit repositories to Jira Cloud with an IAM user's access key ID and secret access key. AWS CodeCommit is a git host service by Amazon Web Services to store and manage source code, related files, and private Git repositories in the cloud.
 
 > **Tip:** You can use the AWS CLI or the AWS CodeCommit console to track and manage your repositories.
-
-Quickly learn how to connect AWS CodeCommit git repositories via Git Integration for Jira Cloud.
 
 ### Required permissions
 
@@ -7126,7 +7118,7 @@ See [this article](/git-integration-for-jira-cloud/creating-personal-access-tok
 
 CodeCommit doesn't have webhooks but it has SNS triggers requiring a [**subscription confirmation »**](https://docs.aws.amazon.com/sns/latest/dg/SendMessageToHttp.html).
 
-> **Note:** For webhooks to work automatically, the IAM user used to setup the connection must have the ***configure webhooks automatically*** permissions (*see Required permissions above – under IAM policy for* all features). If permissions has not been set, the repositories are connected but no webhooks are created.
+> **Note:** For webhooks to work automatically, the IAM user used to setup the connection must have the ***configure webhooks automatically*** permissions (*see Required permissions – under IAM policy for* all features). If permissions has not been set, the repositories are connected but no webhooks are created.
 
 > **Warning:** While the new UI is not fully functional in AWS CodeCommits, users are required to create triggers via the old UI or with the API.
 
@@ -7273,9 +7265,9 @@ For detailed information on this process, see [Linking git commits to Jira issue
 
 ## Working with branches and pull requests
 
-> **Warning:** This section requires the necessary permissions for [all features](#all-features).
+> **Warning:** Creating branches and pull requests requires the permissions for [all features](#all-features).
 
-> **Note:** The user must have the required permissions in IAM to proceed creating the branch or pull request. Otherwise, no branch or pull request is created. For more information, see [Required permissions](#required-permissions) at the start of this guide.
+> **Note:** The user must have the required permissions in IAM to proceed creating the branch or pull request. Otherwise, no branch or pull request is created. For more information, see [Required permissions](#required-permissions).
 
 The Git Integration for Jira app supports creation of branches and pull requests from Jira via the developer panel.
 
@@ -7377,10 +7369,10 @@ The branch and the pull request status are also displayed on the developer panel
 
 ---
 
-## Gerrit
+## Connect Gerrit to Jira Cloud with Git Integration for Jira
 
 URL: https://help.gitkraken.com/git-integration-for-jira-cloud/gerrit-gij-cloud/
-Description: Learn how to integrate Gerrit git repositories with Jira Cloud using Git Integration for Jira.
+Description: Connect a Gerrit server to Git Integration for Jira Cloud with its Host URL and a Gerrit user name and password or token, then view commits on Jira issues.
 
 Last updated: March 2026
 
@@ -7390,7 +7382,7 @@ Last updated: March 2026
 
 # Integrate Gerrit with Jira Cloud
 
-Quickly learn how to connect Gerrit git repositories via Git Integration for Jira Cloud.
+Gerrit repositories connect to Jira Cloud when you add a **Gerrit (self-managed)** integration in Git Integration for Jira Cloud with your server's Host URL and a user name and password or token.
 
 <hr>
 
@@ -7442,7 +7434,7 @@ The Gerrit git repositories are now connected to Jira Cloud.
 
 BigBrassBand recommends to use the Git service integration for Gerrit.
 
-Use this section for setting up single repository connections or connecting single repositories via SSH.
+Connect a single Gerrit repository to Jira manually, including over SSH.
 
 Login to your Gerrit account. Obtain the repository URL from the Gerrit repository project page. Use either SSH or Anonymous HTTPS.
 
@@ -7519,10 +7511,10 @@ For the case with Gerrit, the default main branch is always “master”.
 
 ---
 
-## Bitbucket Cloud
+## Bitbucket Cloud with Git Integration for Jira Cloud
 
 URL: https://help.gitkraken.com/git-integration-for-jira-cloud/bitbucket-cloud-gij-cloud/
-Description: Learn how to integrate Bitbucket Cloud git repositories with Jira Cloud using Git Integration for Jira.
+Description: Bitbucket Cloud repositories connect to Git Integration for Jira Cloud through OAuth, or one at a time by their SSH or HTTPS clone URL.
 
 Last updated: March 2026
 
@@ -7532,7 +7524,7 @@ Last updated: March 2026
 
 # Integrate Bitbucket Cloud with Jira Cloud
 
-Quickly learn how to connect Bitbucket Cloud git repositories via Git Integration for Jira Cloud app.
+After you sign in to Bitbucket Cloud and grant OAuth access, Git Integration for Jira Cloud lists your repositories and connects the ones you choose to Jira Cloud.
 
 <hr>
 
@@ -7728,20 +7720,20 @@ Access the **Create branch** and **Create pull/merge request** features in t
 
 ---
 
-## Connecting to a Single Git Repository
+## Connecting a Single Git Repository to Jira Cloud
 
 URL: https://help.gitkraken.com/git-integration-for-jira-cloud/connecting-to-a-single-git-repository-http-https-gij-cloud/
-Description: Learn how to connect a single git repository to Jira Cloud using HTTP/HTTPS or SSH protocols with Git Integration for Jira.
+Description: Connect one git repository to Git Integration for Jira Cloud over HTTPS or SSH by entering its git clone URL in the Quick start integration section.
 
 Last updated: March 2026
 
-This guide covers connecting a single git repository to Jira using either HTTP/HTTPS or SSH protocols.
+Git Integration for Jira Cloud connects a single git repository to Jira over HTTP/HTTPS or SSH, using the repository's git clone URL.
 
 * * *
 
 ## Connecting via HTTP/HTTPS
 
-This process requires an existing git host repository. Obtain the **HTTPS** git clone URL from the repository home of your git host service. The figure below is an example from GitHub:
+An HTTPS connection requires an existing git host repository. Obtain the **HTTPS** git clone URL from the repository home of your git host service. The figure below is an example from GitHub:
 
 ![](/wp-content/uploads/gij-github-single-repo-demo-clone-url-2025.png)
 
@@ -7774,7 +7766,7 @@ The repository is now connected for use with Jira.
 
 ## Connecting via SSH
 
-This process requires an existing git host repository. Obtain the **SSH** git clone URL from the repository home of your git host service. The figure below is an example from GitHub:
+An SSH connection requires an existing git host repository. Obtain the **SSH** git clone URL from the repository home of your git host service. The figure below is an example from GitHub:
 
 ![](/wp-content/uploads/gij-gitcloud-github-clone-repo-url-ssh-2025.png)
 
@@ -7821,14 +7813,14 @@ You may configure repository settings for this integration via:
 
 ---
 
-## Webhook indexing integration
+## Webhook Indexing in Git Integration for Jira Cloud
 
 URL: https://help.gitkraken.com/git-integration-for-jira-cloud/webhook-indexing-integration-gij-cloud/
-Description: Learn how to configure webhook indexing integration for Git Integration for Jira Cloud to work with git servers behind firewalls.
+Description: When your git server sits behind a firewall, a webhook indexing integration lets Git Integration for Jira Cloud get git data from outbound webhooks.
 
 Last updated: March 2026
 
-Webhook indexing integration enables your git servers to work behind a firewall while still sending git data to Jira Cloud.
+A webhook indexing integration in Git Integration for Jira Cloud enables your git servers to work behind a firewall while still sending git data to Jira.
 
 * * *
 
@@ -7929,12 +7921,14 @@ Contact us at [gijsupport@gitkraken.com](mailto:gijsupport@gitkraken.com) or via
 
 ---
 
-## GitHub webhook indexing integration
+## GitHub Webhook Indexing Integration for Jira Cloud
 
 URL: https://help.gitkraken.com/git-integration-for-jira-cloud/github-webhook-indexing-integration-gij-cloud/
 Description: Configure webhook indexing integration for GitHub.com or GitHub Enterprise Server to work with Git Integration for Jira Cloud behind firewalls.
 
 Last updated: March 2026
+
+A GitHub webhook indexing integration lets Git Integration for Jira Cloud show commits, branches, and pull requests from GitHub.com or GitHub Enterprise Server without firewall configuration. Webhook indexing has limited features, so creating branches and pull requests from Jira and viewing source code are not supported.
 
 > **Note:** **More information:**
 >
@@ -8077,12 +8071,14 @@ For complete feature details, see [Feature matrix](/git-integration-for-jira-clo
 
 ---
 
-## GitLab webhook indexing integration
+## GitLab Webhook Indexing Integration for Jira Cloud
 
 URL: https://help.gitkraken.com/git-integration-for-jira-cloud/gitlab-webhook-indexing-integration-gij-cloud/
-Description: Configure webhook indexing integration for GitLab.com or GitLab CE/EE to work with Git Integration for Jira Cloud behind firewalls.
+Description: GitLab webhooks at the repository or group level send commits, branches, and merge requests to Git Integration for Jira Cloud, even from behind a firewall.
 
 Last updated: March 2026
+
+GitLab can send commits, branches, and merge requests to Git Integration for Jira Cloud through webhooks, so a self-hosted GitLab server behind a firewall still shows its git data in Jira. Set up the webhook on one repository, or on a GitLab group to cover all of its repositories.
 
 > **Note:** **More information:**
 >
@@ -8225,12 +8221,14 @@ For complete feature details, see [Feature matrix](/git-integration-for-jira-clo
 
 ---
 
-## Microsoft webhook indexing integration
+## Microsoft Webhook Indexing Integration for Jira Cloud
 
 URL: https://help.gitkraken.com/git-integration-for-jira-cloud/microsoft-webhook-indexing-integration-gij-cloud/
-Description: Configure webhook indexing integration for Azure DevOps, Azure Repos, VSTS, or TFS to work with Git Integration for Jira Cloud behind firewalls.
+Description: Create Azure DevOps service hooks for code pushes and pull requests so Git Integration for Jira Cloud can index your repositories without firewall changes.
 
 Last updated: March 2026
+
+A Microsoft webhook indexing integration in Git Integration for Jira Cloud indexes Azure DevOps Repos and VSTS repositories from service hooks, with a separate subscription for Code pushed, Pull request created, and Pull request updated. These webhooks send commit messages, hashes, dates, and author information, but no changed-file information.
 
 > **Note:** **More information:**
 >
@@ -8374,10 +8372,10 @@ For complete feature details, see [Feature matrix](/git-integration-for-jira-clo
 
 ---
 
-## Gerrit webhook indexing integration
+## Gerrit Webhook Indexing Integration for Jira Cloud
 
 URL: https://help.gitkraken.com/git-integration-for-jira-cloud/gerrit-webhook-indexing-integration-gij-cloud/
-Description: Configure webhook indexing integration for Gerrit to work with Git Integration for Jira Cloud behind firewalls.
+Description: For a Gerrit webhook indexing integration in Git Integration for Jira Cloud, install the Gerrit webhook plugin and add the integration's Webhook URL with curl.
 
 Last updated: July 2026
 
@@ -8429,14 +8427,14 @@ Replace `https://example.com/webhook/url` with your webhook URL from Git Integra
 
 ---
 
-## Features
+## Git Integration for Jira Cloud Features
 
 URL: https://help.gitkraken.com/git-integration-for-jira-cloud/features-gij-cloud/
-Description: Overview of Git Integration for Jira Cloud features including deep linking, CI/CD integration, automation, and repository management.
+Description: Git Integration for Jira Cloud shows Git data in Jira issues and projects and works with JQL search, Smart Commits, CI/CD for Jira, and Jira Automation.
 
 Last updated: March 2026
 
-The Features hub explains what Jira administrators and Jira users can do with Git Integration for Jira Cloud after repositories are connected. Use this page to jump to the feature area you need, such as issue views, repository workflows, search, deep linking, or app settings.
+Once repositories are connected, Git Integration for Jira Cloud shows commits, branches, pull requests, and source changes in Jira issues and projects. Jira users can also create branches and pull requests from Jira, search with JQL, and trigger workflow transitions with Smart Commits.
 
 ---
 
@@ -8462,9 +8460,11 @@ The Features hub explains what Jira administrators and Jira users can do with Gi
 ## Feature matrix of Git Integration for Jira Cloud
 
 URL: https://help.gitkraken.com/git-integration-for-jira-cloud/feature-matrix-of-git-integration-for-jira-cloud-gij-cloud/
-Description: Compare features available across different integration types including git service integrations, single repositories, and webhook indexing.
+Description: See which Git Integration for Jira Cloud features work with git service integrations, single git repository integrations, and webhook indexing integrations.
 
 Last updated: March 2026
+
+In Git Integration for Jira Cloud, the features you get depend on the integration type: a git service integration, a single git repository integration, or a webhook indexing integration.
 
 See also [Feature Comparison](/git-integration-for-jira-cloud/git-integration-server-data-center-vs-jira-cloud-feature-comparison-gij-cloud) for information on features and differences between Git Integration for Server/Data Center versus Git Integration for Jira Cloud.
 
@@ -8515,14 +8515,14 @@ See also [Feature Comparison](/git-integration-for-jira-cloud/git-integration-se
 
 ---
 
-## GitHub App integration
+## Connect a GitHub App to Git Integration for Jira Cloud
 
 URL: https://help.gitkraken.com/git-integration-for-jira-cloud/github-app-gij-cloud/
-Description: How to integrate GitHub repositories using the GitHub App with Jira Cloud
+Description: Install a GitHub App in your GitHub.com or GitHub Enterprise Cloud organization to connect its repositories to Git Integration for Jira Cloud.
 
 Last updated: March 2026
 
-GitHub offers several integration options: API, OAuth, and GitHub Apps. GitHub Apps provide these advantages over OAuth:
+A GitHub App connects a GitHub.com or GitHub Enterprise Cloud organization to Git Integration for Jira Cloud after an organization admin installs it. GitHub offers several integration options: API, OAuth, and GitHub Apps. GitHub Apps provide these advantages over OAuth:
 
 *   GitHub Apps install at the organization level without requiring a separate GitHub account or service user.
 
@@ -8649,10 +8649,10 @@ See the [Features section](/git-integration-for-jira-cloud/features-gij-cloud) t
 
 ---
 
-## Manager permissions
+## Manager Permissions in Git Integration for Jira Cloud
 
 URL: https://help.gitkraken.com/git-integration-for-jira-cloud/manager-permissions-gij-cloud/
-Description: Learn how to configure manager permissions in Git Integration for Jira Cloud to delegate app administration to non-admin users.
+Description: Manager permissions in Git Integration for Jira Cloud let non-admin Jira users change app settings and manage integrations and repositories.
 
 Last updated: March 2026
 
@@ -8759,16 +8759,16 @@ Non-admin users who are not in the GIJ Managers group cannot see or access:
 
 ---
 
-## Enforce Git Service Permissions
+## Enforce Git Service Permissions in Git Integration for Jira Cloud
 
 URL: https://help.gitkraken.com/git-integration-for-jira-cloud/gij-cloud-enforce-git-service-permissions/
-Description: Reference documentation for Enforce Git Service Permissions feature.
+Description: With Enforce Git Service Permissions, Git Integration for Jira Cloud shows each Jira user only the repositories they can read in the connected Git service.
 
 Last updated: November 2026
 
-By default, Git Integration for Jira Cloud shows every repository in an integration to every Jira user who can view development information (per Jira's **View Development Tools** permission).
+**Enforce Git Service Permissions** in Git Integration for Jira Cloud shows each Jira user only the repositories they can already read in the connected Git service. By default, the app shows every repository in an integration to every Jira user who can view development information (per Jira's **View Development Tools** permission).
 
-**Enforce Git Service Permissions** changes the model. When it's on, each Jira user sees only the repositories they can already read in the connected Git service. Permissions are read from the Git service itself, using each user's own personal access token.
+When the setting is on, permissions are read from the Git service itself, using each user's own personal access token.
 
 ## What it gives you
 
@@ -8803,7 +8803,7 @@ In the **GIJ Settings: App settings** page, ensure the **Enable Beta Features** 
 
 ### 2. Turn on Enforce Git Service Permissions
 
-In **GIJ Settings: Enforce Git Service Permissions**. It's off by default and applies to the whole app installation, covering every integration at once.
+Turn on the setting in **GIJ Settings: Enforce Git Service Permissions**. It's off by default and applies to the whole app installation, covering every integration at once.
 
 ![EGSP Settings](/wp-content/uploads/EGSP-Settings.png)
 
@@ -8871,7 +8871,7 @@ Since your organization is using the enhanced security model, Jira's native Deve
 ## CI/CD for Jira Cloud
 
 URL: https://help.gitkraken.com/git-integration-for-jira-cloud/cicd-getting-started-with-ci-cd-for-jira-gij-cloud/
-Description: Learn how to use CI/CD for Jira Cloud to connect your DevOps pipelines with Jira's builds and deployments features.
+Description: CI/CD for Jira, included in Git Integration for Jira Cloud, links pipeline builds and deployments to Jira issues through issue keys in commit messages.
 
 Last updated: March 2026
 
@@ -8996,16 +8996,16 @@ To create new rules, go to Project settings ➜ Automation ➜ **Create Rule**. 
 
 ---
 
-## Deep Linking
+## Deep Linking in Git Integration for Jira Cloud
 
 URL: https://help.gitkraken.com/git-integration-for-jira-cloud/deeplinking-feature-gij-cloud/
-Description: Learn how to use deep linking in Git Integration for Jira Cloud to open repositories, commits, branches, and tags in GitKraken or GitLens.
+Description: Deep links in Git Integration for Jira Cloud open repositories, commits, branches, and tags in GitKraken Desktop or in GitLens for VS Code.
 
 Last updated: March 2026
 
 <b style='background-color:#EAE5FE; padding:1px 5px; color:#412C92; border-radius:3px; margin: 0 5px; font-size: small;'>NEW FEATURE**
 
-Deep linking allows you to move quickly between Jira and your Git source code.
+Deep linking in Git Integration for Jira Cloud allows you to move quickly between Jira and your Git source code.
 
 Git Integration for Jira supports deep linking from repositories, commits, branches, and tags into the [GitKraken Git client](https://www.gitkraken.com) and [GitLens VS Code extension](https://www.gitkraken.com/gitlens).
 
@@ -9089,7 +9089,7 @@ Individual Jira Cloud users can enable or disable the GitLens integration by vis
 
 The GitLens deep linking feature is enabled by default in the Git Integration for Jira General settings.
 
-Jira administrators can enable or disable this feature for all Jira users. Individual users can also enable the GitLens integration separately (see User settings above).
+Jira administrators can enable or disable this feature for all Jira users. Individual users can also enable the GitLens integration separately (see User settings).
 
 1. Go to the Git Integration for Jira – **General settings** tab (sidebar).
 
@@ -9097,10 +9097,10 @@ Jira administrators can enable or disable this feature for all Jira users. Indiv
 
 ---
 
-## Git Integration + Jira Automation
+## Jira Automation with Git Integration for Jira Cloud
 
 URL: https://help.gitkraken.com/git-integration-for-jira-cloud/git-integration-jira-automation-gij-cloud/
-Description: Learn how to configure Jira automation rules with Git Integration for Jira Cloud triggers for branches, commits, and pull requests.
+Description: Build Jira automation rules on Git Integration for Jira Cloud triggers for created branches and commits, and for created, merged, or declined pull requests.
 
 Last updated: March 2026
 
@@ -9108,7 +9108,7 @@ Last updated: March 2026
 
 <b style='background-color:#DEEAFE; padding:1px 5px; color:#0C42A3; border-radius:3px; margin: 0 5px; font-size: small;'>JIRA SERVER / DATA CENTER** &mdash; **AVAILABLE!**
 
-Jira automation allows teams and groups to control processes and workflows using rules to automate actions within Jira based on specific criteria.
+Git Integration for Jira Cloud adds branch, commit, and pull request triggers to Jira automation, where teams use rules to automate actions within Jira based on specific criteria.
 
 Automation rules have three parts:
 
@@ -9261,14 +9261,14 @@ Git Integration for Jira currently supports the five highlighted triggers shown 
 
 ---
 
-## JQL Searching for Commits and Pull Requests
+## JQL Searching for Commits and Pull Requests in Jira Cloud
 
 URL: https://help.gitkraken.com/git-integration-for-jira-cloud/jql-searching-for-commits-and-pull-requests-gij-cloud/
-Description: Learn how to use JQL syntax to search for Jira issues based on commit and pull request activity.
+Description: Find Jira issues that have commits or open pull requests from Git Integration for Jira Cloud by using the JQL development fields.
 
 Last updated: August 2026
 
-Access JQL searching via _Issues and Filters_ ➜ **Search Issues**.
+Use JQL to find Jira issues by the commits and pull requests that Git Integration for Jira Cloud links to them. Access JQL searching via _Issues and Filters_ ➜ **Search Issues**.
 
 > **Warning:** **Limitation**
 >
@@ -9326,10 +9326,10 @@ development[pullrequests].open > 0
 
 ---
 
-## Classic Indexing Explainer
+## Classic Indexing in Git Integration for Jira Cloud
 
 URL: https://help.gitkraken.com/git-integration-for-jira-cloud/classic-indexing-explainer-gij-cloud/
-Description: Learn how Git Integration for Jira Cloud indexes commits, branches, tags, and pull requests using classic indexing.
+Description: Git Integration for Jira Cloud checks each repository for changes based on its recent activity, and a webhook or manual reindex indexes changes immediately.
 
 Last updated: March 2026
 
@@ -9452,12 +9452,14 @@ Pull/merge requests are still indexed based on branch name even if the PR/MR tit
 
 ---
 
-## Issue Git Source Code Panel
+## Issue Git Source Code Panel in Git Integration for Jira Cloud
 
 URL: https://help.gitkraken.com/git-integration-for-jira-cloud/issue-git-source-code-panel-gij-cloud/
-Description: Learn how to view commits, branches, pull requests, and tags in the Issue Git Source Code Panel on Jira issues.
+Description: See the commits, branches, pull or merge requests, and tags linked to a Jira issue in the Issue Git Source Code Panel of Git Integration for Jira Cloud.
 
 Last updated: March 2026
+
+The Issue Git Source Code Panel in Git Integration for Jira Cloud shows the commits, branches, pull or merge requests, and tags associated with a Jira issue.
 
 > **Note:** **Features**
 >
@@ -9531,10 +9533,10 @@ For detailed information about this feature, see [Documentation: Jira Git integr
 
 ---
 
-## Create Branch and Pull/Merge Request
+## Create Branch and Pull/Merge Request in Jira Cloud
 
 URL: https://help.gitkraken.com/git-integration-for-jira-cloud/create-branch-gij-cloud/
-Description: Learn how to create branches and pull/merge requests directly from Jira issues using Git Integration for Jira Cloud.
+Description: Create a git branch or pull/merge request from the Jira issue developer panel with Git Integration for Jira Cloud.
 
 Last updated: March 2026
 
@@ -9627,7 +9629,7 @@ Make a commit to this branch, then continue to create a pull/merge request.
 
 > **Note:** **GitLab note**
 >
-> GitLab uses the term Merge Request rather than Pull Request (used by other major git services). In this article, Pull Request and Merge Request are interchangeable.
+> GitLab uses the term Merge Request rather than Pull Request (used by other major git services). Pull Request and Merge Request are interchangeable.
 
 The **Create pull request** feature allows Jira users to create a git pull request directly from the Jira issue.
 
@@ -9708,10 +9710,10 @@ Additionally, creating a PR/MR via the Git developer panel automatically associa
 
 ---
 
-## Git Roll Up Issue Tab (Features)
+## Git Roll Up Issue Tab in Git Integration for Jira Cloud
 
 URL: https://help.gitkraken.com/git-integration-for-jira-cloud/git-roll-up-issue-tab-gij-cloud/
-Description: Learn how to use the Git Roll Up Issue Tab to view commit summaries, file changes, and developer activity in Jira issues.
+Description: Open the Git Roll Up Issue tab in Git Integration for Jira Cloud to see which files changed in a Jira issue's commits, by how many lines, and by whom.
 
 Last updated: March 2026
 
@@ -9724,7 +9726,7 @@ Last updated: March 2026
 
 ## Introduction
 
-The Git Roll Up Issue tab displays a summary of the files, lines, and developers who made changes in the commits associated with the Jira issue.
+The Git Roll Up Issue tab in Git Integration for Jira Cloud displays a summary of the files, lines, and developers who made changes in the commits associated with the Jira issue.
 
 Notable sections include:
 
@@ -9777,12 +9779,14 @@ Notable sections include:
 
 ---
 
-## Git Commits Issue Tab and Project Pages (Features)
+## Git Commits Issue Tab and Project Pages in Jira Cloud
 
 URL: https://help.gitkraken.com/git-integration-for-jira-cloud/git-commits-issue-tab-and-project-pages-gij-cloud/
-Description: Learn how to view git commits associated with Jira issues and projects using the Git Commits Issue Tab and Project Page.
+Description: See the git commits linked to a Jira issue or project in Git Integration for Jira Cloud, open a commit's full diff, or change its associated issues.
 
 Last updated: March 2026
+
+Git Integration for Jira Cloud lists the git commits associated with a Jira issue on the Git Commits Issue tab, and those associated with a Jira project on the Git Commits Project Page.
 
 > **Note:** **Features**
 >
@@ -9858,6 +9862,8 @@ URL: https://help.gitkraken.com/git-integration-for-jira-cloud/git-integration-s
 Description: Compare features between Git Integration for Jira Server/Data Center and Git Integration for Jira Cloud.
 
 Last updated: March 2026
+
+Git Integration for Jira Cloud and Git Integration for Jira Data Center differ in some features, including reindexing, the repository browser, the General Settings page, and Smart Commits.
 
 > **Note:** See also [Feature matrix of Git Integration for Jira Cloud](/git-integration-for-jira-cloud/feature-matrix-of-git-integration-for-jira-cloud) on which features are offered when using a specific type of integration.
 
@@ -10364,18 +10370,20 @@ Git Integration for Jira Data Center</th>
 
 ---
 
-## Migrating from Jira Data Center to Jira Cloud
+## Migrating Git Integration for Jira from Data Center to Jira Cloud
 
 URL: https://help.gitkraken.com/git-integration-for-jira-cloud/migrating-from-jira-server-data-center-to-jira-cloud-gij-cloud/
-Description: Step-by-step guide for migrating Git Integration for Jira Data Center to Jira Cloud using the Jira Cloud Migration Assistant (JCMA)
+Description: Move Git Integration for Jira integrations and manual commits from Jira Data Center to Jira Cloud with the Jira Cloud Migration Assistant (JCMA).
 
 Last updated: August 2026
+
+The Jira Cloud Migration Assistant (JCMA) moves your Git Integration for Jira integrations and manual commits from Jira Data Center to Jira Cloud, and issue associations from commit messages are preserved. JCMA needs at least Git Integration for Jira v4.29.5 on Jira 9, v5.5.3 on Jira 10, or v6.1.3 on Jira 11.
 
 * * *
 
 ## ![](/wp-content/uploads/gij-handshake-icon.png) Let us assist you with your migration to Jira Cloud!
 
-Use this page as a resource to get all the information you need to start your migration. If you need additional support or one-on-one assistance, we'll be glad to help. Contact us at [GIJ Cloud Support](https://help.gitkraken.com/git-integration-for-jira-cloud/gij-cloud-contact-support).
+If you need additional support or one-on-one assistance, we'll be glad to help. Contact us at [GIJ Cloud Support](https://help.gitkraken.com/git-integration-for-jira-cloud/gij-cloud-contact-support).
 
 ## ![](/wp-content/uploads/gij-notes-two.png) Important Notes
 
@@ -10455,21 +10463,21 @@ All the official Jira Cloud migration resources.
 
 ---
 
-## GIJ Advanced features
+## Advanced Edition Features of Git Integration for Jira Cloud
 
 URL: https://help.gitkraken.com/git-integration-for-jira-cloud/gijc-advanced-features/
-Description: Features available in the Advanced edition of Git Integration for Jira Cloud, such as Signals
+Description: Signals, part of the Advanced edition of Git Integration for Jira Cloud, helps managers spot risks in projects, epics, and sprints.
 
 Last updated: November 2026
 
-Features available in the Advanced edition of Git Integration for Jira Cloud.
+The Advanced edition of Git Integration for Jira Cloud includes Signals, which monitors git history and Jira team activity at the project, epic, and sprint levels.
 
 ---
 
-## Signals - GIJ Advanced
+## Signals in Git Integration for Jira Cloud (Advanced)
 
 URL: https://help.gitkraken.com/git-integration-for-jira-cloud/signals-gij-cloud/
-Description: Learn how to use Signals (Team Insights for Jira) to monitor team activity, track sprint progress, and identify work risks in Git Integration for Jira Cloud.
+Description: Signals (Team Insights for Jira) in Git Integration for Jira Cloud shows git and Jira team activity by project, epic, and sprint, and highlights at-risk work.
 
 Last updated: March 2026
 
@@ -10477,7 +10485,7 @@ Last updated: March 2026
 
     *Right click [**here**](https://www.youtube.com/watch?v=ctzCdY9CXOg) to open this video in a new browser tab for more viewing options.*
 
-Signals monitors git history and Jira team activity at the project, epic, and sprint levels. Managers use Signals to prioritize work, identify risks, reveal trends, and make informed decisions about team workflows.
+Signals in Git Integration for Jira Cloud (formerly Team Insights for Jira) monitors git history and Jira team activity at the project, epic, and sprint levels. Managers use Signals to prioritize work, identify risks, reveal trends, and make informed decisions about team workflows.
 
 ![](/wp-content/uploads/tij-gitcloud-main-default-view-general-tab.png)
 
@@ -10600,16 +10608,16 @@ Signals shows Jira activity for all users. When you install [Git Integration for
 
 ---
 
-## General View (Signals)
+## Signals General View in Git Integration for Jira Cloud
 
 URL: https://help.gitkraken.com/git-integration-for-jira-cloud/signals-general-view-gij-cloud/
-Description: Learn how to use the General View in Signals to monitor Jira issues, track activity timelines, and filter by projects, sprints, and team members.
+Description: In Git Integration for Jira Cloud, the Signals General View lists Jira issues on an activity timeline you can filter by project, sprint, and assignee.
 
 Last updated: March 2026
 
 ![](/wp-content/uploads/tij-gitcloud-general-view-tab-access.png)
 
-General View is the default Signals view. This page explains how to navigate and use its features effectively.
+General View is the default Signals view in Git Integration for Jira Cloud. It shows Jira issues in a list, with a sprint timeline of their activity on the right.
 
 To switch views, click the tabs at the top to select General, Teams, or Backlog. To display epics instead of issues, select **Show epics** in the Issues column header.
 
@@ -10749,16 +10757,16 @@ To apply your filter selections and display results, click **Search**.
 
 ---
 
-## Signals Teams View
+## Signals Teams View in Git Integration for Jira Cloud
 
 URL: https://help.gitkraken.com/git-integration-for-jira-cloud/signals-teams-view-gij-cloud/
-Description: Learn how to use the Teams View in Signals to monitor team member activities, track assignments, and view individual progress.
+Description: Use the Signals Teams View in Git Integration for Jira Cloud to see each team member's assigned issues, activity, and progress.
 
 Last updated: March 2026
 
 ![](/wp-content/uploads/tij-gitcloud-teams-view-main-screen.png)
 
-Teams View displays team activities with each row representing a team member. This page explains how to use Teams View to monitor workloads and track individual progress.
+In Git Integration for Jira Cloud, the Signals Teams View displays team activities, with each row representing a team member. Use Teams View to monitor workloads and track individual progress.
 
 ### Viewing member activities
 
@@ -10883,10 +10891,10 @@ To apply your filter selections and display results, click **Search**.
 
 ---
 
-## Signals Backlog View
+## Signals Backlog View in Git Integration for Jira Cloud
 
 URL: https://help.gitkraken.com/git-integration-for-jira-cloud/signals-backlog-view-gij-cloud/
-Description: Learn how to use the Backlog View in Signals to track sprint progress, identify work risks, and manage backlog priorities.
+Description: The Signals Backlog View in Git Integration for Jira Cloud groups issues by sprint so you can track sprint progress and spot at-risk work.
 
 Last updated: March 2026
 
@@ -10894,7 +10902,7 @@ Last updated: March 2026
 
     *Right click [**here**](https://www.youtube.com/watch?v=nxp_D7UuVU8) to open this video in a new browser tab for more viewing options.*
 
-Backlog View tracks work progress and highlights items needing attention. This page explains how to use Backlog View to monitor sprints and identify risks.
+The Signals Backlog View in Git Integration for Jira Cloud tracks work progress and highlights items needing attention.
 
 ### Overview
 
@@ -11059,16 +11067,16 @@ Sortable columns include:
 
 ---
 
-## Pull Request timeline for Signals
+## Signals Pull Request Timeline in Git Integration for Jira Cloud
 
 URL: https://help.gitkraken.com/git-integration-for-jira-cloud/pull-request-timeline-for-signals-gij-cloud/
-Description: Learn about pull request timeline reindexing and permission requirements for GitHub and GitLab integrations with Signals.
+Description: If Signals pull request timeline reindexing fails in Git Integration for Jira Cloud, check the GitHub or GitLab token permissions it needs.
 
 Last updated: March 2026
 
 > **Tip:** This feature requires Git Integration for Jira to display pull request data in Signals.
 
-The pull request timeline feature captures pull/merge request (PR/MR) event history and projects reindex data to Signals. Install Git Integration for Jira to see detailed information in tasks and Backlog View.
+The pull request timeline feature in Git Integration for Jira Cloud captures pull/merge request (PR/MR) event history and projects reindex data to Signals. Install Git Integration for Jira to see detailed information in tasks and Backlog View.
 
 Currently supported git services: GitHub and GitLab.
 
@@ -11127,14 +11135,14 @@ When configuring a GitHub App integration, set these required scopes:
 
 ---
 
-## Known Issues for Signals
+## Known Issues for Signals in Git Integration for Jira Cloud
 
 URL: https://help.gitkraken.com/git-integration-for-jira-cloud/signals-known-issues-gij-cloud/
 Description: Review known issues and workarounds for the Signals feature in Git Integration for Jira Cloud.
 
 Last updated: March 2026
 
-Signals provides features for team leaders and project leads. This page documents known issues and their workarounds.
+Signals in Git Integration for Jira Cloud has known issues with user search in the contributor and assignee filters, and with issue key search in the Backlog view.
 
 ### Users disappear from search results when typing
 
@@ -11174,18 +11182,18 @@ Invalid issue key searches produce an error message:
 
 ---
 
-## Signals Risk View Settings
+## Signals Risk View Settings in Git Integration for Jira Cloud
 
 URL: https://help.gitkraken.com/git-integration-for-jira-cloud/signals-risk-view-gij-cloud/
-Description: Configure risk thresholds and severity levels for sprints, issues, and pull requests in Signals to identify potential project risks.
+Description: Set the thresholds and severity levels at which Signals in Git Integration for Jira Cloud flags at-risk sprints, issues, and pull requests.
 
 Last updated: March 2026
 
-Signals highlights sprints or issues not progressing as expected, drawing attention to potential delays. Managers can activate or deactivate risk alerts based on project requirements. Each risk has a configurable severity level that indicates its impact on the project.
+Signals in Git Integration for Jira Cloud highlights sprints or issues not progressing as expected, drawing attention to potential delays. Managers can activate or deactivate risk alerts based on project requirements. Each risk has a configurable severity level that indicates its impact on the project.
 
 When issues or sprints reach predefined thresholds, visual alerts appear on the timeline showing the risk severity. Use these alerts to assess, classify, and prioritize potential impacts on your project.
 
-This page explains how to configure Risk View Settings to highlight the risks that require immediate attention.
+Risk View Settings control which risks Signals highlights and at what severity.
 
 ### Configuring sprint risks
 
@@ -11289,14 +11297,14 @@ Use this setting to identify code reviews that need attention or may be blocking
 
 ---
 
-## How-to articles
+## Git Integration for Jira Cloud How-to Articles
 
 URL: https://help.gitkraken.com/git-integration-for-jira-cloud/how-to-articles-gij-cloud/
 Description: Browse step-by-step guides for Git Integration for Jira Cloud including pricing, configuration, and integration workflows.
 
 Last updated: March 2026
 
-The How-to Articles hub groups step-by-step Git Integration for Jira Cloud tasks that do not fit into a single setup or feature guide. Use this page when you need targeted instructions for pricing, SSH setup, JMESPath filtering, linking behavior, permissions, or reindex trigger workflows.
+The Git Integration for Jira Cloud how-to articles give step-by-step instructions for pricing, SSH setup, JMESPath filtering, linking behavior, permissions, and reindex triggers.
 
 ---
 
@@ -11325,7 +11333,7 @@ The How-to Articles hub groups step-by-step Git Integration for Jira Cloud tasks
 
 ---
 
-## Sales
+## Git Integration for Jira Cloud Pricing and Quotes
 
 URL: https://help.gitkraken.com/git-integration-for-jira-cloud/gijc-sales/
 Description: Get a quote and calculate pricing for Git Integration for Jira Cloud
@@ -11336,7 +11344,7 @@ Get a quote or calculate pricing for Git Integration for Jira Cloud through the 
 
 ---
 
-## How to get a quote?
+## Get a Quote for Git Integration for Jira Cloud
 
 URL: https://help.gitkraken.com/git-integration-for-jira-cloud/how-to-get-a-quote-gij-cloud/
 Description: Generate a pricing quote for Git Integration for Jira Cloud through the Atlassian Marketplace.
@@ -11365,7 +11373,7 @@ For details about licensing, see [Licensing Information, Migration and Transitio
 
 ---
 
-## How to Calculate Pricing
+## How to Calculate Git Integration for Jira Cloud Pricing
 
 URL: https://help.gitkraken.com/git-integration-for-jira-cloud/how-to-calculate-pricing-gij-cloud/
 Description: Calculate Git Integration for Jira Cloud pricing using the Atlassian Cloud Pricing Calculator or Marketplace.
@@ -11400,14 +11408,14 @@ Visit the [Atlassian Marketplace: Git Integration for Jira](https://marketplace.
 
 ---
 
-## Creating Personal Access Tokens
+## Creating Personal Access Tokens for Jira Cloud
 
 URL: https://help.gitkraken.com/git-integration-for-jira-cloud/creating-personal-access-tokens-gij-cloud/
 Description: Create personal access tokens (PATs) for GitHub, GitLab, Azure DevOps, TFS, and AWS CodeCommit to authenticate with Git Integration for Jira Cloud.
 
 Last updated: March 2026
 
-Personal access tokens (PATs) provide secure authentication for connecting git services to Git Integration for Jira Cloud. This page provides step-by-step instructions for creating PATs on each supported git host.
+Personal access tokens (PATs) provide secure authentication for connecting git services to Git Integration for Jira Cloud.
 
 * * *
 
@@ -11618,14 +11626,14 @@ Grant these [AWS CodeCommit IAM Policy actions](https://docs.aws.amazon.com/IAM/
 
 ---
 
-## Setting Project Permissions
+## Setting Project Permissions in Git Integration for Jira Cloud
 
 URL: https://help.gitkraken.com/git-integration-for-jira-cloud/setting-project-permissions-gij-cloud/
-Description: Configure project permissions to control which Jira projects can access Git integration data and repository content.
+Description: Limit which Jira projects can see repository data from a Git Integration for Jira Cloud integration or from a single connected repository.
 
 Last updated: March 2026
 
-Project permissions determine which Jira projects can access repository data from a Git Integration for Jira Cloud integration or from an individual connected repository. Use this page when you need to limit Git visibility by Jira project instead of exposing repository data to every project in the site.
+Project permissions determine which Jira projects can access repository data from a Git Integration for Jira Cloud integration or from an individual connected repository.
 
 | Permission scope | What it controls | Common use case |
 | :--- | :--- | :--- |
@@ -11689,14 +11697,14 @@ Limit which Jira projects can access a specific repository:
 
 ---
 
-## Hooks and Webhooks
+## Hooks and Webhooks in Git Integration for Jira Cloud
 
 URL: https://help.gitkraken.com/git-integration-for-jira-cloud/hooks-and-webhooks-gij-cloud/
 Description: Configure client-side hooks, server-side hooks, and indexing triggers for Git Integration for Jira Cloud.
 
 Last updated: March 2026
 
-This section covers hooks and webhooks supported by Git Integration for Jira Cloud. Use these features to enforce commit policies and enable real-time repository indexing.
+Git Integration for Jira Cloud supports client-side and server-side Git hooks that enforce commit policies, and webhooks that trigger near real-time repository indexing.
 
 ## Hook Types
 
@@ -11716,20 +11724,20 @@ Configure webhooks to trigger immediate reindexing of your repositories from rem
 
 ---
 
-## Commit-msg Hook
+## Commit-msg Hook for Git Integration for Jira Cloud
 
 URL: https://help.gitkraken.com/git-integration-for-jira-cloud/commit-msg-hook-gij-cloud/
-Description: Configure the commit-msg client-side hook to validate Jira ticket references in commit messages.
+Description: Install the commit-msg client-side hook for Git Integration for Jira Cloud, a local Python script that checks each commit message for a valid Jira ticket.
 
 Last updated: March 2026
 
-The commit-msg hook validates commit messages before they're accepted. Use this client-side hook to ensure all commits reference valid Jira tickets.
+The commit-msg hook validates commit messages before they're accepted. Use this client-side hook with Git Integration for Jira Cloud to ensure all commits reference valid Jira tickets.
 
 * * *
 
 ## Understand the Commit-msg Hook
 
-This hook enables developers to:
+The commit-msg hook enables developers to:
 
 - Commit code locally multiple times before pushing to the server
 - Merge auto-commits with auto-messages that don't reference Jira tickets
@@ -11845,14 +11853,14 @@ if err_msg:
 
 ---
 
-## Server-side Hook
+## Server-side Hook for Git Integration for Jira Cloud
 
 URL: https://help.gitkraken.com/git-integration-for-jira-cloud/server-side-hook-gij-cloud/
-Description: Configure server-side hooks to enforce Jira ticket policies on git pushes.
+Description: Server-side hooks for Git Integration for Jira Cloud reject pushes to your Git server when commit messages lack a valid Jira ticket key.
 
 Last updated: March 2026
 
-Server-side hooks enforce project policies by running scripts before and after pushes. Use these hooks to require valid Jira ticket references in commit messages.
+Server-side hooks enforce project policies by running scripts before and after pushes. Use these hooks with Git Integration for Jira Cloud to require valid Jira ticket references in commit messages.
 
 * * *
 
@@ -12029,10 +12037,10 @@ for c, msg in commits.iteritems():
 
 ---
 
-## Indexing Triggers
+## Indexing Triggers in Git Integration for Jira Cloud
 
 URL: https://help.gitkraken.com/git-integration-for-jira-cloud/indexing-triggers-gij-cloud/
-Description: Configure indexing triggers (webhooks) to enable real-time repository updates in Git Integration for Jira Cloud.
+Description: Indexing triggers (webhooks) in Git Integration for Jira Cloud reindex your repositories in near real time instead of waiting for the next polling interval.
 
 Last updated: March 2026
 
@@ -12040,7 +12048,7 @@ Last updated: March 2026
 
 ## Understand Indexing Triggers
 
-Indexing triggers (webhooks) activate immediate reindexing of your repositories from remote systems. Your git server sends near real-time data to Jira when git data changes, providing much faster updates than the default 5-minute polling interval.
+Indexing triggers (webhooks) in Git Integration for Jira Cloud activate immediate reindexing of your repositories from remote systems. Your git server sends near real-time data to Jira when git data changes, providing much faster updates than the default 5-minute polling interval.
 
 ### Common trigger events
 
@@ -12127,7 +12135,7 @@ Three webhook URL levels are available:
 
 ### Install Level (Recommended)
 
-This default webhook URL triggers events for all configured repositories. It's the easiest to configure.
+The install-level webhook URL is the default and triggers events for all configured repositories. It's the easiest to configure.
 
 **Access location:** Git Integration sidebar ➜ **Indexing triggers**
 
@@ -12135,7 +12143,7 @@ This default webhook URL triggers events for all configured repositories. It's t
 
 ### Integration Level
 
-This webhook URL triggers events only for repositories within a specific integration.
+The integration-level webhook URL triggers events only for repositories within a specific integration.
 
 **Access location:** Manage integrations page ➜ ![](/wp-content/uploads/actions-icon.png) **Actions** ➜ **Edit integration** ➜ **Feature Settings**
 
@@ -12147,7 +12155,7 @@ Or: Manage integrations page ➜ click an integration ➜ **Feature Settings**
 
 ### Repository Level
 
-This webhook URL triggers events only for a single repository.
+The repository-level webhook URL triggers events only for a single repository.
 
 **Access location:** Manage repository page ➜ click a repository ➜ **Webhook URL** field
 
@@ -12159,12 +12167,14 @@ This webhook URL triggers events only for a single repository.
 
 ---
 
-## Adding webhooks for GitHub repository
+## Adding Webhooks for GitHub Repositories in Jira Cloud
 
 URL: https://help.gitkraken.com/git-integration-for-jira-cloud/adding-webhooks-for-github-repository-gij-cloud/
-Description: Configure webhooks for GitHub repositories in Git Integration for Jira Cloud.
+Description: Add a GitHub webhook for pushes and pull requests, or let Git Integration for Jira Cloud register it automatically if you connect GitHub as a repository admin.
 
 Last updated: March 2026
+
+Add a webhook to a GitHub repository so Git Integration for Jira Cloud receives its push and pull request events. When the connecting GitHub user is the organization owner or has repository admin rights, Git Integration for Jira Cloud registers these indexing triggers automatically.
 
 > **Note:** **Supported webhook events:**
 >
@@ -12237,10 +12247,10 @@ Indexing triggers are automatically registered for each GitHub repository connec
 
 ---
 
-## Webhook GitHub Organization support
+## GitHub Organization Webhooks in Git Integration for Jira Cloud
 
 URL: https://help.gitkraken.com/git-integration-for-jira-cloud/webhook-github-organization-support-gij-cloud/
-Description: Configure organization-level webhooks in GitHub to automatically register webhooks for all repositories.
+Description: Instead of one webhook per repository, add a single GitHub organization webhook that sends events from every repository to Git Integration for Jira Cloud.
 
 Last updated: March 2026
 
@@ -12279,12 +12289,14 @@ All repositories in the organization will now send webhook events to Git Integra
 
 ---
 
-## Adding webhooks for GitLab repository
+## Adding GitLab Webhooks for Git Integration for Jira Cloud
 
 URL: https://help.gitkraken.com/git-integration-for-jira-cloud/adding-webhooks-for-gitlab-repository-gij-cloud/
-Description: Configure webhooks for GitLab repositories in Git Integration for Jira Cloud.
+Description: Paste the Git Integration for Jira Cloud secret URL into a GitLab repository webhook and turn on push and merge request events.
 
 Last updated: March 2026
+
+In GitLab, a repository webhook that uses the Secret URL from Git Integration for Jira Cloud can send push events, merge request events, or both.
 
 > **Tip:** **Supported webhook events:**
 >
@@ -12333,12 +12345,14 @@ To receive both push and merge request events:
 
 ---
 
-## Adding webhooks for Azure DevOps Server | TFS
+## Adding Azure DevOps Server (TFS) Webhooks for Jira Cloud
 
 URL: https://help.gitkraken.com/git-integration-for-jira-cloud/adding-webhooks-for-azure-devops-server-tfs-gij-cloud/
-Description: Configure webhooks for Azure DevOps Server (TFS) in Git Integration for Jira Cloud.
+Description: Service hooks in Azure DevOps Server send code push and pull request events to the indexing triggers URL in Git Integration for Jira Cloud.
 
 Last updated: March 2026
+
+On Azure DevOps Server, create a Web Hooks service hook in your project settings for each event that Git Integration for Jira Cloud should receive.
 
 > **Note:** **Supported webhook events:**
 >
@@ -12417,12 +12431,14 @@ Repeat steps 3-9 for each event type, changing only the trigger event in step 5a
 
 ---
 
-## Adding webhooks for Azure DevOps Repos | VSTS
+## Adding Azure DevOps Repos (VSTS) Webhooks for Jira Cloud
 
 URL: https://help.gitkraken.com/git-integration-for-jira-cloud/adding-webhooks-for-azure-devops-repos-vsts-gij-cloud/
-Description: Configure webhooks for Azure DevOps Repos (VSTS) in Git Integration for Jira Cloud.
+Description: Set up an Azure DevOps service hook for each code push and pull request event you want Git Integration for Jira Cloud to receive.
 
 Last updated: March 2026
+
+Azure DevOps Repos sends code push and pull request events to Git Integration for Jira Cloud through service hooks, with one Web Hooks subscription per event.
 
 > **Note:** **Supported webhook events:**
 >
@@ -12501,12 +12517,14 @@ Repeat steps 3-9 for each event type, changing only the trigger event in step 5a
 
 ---
 
-## Adding webhooks for Bitbucket Cloud
+## Bitbucket Cloud Webhooks for Git Integration for Jira Cloud
 
 URL: https://help.gitkraken.com/git-integration-for-jira-cloud/adding-webhooks-for-bitbucket-cloud-gij-cloud/
-Description: Configure webhooks for Bitbucket Cloud repositories in Git Integration for Jira Cloud.
+Description: For Bitbucket Cloud, add a repository webhook with the Git Integration for Jira Cloud secret URL and trigger it on pushes and, optionally, pull requests.
 
 Last updated: March 2026
+
+A Bitbucket Cloud repository webhook sends pushes, and optionally pull request events, to the Secret URL from Git Integration for Jira Cloud.
 
 > **Note:** **Supported webhook events:**
 >
@@ -12559,10 +12577,10 @@ For pull request events, configure three separate triggers:
 
 ---
 
-## Adding webhooks to AWS CodeCommit
+## Adding Webhooks to AWS CodeCommit for Jira Cloud
 
 URL: https://help.gitkraken.com/git-integration-for-jira-cloud/adding-webhooks-to-aws-codecommit-gij-cloud/
-Description: Configure webhooks for AWS CodeCommit repositories in Git Integration for Jira Cloud.
+Description: AWS CodeCommit sends webhook notifications through an Amazon SNS topic, which you subscribe to the Git Integration for Jira Cloud webhook URL.
 
 Last updated: March 2026
 
@@ -12578,7 +12596,7 @@ Last updated: March 2026
 
 ## Create an SNS Topic
 
-AWS CodeCommit uses SNS (Simple Notification Service) topics to send webhook notifications.
+AWS CodeCommit uses SNS (Simple Notification Service) topics to send webhook notifications to Git Integration for Jira Cloud.
 
 1. Log in to your AWS Console with an admin or poweruser account.
 
@@ -12672,10 +12690,10 @@ If errors appear, verify your AWS trigger settings and reindex the integration.
 
 ---
 
-## Adding webhooks for Gerrit
+## Adding Webhooks for Gerrit in Git Integration for Jira Cloud
 
 URL: https://help.gitkraken.com/git-integration-for-jira-cloud/adding-webhooks-for-gerrit-gij-cloud/
-Description: Configure webhooks for Gerrit repositories in Git Integration for Jira Cloud.
+Description: Install the Gerrit webhook plugin, then use curl to add a webhook that points to your Git Integration for Jira Cloud indexing triggers URL.
 
 Last updated: March 2026
 
@@ -12764,14 +12782,14 @@ Replace `repository-origin` with your repository's origin URL.
 
 ---
 
-## Creating indexing triggers for a single repository
+## Creating Indexing Triggers for a Single Repository in Jira Cloud
 
 URL: https://help.gitkraken.com/git-integration-for-jira-cloud/creating-indexing-triggers-for-a-single-repository-gij-cloud/
-Description: Create indexing triggers for individual repositories using webhooks with Git Integration for Jira Cloud.
+Description: Send a POST request from a continuous integration service to reindex one repository in Git Integration for Jira Cloud right away.
 
 Last updated: March 2026
 
-Create an indexing trigger for any individual repository. Use this with continuous integration services to trigger immediate reindexing.
+Create an indexing trigger for any individual repository in Git Integration for Jira Cloud. Use this with continuous integration services to trigger immediate reindexing.
 
 ## Required Headers
 
@@ -12812,14 +12830,14 @@ Create a `payload.json` file with the repository origin:
 
 ---
 
-## How to Create Reindex Triggers for a Single Repository
+## Reindex a Single Repository with a Webhook in Jira Cloud
 
 URL: https://help.gitkraken.com/git-integration-for-jira-cloud/how-to-create-reindex-triggers-for-a-single-repository-gij-cloud/
 Description: Create webhook triggers to reindex a single repository in Git Integration for Jira Cloud.
 
 Last updated: March 2026
 
-Create a webhook that triggers reindexing for a specific repository by following these requirements.
+Create a webhook that triggers reindexing for a specific repository in Git Integration for Jira Cloud.
 
 ## Requirements
 
@@ -12855,10 +12873,10 @@ After sending the webhook request, the repository enters the indexing queue. You
 
 ---
 
-## Working with JMESPath Filters
+## Working with JMESPath Filters in Git Integration for Jira Cloud
 
 URL: https://help.gitkraken.com/git-integration-for-jira-cloud/working-with-jmespath-filters-gij-cloud/
-Description: Learn how to use JMESPath query language to filter API results and control which repositories are integrated with Jira Cloud.
+Description: Set a JMESPath filter when you add an integration, or later in its settings, to control which repositories Git Integration for Jira Cloud connects.
 
 Last updated: March 2026
 
@@ -12906,16 +12924,16 @@ JMESPath filters work with these git services:
 
 ---
 
-## GitHub.com | GitHub Enterprise JMESPath filter examples
+## JMESPath Filters for GitHub.com and GitHub Enterprise in Jira Cloud
 
 URL: https://help.gitkraken.com/git-integration-for-jira-cloud/github-com-github-enterprise-jmespath-filter-examples-gij-cloud/
-Description: Step-by-step guide to GitHub.com | GitHub Enterprise JMESPath filter examples in Git Integration for Jira Cloud for GitHub.com, GitHub, for Jira Cloud users.
+Description: Include or exclude GitHub.com and GitHub Enterprise repositories by name in Git Integration for Jira Cloud with example JMESPath filters.
 
 Last updated: March 2026
 
 ![](/wp-content/uploads/gij-github-mobile-logo-dark.png)
 
-An optional JMESPath filter can be configured when adding GitHub integration or repositories.
+An optional JMESPath filter can be configured when adding GitHub integration or repositories to Git Integration for Jira Cloud.
 
 ### 1. Contains (include)
 
@@ -12959,16 +12977,16 @@ Lists repositories with names that starts with `'git'` or ends with `'test'`.
 
 ---
 
-## GitLab.com | GitLab CE/EE JMESPath filter examples
+## GitLab.com and GitLab CE/EE JMESPath Filter Examples for Jira Cloud
 
 URL: https://help.gitkraken.com/git-integration-for-jira-cloud/gitlab-com-gitlab-ce-ee-jmespath-filter-examples-gij-cloud/
-Description: Step-by-step guide to GitLab.com | GitLab CE/EE JMESPath filter examples in Git Integration for Jira Cloud for GitLab CE/EE, GitLab.com, GitLab, for Jira Cloud users.
+Description: When you connect GitLab.com or GitLab CE/EE to Git Integration for Jira Cloud, a JMESPath filter can select repositories by name or project tag.
 
 Last updated: March 2026
 
 ![](/wp-content/uploads/gitlab-mobile-custom1.png)
 
-An optional JMESPath filter can be configured when adding GitLab integration or repositories.
+Git Integration for Jira Cloud accepts an optional JMESPath filter when you add a GitLab integration or repositories.
 
 ### 1\. Contains (include)
 
@@ -13044,16 +13062,16 @@ Lists only repositories from projects that have existing repositories.
 
 ---
 
-## Microsoft | VSTS | TFS | Azure Repos JMESPath filter examples
+## Azure Repos (VSTS, TFS) JMESPath Filter Examples for Jira Cloud
 
 URL: https://help.gitkraken.com/git-integration-for-jira-cloud/microsoft-vsts-tfs-azure-repos-jmespath-filter-examples-gij-cloud/
-Description: Step-by-step guide to Microsoft | VSTS | TFS | Azure Repos JMESPath filter examples in Git Integration for Jira Cloud for Azure DevOps Server, Azure DevOps, for Jira Cloud users.
+Description: Filter the Azure Repos repositories that Git Integration for Jira Cloud lists by name, project, project state, or visibility with a JMESPath expression.
 
 Last updated: March 2026
 
 ![](/wp-content/uploads/azure2-logo.png)
 
-An optional JMESPath filter can be configured when adding Azure Repos integration or repositories.
+When adding Azure Repos integration or repositories to Git Integration for Jira Cloud, you can configure an optional JMESPath filter.
 
 ### 1\. Contains (include)
 
@@ -13105,16 +13123,16 @@ Lists repositories with names that starts with `'git'` or ends with `'test'`.
 
 ---
 
-## Bitbucket JMESPath filter examples
+## Bitbucket JMESPath Filter Examples for Jira Cloud
 
 URL: https://help.gitkraken.com/git-integration-for-jira-cloud/bitbucket-jmespath-filter-examples-gij-cloud/
-Description: Step-by-step guide to Bitbucket JMESPath filter examples in Git Integration for Jira Cloud for Bitbucket, for Jira Cloud users.
+Description: Bitbucket JMESPath filters in Git Integration for Jira Cloud list repositories by name, and they apply to repositories only, not workspaces.
 
 Last updated: March 2026
 
 ![](/wp-content/uploads/bitbucket-mobile2.png)
 
-An optional JMESPath filter can be configured when adding Bitbucket integration or repositories.
+In Git Integration for Jira Cloud, an optional JMESPath filter can be configured when adding Bitbucket integration or repositories.
 - <b style='background-color:#EAE5FE; padding:1px 5px; color:#412C92; border-radius:3px; margin: 0 5px; font-size: small;'>IMPORTANT** JMESPath filters are only applied to repositories, not workspaces.
 
 ### 1\. Contains (include)
@@ -13167,7 +13185,7 @@ Lists repositories with names `'repo1name'` and `'repo2name'`.
 
 ---
 
-## Working with Custom API Path
+## Working with Custom API Path in Git Integration for Jira Cloud
 
 URL: https://help.gitkraken.com/git-integration-for-jira-cloud/working-with-custom-api-path-gij-cloud/
 Description: Configure Custom API Path to filter and retrieve specific repositories from GitHub, GitLab, and Bitbucket integrations in Git Integration for Jira Cloud.
@@ -13373,7 +13391,7 @@ For more information, see the [GitLab API documentation](https://docs.gitlab.com
 
 ## Bitbucket Cloud Examples
 
-The default behavior now is scanning all available workspaces and fetching repositories for each one of those if no api is specified.
+When no Custom API Path is specified for Bitbucket Cloud, Git Integration for Jira scans all available workspaces and fetches the repositories in each one.
 
 ### List Repositories for a Workspace
 
@@ -13392,7 +13410,7 @@ Returns repositories for the specified workspace ID.
 
 ---
 
-## Allow list (whitelist) GIJ Cloud
+## Allow List (Whitelist) for Git Integration for Jira Cloud
 
 URL: https://help.gitkraken.com/git-integration-for-jira-cloud/allow-list-whitelist-bigbrassband-cloud-gij-cloud/
 Description: Configure firewall settings to allow Git Integration for Jira Cloud to access your self-hosted git repositories.
@@ -13403,7 +13421,7 @@ Last updated: March 2026
 >
 > GitKraken does not host Jira Server or Jira Data Center products.
 
-If your firewall or proxy server restricts outbound connections, add the IP addresses listed below to your allow list. This configuration enables GIJ Cloud applications to connect to your private git server (GitHub Enterprise, GitLab CE/EE, Microsoft TFS, Azure DevOps Server, Gerrit, Bitbucket Server, or a plain git server).
+If your firewall or proxy server restricts outbound connections, add the IP addresses listed below to your allow list. This configuration enables Git Integration for Jira Cloud and Dev Info for Jira Cloud to connect to your private git server (GitHub Enterprise, GitLab CE/EE, Microsoft TFS, Azure DevOps Server, Gerrit, Bitbucket Server, or a plain git server).
 
 Alternatively, use the [Webhook indexing feature](#webhooks-indexing-integration-for-private-networks) to avoid incoming API requests.
 
@@ -13557,12 +13575,14 @@ Contact [GIJ Cloud Support](https://help.gitkraken.com/git-integration-for-jira-
 
 ---
 
-## Require Personal Access Tokens for user actions (create branch/pull request)
+## Require Personal Access Tokens in Git Integration for Jira Cloud
 
 URL: https://help.gitkraken.com/git-integration-for-jira-cloud/require-personal-access-tokens-for-user-actions-create-branch-pull-request-gij-cloud/
 Description: Configure Git Integration for Jira Cloud to require personal access tokens for user actions like creating branches and pull requests.
 
 Last updated: March 2026
+
+Jira administrators can set Git Integration for Jira Cloud to require a personal access token from each user who creates a branch or pull request, so the action is attributed to that user's git service account instead of the integration account.
 
 * * *
 
@@ -13641,7 +13661,7 @@ User attribution with personal access tokens works with these integrations:
 ## Connecting SSH Git Repositories to Jira Cloud
 
 URL: https://help.gitkraken.com/git-integration-for-jira-cloud/connecting-ssh-git-repositories-to-jira-cloud-gij-cloud/
-Description: Learn how to connect SSH git repositories to Jira Cloud, including SSH key generation and configuration.
+Description: Generate a 4096-bit RSA SSH key pair and connect an SSH git repository to Jira Cloud as a plain git repository with Git Integration for Jira.
 
 Last updated: March 2026
 
@@ -13726,14 +13746,14 @@ The connected repository appears in your git configuration page.
 
 ---
 
-## Troubleshooting articles
+## Troubleshooting Git Integration for Jira Cloud
 
 URL: https://help.gitkraken.com/git-integration-for-jira-cloud/troubleshooting-articles-gij-cloud/
-Description: Solutions and workarounds for common issues with Git Integration for Jira Cloud.
+Description: Fix missing commits, license errors, self-hosted connection failures, Azure DevOps OAuth errors, and invalid SSH keys in Git Integration for Jira Cloud.
 
 Last updated: March 2026
 
-This collection of troubleshooting guides provides workarounds and solutions for common issues with Git Integration for Jira Cloud.
+Common Git Integration for Jira Cloud issues fall into 5 areas: missing commits, licensing and installation errors, self-hosted connection problems, Azure DevOps issues, and SSH or reindexing errors. For each area, the table lists what to check first.
 
 | Problem area | Check first | Primary audience | Related topic |
 | :--- | :--- | :--- | :--- |
@@ -14052,7 +14072,7 @@ Azure repository list is empty after integration, but status shows INDEXED.
 1. Switch from OAuth to personal access token authentication.
 2. Verify PAT configuration per [Creating Personal Access Tokens](/git-integration-for-jira-cloud/creating-personal-access-tokens-gij-cloud).
 
-If the problem persists, see the Azure DevOps OAuth troubleshooting sections above.
+If the problem persists, see the Azure DevOps OAuth troubleshooting sections.
 
 ## Reconnecting Azure DevOps and VSTS OAuth integrations
 
@@ -14078,14 +14098,14 @@ Microsoft OAuth app client secrets expire after 5 years. All customers must reco
 
 ---
 
-## Known Issues (GIJ Cloud)
+## Known Issues in Git Integration for Jira Cloud
 
 URL: https://help.gitkraken.com/git-integration-for-jira-cloud/known-issues-gij-cloud/
-Description: Known issues and workarounds for Git Integration for Jira Cloud.
+Description: Known issues in Git Integration for Jira Cloud include a 10,000-repository limit per integration, a 2GB object limit, and SSH limits on Automation triggers.
 
 Last updated: March 2026
 
-This page documents known issues and limitations in Git Integration for Jira Cloud along with available workarounds.
+Git Integration for Jira Cloud has known issues and limitations in repository and object size, Smart Commits, Microsoft integrations, SSH automation, and web linking. The table summarizes each area and its workaround status.
 
 | Issue area | Affected scope | Impact | Workaround status |
 | :--- | :--- | :--- | :--- |
@@ -14202,14 +14222,14 @@ _Reference: GITCL-3981_
 
 ---
 
-## Frequently Asked Questions
+## Git Integration for Jira Cloud FAQ
 
 URL: https://help.gitkraken.com/git-integration-for-jira-cloud/frequently-asked-questions-gij-cloud/
 Description: Find answers to common questions about Git Integration for Jira Cloud, including setup, configuration, and troubleshooting.
 
 Last updated: March 2026
 
-Find answers to questions asked by Git Integration for Jira app users. Use the table of contents below to jump to a specific topic.
+The Git Integration for Jira Cloud FAQ answers common questions about installation, linking commits to Jira issues, SSH, reindexing, and pricing.
 
 Contact our [support team](https://help.gitkraken.com/git-integration-for-jira-cloud/gij-cloud-contact-support/) if you don't see what you're looking for.
 
@@ -14454,14 +14474,14 @@ Include this information in support requests.
 
 ---
 
-## GIJ Terms and Conditions
+## Git Integration for Jira Cloud Support Terms and Conditions
 
 URL: https://help.gitkraken.com/git-integration-for-jira-cloud/sla-terms-and-conditions-gij-cloud/
-Description: Support coverage, commitments, and service level agreements for Git Integration for Jira.
+Description: GitKraken's service level agreements for Git Integration for Jira Cloud set support hours, response times for each edition, and what support covers.
 
 Last updated: March 2026
 
-GitKraken's goal is to ensure you can use Git Integration for Jira (GIJ) effortlessly and with minimal friction. This page covers terms and conditions for Git Integration for Jira Cloud.
+The terms and conditions for Git Integration for Jira Cloud (GIJ) set out GitKraken's support hours, response times for each edition, the scope of technical support, and what the SLA does not cover.
 
 Contact us via [Support](https://help.gitkraken.com/git-integration-for-jira-cloud/gij-cloud-contact-support/).
 

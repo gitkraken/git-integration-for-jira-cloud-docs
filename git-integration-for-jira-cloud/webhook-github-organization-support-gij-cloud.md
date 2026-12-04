@@ -1,6 +1,8 @@
 ---
-title: "Webhook GitHub Organization support"
-description: "Configure organization-level webhooks in GitHub to automatically register webhooks for all repositories."
+title: "GitHub Organization Webhooks in Git Integration for Jira Cloud"
+description: "Instead of one webhook per repository, add a single GitHub organization webhook that sends events from every repository to Git Integration for Jira Cloud."
+post_date: "2022-05-04 18:59:37"
+post_excerpt: "Instead of one webhook per repository, add a single GitHub organization webhook that sends events from every repository to Git Integration for Jira Cloud."
 product: "Git Integration for Jira Cloud"
 feature: "Webhook GitHub Organization support"
 content_type: "how-to"
@@ -23,6 +25,7 @@ custom_fields:
     nav_parent: "adding-webhooks-for-github-repository-gij-cloud"
     page_type: "content"
     git_hosts: ["github", "github-enterprise"]
+    rank_math_description: "Instead of one webhook per repository, add a single GitHub organization webhook that sends events from every repository to Git Integration for Jira Cloud."
 ---
 <kbd>Last updated: March 2026</kbd>
 

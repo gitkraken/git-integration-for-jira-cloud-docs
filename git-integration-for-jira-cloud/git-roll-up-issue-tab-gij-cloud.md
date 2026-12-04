@@ -1,6 +1,8 @@
 ---
-title: "Git Roll Up Issue Tab (Features)"
-description: "Learn how to use the Git Roll Up Issue Tab to view commit summaries, file changes, and developer activity in Jira issues."
+title: "Git Roll Up Issue Tab in Git Integration for Jira Cloud"
+description: "Open the Git Roll Up Issue tab in Git Integration for Jira Cloud to see which files changed in a Jira issue's commits, by how many lines, and by whom."
+post_date: "2022-05-04 19:35:45"
+post_excerpt: "Open the Git Roll Up Issue tab in Git Integration for Jira Cloud to see which files changed in a Jira issue's commits, by how many lines, and by whom."
 product: "Git Integration for Jira Cloud"
 feature: "Git Roll Up Issue Tab (Features)"
 content_type: "concept"
@@ -25,6 +27,7 @@ custom_fields:
     card_icon: "stack-2"
     card_color: "green"
     card_description: "Learn how to use the Git Roll Up Issue Tab to view commit summaries, file changes, and developer activity in Jira issues"
+    rank_math_description: "Open the Git Roll Up Issue tab in Git Integration for Jira Cloud to see which files changed in a Jira issue's commits, by how many lines, and by whom."
 ---
 <kbd>Last updated: March 2026</kbd>
 
@@ -39,7 +42,7 @@ custom_fields:
 
 ## Introduction
 
-The Git Roll Up Issue tab displays a summary of the files, lines, and developers who made changes in the commits associated with the Jira issue.
+The Git Roll Up Issue tab in Git Integration for Jira Cloud displays a summary of the files, lines, and developers who made changes in the commits associated with the Jira issue.
 
 Notable sections include:
 

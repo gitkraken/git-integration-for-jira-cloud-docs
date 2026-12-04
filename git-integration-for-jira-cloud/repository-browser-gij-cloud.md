@@ -1,6 +1,8 @@
 ---
-title: "Repository browser"
-description: "View and browse Git repositories in Jira Cloud using the Repository browser"
+title: "Repository Browser in Git Integration for Jira Cloud"
+description: "The Repository Browser in Git Integration for Jira Cloud lists your connected repositories and lets you browse their commits and compare branches or tags."
+post_date: "2022-05-03 15:02:03"
+post_excerpt: "The Repository Browser in Git Integration for Jira Cloud lists your connected repositories and lets you browse their commits and compare branches or tags."
 product: "Git Integration for Jira Cloud"
 feature: "Repository browser"
 content_type: "integration"
@@ -25,10 +27,11 @@ custom_fields:
     card_icon: "folders"
     card_color: "blue"
     card_description: "View and browse Git repositories in Jira Cloud using the Repository browser"
+    rank_math_description: "The Repository Browser in Git Integration for Jira Cloud lists your connected repositories and lets you browse their commits and compare branches or tags."
 ---
 <kbd>Last updated: March 2026</kbd>
 
-The **Repository Browser** allows users to view git repositories of configured projects via the **Git** menu on the Jira dashboard.
+The **Repository Browser** in Git Integration for Jira Cloud allows users to view git repositories of configured projects from the **Apps** menu in Jira.
 
 &nbsp;
 
@@ -78,7 +81,7 @@ On any Jira Cloud page, go to Side Menu ➜ Apps ➜ **Git Integration for Jira*
 - The list table displays git repositories, recent issues updated by users, and the last commits made.
 - Click **Manage integrations** at the top right of the screen to open the git integration configuration page.
 - Use the search bar to find repositories that contain the specified name.
-- Click a git repository name to browse its contents. See [Repository view](#repository-view---viewing-list-of-commits) below.
+- Click a git repository name to browse its contents. See [Repository view](#repository-view---viewing-list-of-commits).
 - Click the GitKraken icon under the Actions column to view the selected repository in the GitKraken git client app.
 - Use the page navigation at the bottom right of the list to display the next page.
 - Click **User Settings** to access the [User settings](/git-integration-for-jira-cloud/user-settings-gij-cloud) page for setting up connected apps, default repositories, default branches, and personal access tokens configuration.

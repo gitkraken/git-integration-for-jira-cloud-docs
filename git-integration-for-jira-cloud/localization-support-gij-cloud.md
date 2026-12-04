@@ -1,6 +1,8 @@
 ---
-title: "Localization support"
-description: "Supported languages for Git Integration for Jira Cloud"
+title: "Localization Support in Git Integration for Jira Cloud"
+description: "Git Integration for Jira Cloud is available in German, Polish, French, Russian, Japanese, Chinese, and Spanish, which you choose in your account preferences."
+post_date: "2022-05-03 15:02:03"
+post_excerpt: "Git Integration for Jira Cloud is available in German, Polish, French, Russian, Japanese, Chinese, and Spanish, which you choose in your account preferences."
 product: "Git Integration for Jira Cloud"
 feature: "Localization support"
 content_type: "integration"
@@ -25,10 +27,11 @@ custom_fields:
     card_icon: "language"
     card_color: "blue"
     card_description: "Supported languages for Git Integration for Jira Cloud"
+    rank_math_description: "Git Integration for Jira Cloud is available in German, Polish, French, Russian, Japanese, Chinese, and Spanish, which you choose in your account preferences."
 ---
 <kbd>Last updated: March 2026</kbd>
 
-Unicode characters are supported and displayed properly.
+Git Integration for Jira Cloud displays Unicode characters properly and is available in 7 languages, which you select under **Language & Region** in your account preferences.
 
 The following languages are available for Git Integration for Jira:
 

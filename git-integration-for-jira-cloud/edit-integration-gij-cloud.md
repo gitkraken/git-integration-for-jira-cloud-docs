@@ -1,6 +1,8 @@
 ---
-title: "Edit integration settings"
-description: "How to configure integration connection and feature settings"
+title: "Edit Integration Settings in Git Integration for Jira Cloud"
+description: "Change an integration's connection settings, feature settings, and chosen repositories in Git Integration for Jira Cloud."
+post_date: "2022-05-04 16:22:04"
+post_excerpt: "Change an integration's connection settings, feature settings, and chosen repositories in Git Integration for Jira Cloud."
 product: "Git Integration for Jira Cloud"
 feature: "Edit integration settings"
 content_type: "integration"
@@ -22,10 +24,11 @@ custom_fields:
     nav_order: 20
     nav_parent: "managing-integration-or-repository-configuration-gij-cloud"
     page_type: "content"
+    rank_math_description: "Change an integration's connection settings, feature settings, and chosen repositories in Git Integration for Jira Cloud."
 ---
 <kbd>Last updated: March 2026</kbd>
 
-On the Manage integrations page, click <img src='/wp-content/uploads/actions-icon.png' style='margin: 0 3px' /> Actions ➜ **Edit integration** for the selected integration to open its configuration page.
+On the Manage integrations page of Git Integration for Jira Cloud, click <img src='/wp-content/uploads/actions-icon.png' style='margin: 0 3px' /> Actions ➜ **Edit integration** for the selected integration to open its configuration page.
 
 ![](/wp-content/uploads/gij-gitcloud-manage-integration-actions-edit-cfg-2025.png)
 

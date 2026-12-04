@@ -1,6 +1,8 @@
 ---
-title: "Working with JMESPath Filters"
-description: "Learn how to use JMESPath query language to filter API results and control which repositories are integrated with Jira Cloud."
+title: "Working with JMESPath Filters in Git Integration for Jira Cloud"
+description: "Set a JMESPath filter when you add an integration, or later in its settings, to control which repositories Git Integration for Jira Cloud connects."
+post_date: "2022-05-04 18:33:27"
+post_excerpt: "Set a JMESPath filter when you add an integration, or later in its settings, to control which repositories Git Integration for Jira Cloud connects."
 product: "Git Integration for Jira Cloud"
 feature: "Working with JMESPath Filters"
 content_type: "integration"
@@ -25,6 +27,7 @@ custom_fields:
     card_icon: "filter"
     card_color: "amber"
     card_description: "Learn how to use JMESPath query language to filter API results and control which repositories are integrated with Jira Cloud"
+    rank_math_description: "Set a JMESPath filter when you add an integration, or later in its settings, to control which repositories Git Integration for Jira Cloud connects."
 ---
 <kbd>Last updated: March 2026</kbd>
 

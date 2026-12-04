@@ -1,6 +1,8 @@
 ---
-title: "Gerrit"
-description: "Learn how to integrate Gerrit git repositories with Jira Cloud using Git Integration for Jira."
+title: "Connect Gerrit to Jira Cloud with Git Integration for Jira"
+description: "Connect a Gerrit server to Git Integration for Jira Cloud with its Host URL and a Gerrit user name and password or token, then view commits on Jira issues."
+post_date: "2022-05-04 17:54:54"
+post_excerpt: "Connect a Gerrit server to Git Integration for Jira Cloud with its Host URL and a Gerrit user name and password or token, then view commits on Jira issues."
 product: "Git Integration for Jira Cloud"
 feature: "Gerrit"
 content_type: "integration"
@@ -26,6 +28,7 @@ custom_fields:
     card_color: "purple"
     card_description: "Learn how to integrate Gerrit git repositories with Jira Cloud using Git Integration for Jira"
     git_hosts: ["gerrit"]
+    rank_math_description: "Connect a Gerrit server to Git Integration for Jira Cloud with its Host URL and a Gerrit user name and password or token, then view commits on Jira issues."
 ---
 <kbd>Last updated: March 2026</kbd>
 
@@ -39,7 +42,7 @@ custom_fields:
 
 # Integrate Gerrit with Jira Cloud
 
-Quickly learn how to connect Gerrit git repositories via Git Integration for Jira Cloud.
+Gerrit repositories connect to Jira Cloud when you add a **Gerrit (self-managed)** integration in Git Integration for Jira Cloud with your server's Host URL and a user name and password or token.
 
 <br>
 <br>
@@ -96,7 +99,7 @@ The Gerrit git repositories are now connected to Jira Cloud.
 
 BigBrassBand recommends to use the Git service integration for Gerrit.
 
-Use this section for setting up single repository connections or connecting single repositories via SSH.
+Connect a single Gerrit repository to Jira manually, including over SSH.
 
 Login to your Gerrit account. Obtain the repository URL from the Gerrit repository project page. Use either SSH or Anonymous HTTPS.
 

@@ -1,6 +1,8 @@
 ---
-title: "Edit nested repository settings"
-description: "How to modify nested repository configuration settings"
+title: "Edit Nested Repository Settings in Git Integration for Jira Cloud"
+description: "Nested repository settings in Git Integration for Jira Cloud cover the display name, origin, credentials, main branch, tags, and Smart Commits."
+post_date: "2025-04-30 14:20:46"
+post_excerpt: "Nested repository settings in Git Integration for Jira Cloud cover the display name, origin, credentials, main branch, tags, and Smart Commits."
 product: "Git Integration for Jira Cloud"
 feature: "Edit nested repository settings"
 content_type: "integration"
@@ -22,10 +24,11 @@ custom_fields:
     nav_order: 40
     nav_parent: "managing-integration-or-repository-configuration-gij-cloud"
     page_type: "content"
+    rank_math_description: "Nested repository settings in Git Integration for Jira Cloud cover the display name, origin, credentials, main branch, tags, and Smart Commits."
 ---
 <kbd>Last updated: March 2026</kbd>
 
-Modify nested repository settings via the Manage repositories page.
+Modify nested repository settings in Git Integration for Jira Cloud via the Manage repositories page.
 
 1.  Go to the **Manage repositories** configuration page and navigate to the nested repository to manage. Click &nbsp;<img src='/wp-content/uploads/actions-icon.png' /> Action ➜ **Edit repository**.
 

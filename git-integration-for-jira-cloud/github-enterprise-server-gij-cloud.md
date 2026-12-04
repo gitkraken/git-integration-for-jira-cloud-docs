@@ -1,6 +1,8 @@
 ---
-title: "GitHub Enterprise Server"
-description: "How to integrate GitHub Enterprise Server repositories with Jira Cloud"
+title: "GitHub Enterprise Server with Git Integration for Jira Cloud"
+description: "For self-hosted GitHub Enterprise Server, Git Integration for Jira Cloud connects repositories to Jira Cloud with the Host URL and a personal access token."
+post_date: "2022-05-04 17:54:54"
+post_excerpt: "For self-hosted GitHub Enterprise Server, Git Integration for Jira Cloud connects repositories to Jira Cloud with the Host URL and a personal access token."
 product: "Git Integration for Jira Cloud"
 feature: "GitHub Enterprise Server"
 content_type: "integration"
@@ -26,6 +28,7 @@ custom_fields:
     card_color: "purple"
     card_description: "How to integrate GitHub Enterprise Server repositories with Jira Cloud"
     git_hosts: ["github-enterprise"]
+    rank_math_description: "For self-hosted GitHub Enterprise Server, Git Integration for Jira Cloud connects repositories to Jira Cloud with the Host URL and a personal access token."
 ---
 <kbd>Last updated: March 2026</kbd>
 
@@ -46,7 +49,7 @@ custom_fields:
 
 # Integrate GitHub Enterprise Server with Jira Cloud
 
-Quickly learn how to connect GitHub Enterprise Server git repositories via Git Integration for Jira Cloud.
+Self-hosted GitHub Enterprise Server connects to Git Integration for Jira Cloud through the **PAT GitHub Server** integration, using the server's Host URL and a personal access token.
 
 <br>
 <br>
@@ -131,7 +134,7 @@ GitHub Enterprise Server repositories are now connected to Jira Cloud.
 
 ## Single git repository integration
 
-> **Tip:** This section is for users who are using SSH connections or those who wanted to only connect a single specific repository.
+> **Tip:** Single git repository integration is for SSH connections, or for connecting only one specific repository.
 
 <br>
 

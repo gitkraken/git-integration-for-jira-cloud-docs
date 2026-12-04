@@ -1,6 +1,8 @@
 ---
-title: "Adding webhooks for Bitbucket Cloud"
-description: "Configure webhooks for Bitbucket Cloud repositories in Git Integration for Jira Cloud."
+title: "Bitbucket Cloud Webhooks for Git Integration for Jira Cloud"
+description: "For Bitbucket Cloud, add a repository webhook with the Git Integration for Jira Cloud secret URL and trigger it on pushes and, optionally, pull requests."
+post_date: "2022-05-04 18:59:37"
+post_excerpt: "For Bitbucket Cloud, add a repository webhook with the Git Integration for Jira Cloud secret URL and trigger it on pushes and, optionally, pull requests."
 product: "Git Integration for Jira Cloud"
 feature: "Adding webhooks for Bitbucket Cloud"
 content_type: "how-to"
@@ -23,8 +25,11 @@ custom_fields:
     nav_parent: "indexing-triggers-gij-cloud"
     page_type: "content"
     git_hosts: ["bitbucket"]
+    rank_math_description: "For Bitbucket Cloud, add a repository webhook with the Git Integration for Jira Cloud secret URL and trigger it on pushes and, optionally, pull requests."
 ---
 <kbd>Last updated: March 2026</kbd>
+
+A Bitbucket Cloud repository webhook sends pushes, and optionally pull request events, to the Secret URL from Git Integration for Jira Cloud.
 
 > **Note:** **Supported webhook events:**
 >

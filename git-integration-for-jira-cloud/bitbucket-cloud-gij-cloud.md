@@ -1,6 +1,8 @@
 ---
-title: "Bitbucket Cloud"
-description: "Learn how to integrate Bitbucket Cloud git repositories with Jira Cloud using Git Integration for Jira."
+title: "Bitbucket Cloud with Git Integration for Jira Cloud"
+description: "Bitbucket Cloud repositories connect to Git Integration for Jira Cloud through OAuth, or one at a time by their SSH or HTTPS clone URL."
+post_date: "2022-05-04 17:54:54"
+post_excerpt: "Bitbucket Cloud repositories connect to Git Integration for Jira Cloud through OAuth, or one at a time by their SSH or HTTPS clone URL."
 product: "Git Integration for Jira Cloud"
 feature: "Bitbucket Cloud"
 content_type: "integration"
@@ -26,6 +28,7 @@ custom_fields:
     card_color: "purple"
     card_description: "Learn how to integrate Bitbucket Cloud git repositories with Jira Cloud using Git Integration for Jira"
     git_hosts: ["bitbucket"]
+    rank_math_description: "Bitbucket Cloud repositories connect to Git Integration for Jira Cloud through OAuth, or one at a time by their SSH or HTTPS clone URL."
 ---
 <kbd>Last updated: March 2026</kbd>
 
@@ -39,7 +42,7 @@ custom_fields:
 
 # Integrate Bitbucket Cloud with Jira Cloud
 
-Quickly learn how to connect Bitbucket Cloud git repositories via Git Integration for Jira Cloud app.
+After you sign in to Bitbucket Cloud and grant OAuth access, Git Integration for Jira Cloud lists your repositories and connects the ones you choose to Jira Cloud.
 
 <br>
 <br>

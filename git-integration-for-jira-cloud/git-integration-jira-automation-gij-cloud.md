@@ -1,6 +1,8 @@
 ---
-title: "Git Integration + Jira Automation"
-description: "Learn how to configure Jira automation rules with Git Integration for Jira Cloud triggers for branches, commits, and pull requests."
+title: "Jira Automation with Git Integration for Jira Cloud"
+description: "Build Jira automation rules on Git Integration for Jira Cloud triggers for created branches and commits, and for created, merged, or declined pull requests."
+post_date: "2022-05-04 19:35:45"
+post_excerpt: "Build Jira automation rules on Git Integration for Jira Cloud triggers for created branches and commits, and for created, merged, or declined pull requests."
 product: "Git Integration for Jira Cloud"
 feature: "Git Integration + Jira Automation"
 content_type: "integration"
@@ -25,13 +27,14 @@ custom_fields:
     card_icon: "robot"
     card_color: "green"
     card_description: "Learn how to configure Jira automation rules with Git Integration for Jira Cloud triggers for branches, commits, and pull requests"
+    rank_math_description: "Build Jira automation rules on Git Integration for Jira Cloud triggers for created branches and commits, and for created, merged, or declined pull requests."
 ---
 <kbd>Last updated: March 2026</kbd>
 
 <b style='background-color:#E2FCEF; padding:1px 5px; color:#006745; border-radius:3px; margin: 0 5px; font-size: small;'>JIRA CLOUD</b> &mdash; <b>AVAILABLE!</b><br>
 <b style='background-color:#DEEAFE; padding:1px 5px; color:#0C42A3; border-radius:3px; margin: 0 5px; font-size: small;'>JIRA SERVER / DATA CENTER</b> &mdash; <b>AVAILABLE!</b>
 
-Jira automation allows teams and groups to control processes and workflows using rules to automate actions within Jira based on specific criteria.
+Git Integration for Jira Cloud adds branch, commit, and pull request triggers to Jira automation, where teams use rules to automate actions within Jira based on specific criteria.
 
 Automation rules have three parts:
 

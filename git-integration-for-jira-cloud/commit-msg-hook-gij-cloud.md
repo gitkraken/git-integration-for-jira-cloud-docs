@@ -1,6 +1,8 @@
 ---
-title: "Commit-msg Hook"
-description: "Configure the commit-msg client-side hook to validate Jira ticket references in commit messages."
+title: "Commit-msg Hook for Git Integration for Jira Cloud"
+description: "Install the commit-msg client-side hook for Git Integration for Jira Cloud, a local Python script that checks each commit message for a valid Jira ticket."
+post_date: "2022-05-04 18:59:37"
+post_excerpt: "Install the commit-msg client-side hook for Git Integration for Jira Cloud, a local Python script that checks each commit message for a valid Jira ticket."
 product: "Git Integration for Jira Cloud"
 feature: "Commit-msg Hook"
 content_type: "how-to"
@@ -22,10 +24,11 @@ custom_fields:
     nav_order: 10
     nav_parent: "hooks-and-webhooks-gij-cloud"
     page_type: "content"
+    rank_math_description: "Install the commit-msg client-side hook for Git Integration for Jira Cloud, a local Python script that checks each commit message for a valid Jira ticket."
 ---
 <kbd>Last updated: March 2026</kbd>
 
-The commit-msg hook validates commit messages before they're accepted. Use this client-side hook to ensure all commits reference valid Jira tickets.
+The commit-msg hook validates commit messages before they're accepted. Use this client-side hook with Git Integration for Jira Cloud to ensure all commits reference valid Jira tickets.
 
 &nbsp;
 * * *
@@ -33,7 +36,7 @@ The commit-msg hook validates commit messages before they're accepted. Use this 
 
 ## Understand the Commit-msg Hook
 
-This hook enables developers to:
+The commit-msg hook enables developers to:
 
 - Commit code locally multiple times before pushing to the server
 - Merge auto-commits with auto-messages that don't reference Jira tickets

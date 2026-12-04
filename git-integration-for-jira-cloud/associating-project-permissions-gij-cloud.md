@@ -1,6 +1,8 @@
 ---
-title: "Associating project permissions"
-description: "How to configure project-level permissions for Git integrations and repositories"
+title: "Associating Project Permissions in Git Integration for Jira Cloud"
+description: "Restrict which users see development information by associating Git Integration for Jira Cloud integrations and repositories with specific Jira projects."
+post_date: "2022-05-04 16:22:04"
+post_excerpt: "Restrict which users see development information by associating Git Integration for Jira Cloud integrations and repositories with specific Jira projects."
 product: "Git Integration for Jira Cloud"
 feature: "Associating project permissions"
 content_type: "integration"
@@ -22,10 +24,11 @@ custom_fields:
     nav_order: 80
     nav_parent: "managing-integration-or-repository-configuration-gij-cloud"
     page_type: "content"
+    rank_math_description: "Restrict which users see development information by associating Git Integration for Jira Cloud integrations and repositories with specific Jira projects."
 ---
 <kbd>Last updated: March 2026</kbd>
 
-Integrations and repositories can be associated with one or more Jira projects to restrict which users can view development information. All newly-connected repositories or integrations are associated with all Jira projects by default.
+In Git Integration for Jira Cloud, integrations and repositories can be associated with one or more Jira projects to restrict which users can view development information. All newly-connected repositories or integrations are associated with all Jira projects by default.
 
 This feature is displayed in the following locations:
 

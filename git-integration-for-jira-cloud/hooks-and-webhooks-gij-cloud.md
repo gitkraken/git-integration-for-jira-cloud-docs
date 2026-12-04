@@ -1,6 +1,8 @@
 ---
-title: "Hooks and Webhooks"
+title: "Hooks and Webhooks in Git Integration for Jira Cloud"
 description: "Configure client-side hooks, server-side hooks, and indexing triggers for Git Integration for Jira Cloud."
+post_date: "2022-05-02 17:12:53"
+post_excerpt: "Configure client-side hooks, server-side hooks, and indexing triggers for Git Integration for Jira Cloud."
 product: "Git Integration for Jira Cloud"
 feature: "Hooks and Webhooks"
 content_type: "overview"
@@ -25,10 +27,11 @@ custom_fields:
     card_icon: "webhook"
     card_color: "amber"
     card_description: "Configure client-side hooks, server-side hooks, and indexing triggers for Git Integration for Jira Cloud"
+    rank_math_description: "Configure client-side hooks, server-side hooks, and indexing triggers for Git Integration for Jira Cloud."
 ---
 <kbd>Last updated: March 2026</kbd>
 
-This section covers hooks and webhooks supported by Git Integration for Jira Cloud. Use these features to enforce commit policies and enable real-time repository indexing.
+Git Integration for Jira Cloud supports client-side and server-side Git hooks that enforce commit policies, and webhooks that trigger near real-time repository indexing.
 
 ## Hook Types
 

@@ -1,6 +1,8 @@
 ---
-title: "Introduction to Git integration"
-description: "Learn how to integrate Git repositories with Jira Cloud"
+title: "Introduction to Git Integration for Jira Cloud"
+description: "Compare the Git service, webhook indexing, and single repository integration types in Git Integration for Jira Cloud, then pick the guide for your git host."
+post_date: "2022-05-04 17:54:54"
+post_excerpt: "Compare the Git service, webhook indexing, and single repository integration types in Git Integration for Jira Cloud, then pick the guide for your git host."
 product: "Git Integration for Jira Cloud"
 feature: "Introduction to Git integration"
 content_type: "concept"
@@ -25,10 +27,11 @@ custom_fields:
     card_icon: "info-circle"
     card_color: "purple"
     card_description: "Learn how to integrate Git repositories with Jira Cloud"
+    rank_math_description: "Compare the Git service, webhook indexing, and single repository integration types in Git Integration for Jira Cloud, then pick the guide for your git host."
 ---
 <kbd>Last updated: March 2026</kbd>
 
-Learn basic integration for most git hosts by connecting git repositories to Jira Cloud. This page contains information about the different integration types and how to get started.
+Git Integration for Jira Cloud connects git repositories from most git hosts to Jira Cloud. The integration type to choose depends on how many repositories you connect and whether your git host is behind a firewall.
 
 <img src='/wp-content/uploads/gij-instant-integration-process.png' style='display:block;margin:25px auto;max-width:100%' width=500px /> 
 

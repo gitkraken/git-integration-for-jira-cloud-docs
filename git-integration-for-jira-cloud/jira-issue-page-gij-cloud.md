@@ -1,6 +1,8 @@
 ---
-title: "Jira issue page"
-description: "Git development information displayed on the Jira issue page"
+title: "Git Integration for Jira Cloud on the Jira Issue Page"
+description: "Git Integration for Jira Cloud adds Git Commits and Git Roll Up tabs and a panel for branches, pull requests, and Git tags to each Jira issue page."
+post_date: "2022-05-03 15:02:03"
+post_excerpt: "Git Integration for Jira Cloud adds Git Commits and Git Roll Up tabs and a panel for branches, pull requests, and Git tags to each Jira issue page."
 product: "Git Integration for Jira Cloud"
 feature: "Jira issue page"
 content_type: "concept"
@@ -25,10 +27,11 @@ custom_fields:
     card_icon: "layout-sidebar-right"
     card_color: "blue"
     card_description: "Git development information displayed on the Jira issue page"
+    rank_math_description: "Git Integration for Jira Cloud adds Git Commits and Git Roll Up tabs and a panel for branches, pull requests, and Git tags to each Jira issue page."
 ---
 <kbd>Last updated: March 2026</kbd>
 
-If the Git Integration for Jira app is configured and licensed successfully, new tabs and panels are added to each Jira issue.
+If the Git Integration for Jira Cloud app is configured and licensed successfully, new tabs and panels are added to each Jira issue.
 
 &nbsp;
 

@@ -1,6 +1,8 @@
 ---
-title: "BigBrassBand Acquisition Info & FAQs"
-description: "Information and frequently asked questions about GitKraken's acquisition of BigBrassBand and Git Integration for Jira"
+title: "BigBrassBand Acquisition FAQs for Git Integration for Jira"
+description: "Find out what GitKraken's acquisition of BigBrassBand meant for Git Integration for Jira customers, Marketplace licenses, and Atlassian Solution Partners."
+post_date: "2022-05-04 17:24:37"
+post_excerpt: "Find out what GitKraken's acquisition of BigBrassBand meant for Git Integration for Jira customers, Marketplace licenses, and Atlassian Solution Partners."
 product: "Git Integration for Jira Cloud"
 feature: "BigBrassBand Acquisition Info & FAQs"
 content_type: "faq"
@@ -22,10 +24,11 @@ custom_fields:
     nav_order: 10
     nav_parent: "git-integration-for-jira-cloud-release-notes-gij-cloud"
     page_type: "content"
+    rank_math_description: "Find out what GitKraken's acquisition of BigBrassBand meant for Git Integration for Jira customers, Marketplace licenses, and Atlassian Solution Partners."
 ---
 <kbd>Last updated: March 2026</kbd>
 
-BigBrassBand has been acquired by [GitKraken](https://www.gitkraken.com), maker of Git collaboration tools for development teams. GitKraken is the world's most popular graphical user interface for Git, helping over 2.5 million developers in 75,000 companies worldwide develop code faster by making Git easier, safer, and more powerful. This acquisition brings together over 6 million Git users worldwide and represents an exciting move for developers and DevOps teams centered around Git.
+BigBrassBand, which developed Git Integration for Jira, has been acquired by [GitKraken](https://www.gitkraken.com), maker of Git collaboration tools for development teams. GitKraken is the world's most popular graphical user interface for Git, helping over 2.5 million developers in 75,000 companies worldwide develop code faster by making Git easier, safer, and more powerful. This acquisition brings together over 6 million Git users worldwide and represents an exciting move for developers and DevOps teams centered around Git.
 
 &nbsp;
 

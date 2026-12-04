@@ -1,6 +1,8 @@
 ---
-title: "App Editions: Standard vs. Advanced"
-description: "The differences between the Standard and Advanced editions of Git Integration for Jira Cloud"
+title: "Git Integration for Jira Cloud Editions"
+description: "Git Integration for Jira Cloud comes in Standard and Advanced editions, which differ in usage limits, support, and the features each one includes."
+post_date: "2026-11-11 04:11:21"
+post_excerpt: "Git Integration for Jira Cloud comes in Standard and Advanced editions, which differ in usage limits, support, and the features each one includes."
 product: "Git Integration for Jira Cloud"
 feature: "App Editions: Standard vs. Advanced"
 content_type: "overview"
@@ -25,6 +27,7 @@ custom_fields:
     card_icon: "scale"
     card_color: "amber"
     card_description: "The differences between the Standard and Advanced editions of Git Integration for Jira Cloud"
+    rank_math_description: "Git Integration for Jira Cloud comes in Standard and Advanced editions, which differ in usage limits, support, and the features each one includes."
 ---
 <kbd>Last updated: November 2026</kbd>
 

@@ -1,6 +1,8 @@
 ---
-title: "Signals Teams View"
-description: "Learn how to use the Teams View in Signals to monitor team member activities, track assignments, and view individual progress."
+title: "Signals Teams View in Git Integration for Jira Cloud"
+description: "Use the Signals Teams View in Git Integration for Jira Cloud to see each team member's assigned issues, activity, and progress."
+post_date: "2024-02-10 09:38:09"
+post_excerpt: "Use the Signals Teams View in Git Integration for Jira Cloud to see each team member's assigned issues, activity, and progress."
 product: "Git Integration for Jira Cloud"
 feature: "Signals Teams View"
 content_type: "concept"
@@ -22,12 +24,13 @@ custom_fields:
     nav_order: 20
     nav_parent: "signals-gij-cloud"
     page_type: "content"
+    rank_math_description: "Use the Signals Teams View in Git Integration for Jira Cloud to see each team member's assigned issues, activity, and progress."
 ---
 <kbd>Last updated: March 2026</kbd>
 
 ![](/wp-content/uploads/tij-gitcloud-teams-view-main-screen.png)
 
-Teams View displays team activities with each row representing a team member. This page explains how to use Teams View to monitor workloads and track individual progress.
+In Git Integration for Jira Cloud, the Signals Teams View displays team activities, with each row representing a team member. Use Teams View to monitor workloads and track individual progress.
 
 &nbsp;
 

@@ -1,6 +1,8 @@
 ---
-title: "Indexing triggers (formerly Webhooks)"
-description: "How to configure indexing triggers for faster repository updates in Git Integration for Jira Cloud."
+title: "Indexing Triggers (formerly Webhooks) in Jira Cloud"
+description: "Turn on indexing triggers in Git Integration for Jira Cloud and add the Webhook URL to your git host so repositories reindex as soon as git data changes."
+post_date: "2022-05-03 15:02:03"
+post_excerpt: "Turn on indexing triggers in Git Integration for Jira Cloud and add the Webhook URL to your git host so repositories reindex as soon as git data changes."
 product: "Git Integration for Jira Cloud"
 feature: "Indexing triggers (formerly Webhooks)"
 content_type: "install"
@@ -25,10 +27,11 @@ custom_fields:
     card_icon: "bolt"
     card_color: "blue"
     card_description: "How to configure indexing triggers for faster repository updates in Git Integration for Jira Cloud"
+    rank_math_description: "Turn on indexing triggers in Git Integration for Jira Cloud and add the Webhook URL to your git host so repositories reindex as soon as git data changes."
 ---
 <kbd>Last updated: March 2026</kbd>
 
-Indexing triggers enable immediate reindexing of your repositories from remote systems. When your git data changes, triggers send near real-time data to Jira, eliminating the wait for the regular 5-minute polling interval.
+Indexing triggers (formerly webhooks) in Git Integration for Jira Cloud enable immediate reindexing of your repositories from remote systems. When your git data changes, triggers send near real-time data to Jira, eliminating the wait for the regular 5-minute polling interval.
 
 Most git providers also support account-level or organization-level webhooks. For details, see [About GitLab Webhooks](https://gitlab.com/gitlab-org/gitlab-ce/blob/master/doc/web_hooks/web_hooks.md).
 

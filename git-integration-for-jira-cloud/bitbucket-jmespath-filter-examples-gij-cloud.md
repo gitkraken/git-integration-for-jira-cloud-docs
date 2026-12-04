@@ -1,6 +1,8 @@
 ---
-title: "Bitbucket JMESPath filter examples"
-description: "Step-by-step guide to Bitbucket JMESPath filter examples in Git Integration for Jira Cloud for Bitbucket, for Jira Cloud users."
+title: "Bitbucket JMESPath Filter Examples for Jira Cloud"
+description: "Bitbucket JMESPath filters in Git Integration for Jira Cloud list repositories by name, and they apply to repositories only, not workspaces."
+post_date: "2022-05-04 18:33:27"
+post_excerpt: "Bitbucket JMESPath filters in Git Integration for Jira Cloud list repositories by name, and they apply to repositories only, not workspaces."
 product: "Git Integration for Jira Cloud"
 feature: "Bitbucket JMESPath filter examples"
 content_type: "integration"
@@ -23,6 +25,7 @@ custom_fields:
     nav_parent: "working-with-jmespath-filters-gij-cloud"
     page_type: "content"
     git_hosts: ["bitbucket"]
+    rank_math_description: "Bitbucket JMESPath filters in Git Integration for Jira Cloud list repositories by name, and they apply to repositories only, not workspaces."
 ---
 <kbd>Last updated: March 2026</kbd>
 
@@ -32,7 +35,7 @@ custom_fields:
 
 &nbsp;
 
-An optional JMESPath filter can be configured when adding Bitbucket integration or repositories.
+In Git Integration for Jira Cloud, an optional JMESPath filter can be configured when adding Bitbucket integration or repositories.
 - <b style='background-color:#EAE5FE; padding:1px 5px; color:#412C92; border-radius:3px; margin: 0 5px; font-size: small;'>IMPORTANT</b> JMESPath filters are only applied to repositories, not workspaces.
 
 &nbsp;

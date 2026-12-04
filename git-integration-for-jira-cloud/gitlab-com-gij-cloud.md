@@ -1,6 +1,8 @@
 ---
-title: "GitLab.com"
-description: "How to integrate GitLab.com repositories with Jira Cloud"
+title: "GitLab.com in Git Integration for Jira Cloud"
+description: "Connect GitLab.com repositories to Git Integration for Jira Cloud with OAuth or a personal access token, and set the GitLab role and token scope Jira needs."
+post_date: "2022-05-04 17:54:54"
+post_excerpt: "Connect GitLab.com repositories to Git Integration for Jira Cloud with OAuth or a personal access token, and set the GitLab role and token scope Jira needs."
 product: "Git Integration for Jira Cloud"
 feature: "GitLab.com"
 content_type: "integration"
@@ -26,6 +28,7 @@ custom_fields:
     card_color: "purple"
     card_description: "How to integrate GitLab.com repositories with Jira Cloud"
     git_hosts: ["gitlab"]
+    rank_math_description: "Connect GitLab.com repositories to Git Integration for Jira Cloud with OAuth or a personal access token, and set the GitLab role and token scope Jira needs."
 ---
 <kbd>Last updated: March 2026</kbd>
 
@@ -37,11 +40,9 @@ custom_fields:
 
 ## Integrate GitLab.com with Jira Cloud
 
-GitLab introduced personal access tokens (PAT) since version 8.8 and now (v10+) prefers this type of authentication for accessing the git repositories. Service users should switch from using username/password to using Personal Access Tokens (PAT) for GitLab.com.
+You can connect GitLab.com to Git Integration for Jira Cloud with OAuth or a personal access token; the user's GitLab role and token scope decide whether Jira only shows commits or can also create branches and merge requests. GitLab introduced personal access tokens (PAT) since version 8.8 and now (v10+) prefers this type of authentication for accessing the git repositories. Service users should switch from using username/password to using Personal Access Tokens (PAT) for GitLab.com.
 
 > **Warning:** Support for Gitlab API v3 is deprecated. We recommend using **GitLab API v4** when adding new integrations for increased security.
-
-Learn how to connect GitLab.com git repositories via the Git Integration for Jira Cloud app.
 
 &nbsp;
 <hr>
@@ -115,8 +116,6 @@ The automatic rotation occurs only for the tokens used to connect GitLab integra
 ### Using Git service integration
 
 This process requires an existing GitLab.com account. Multiple git repositories in a GitLab.com account will be connected via the Git Integration for Jira Cloud app.
-
-While instructions from GitLab work fine, here are some specific instructions to get you up and running.
 
 We recommend using the Git service integration panel[1](#logo) to connect multiple repositories from your GitLab.com account.
 

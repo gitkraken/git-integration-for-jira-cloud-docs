@@ -1,6 +1,8 @@
 ---
-title: "Permissions"
-description: "Permission requirements for viewing commit information and Git data in Jira"
+title: "Jira Permissions for Git Integration for Jira Cloud"
+description: "Users need the View Development Tools permission to see Git Integration for Jira Cloud commits, branches, and pull requests on Jira issue pages."
+post_date: "2022-05-02 17:12:53"
+post_excerpt: "Users need the View Development Tools permission to see Git Integration for Jira Cloud commits, branches, and pull requests on Jira issue pages."
 product: "Git Integration for Jira Cloud"
 feature: "Permissions"
 content_type: "integration"
@@ -22,10 +24,11 @@ custom_fields:
     nav_order: 50
     nav_parent: ""
     page_type: "content"
+    rank_math_description: "Users need the View Development Tools permission to see Git Integration for Jira Cloud commits, branches, and pull requests on Jira issue pages."
 ---
 <kbd>Last updated: March 2026</kbd>
 
-The Permissions guide explains the Jira permissions required for users and administrators to view Git Integration for Jira Cloud data on Jira issue and project pages. Use this page when Git data is missing from Jira or when you need to confirm which Jira permission grants access to commit and diff information.
+Users and administrators need the **View Development Tools** permission in Jira to see Git Integration for Jira Cloud commits, branches, and pull requests on Jira issue pages. To view code diffs with the default permission scheme, users must also belong to the `developers` group.
 
 | Access need | Required Jira permission or group | Notes |
 | :--- | :--- | :--- |

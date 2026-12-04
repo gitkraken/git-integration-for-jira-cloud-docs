@@ -1,6 +1,8 @@
 ---
-title: "Signals Backlog View"
-description: "Learn how to use the Backlog View in Signals to track sprint progress, identify work risks, and manage backlog priorities."
+title: "Signals Backlog View in Git Integration for Jira Cloud"
+description: "The Signals Backlog View in Git Integration for Jira Cloud groups issues by sprint so you can track sprint progress and spot at-risk work."
+post_date: "2024-02-10 09:38:09"
+post_excerpt: "The Signals Backlog View in Git Integration for Jira Cloud groups issues by sprint so you can track sprint progress and spot at-risk work."
 product: "Git Integration for Jira Cloud"
 feature: "Signals Backlog View"
 content_type: "concept"
@@ -22,6 +24,7 @@ custom_fields:
     nav_order: 30
     nav_parent: "signals-gij-cloud"
     page_type: "content"
+    rank_math_description: "The Signals Backlog View in Git Integration for Jira Cloud groups issues by sprint so you can track sprint progress and spot at-risk work."
 ---
 <kbd>Last updated: March 2026</kbd>
 
@@ -33,7 +36,7 @@ custom_fields:
     <i>Right click <a href='https://www.youtube.com/watch?v=nxp_D7UuVU8'><b>here</b></a> to open this video in a new browser tab for more viewing options.</i>
 </div>
 
-Backlog View tracks work progress and highlights items needing attention. This page explains how to use Backlog View to monitor sprints and identify risks.
+The Signals Backlog View in Git Integration for Jira Cloud tracks work progress and highlights items needing attention.
 
 &nbsp;
 

@@ -1,6 +1,8 @@
 ---
 title: "CI/CD for Jira Cloud"
-description: "Learn how to use CI/CD for Jira Cloud to connect your DevOps pipelines with Jira's builds and deployments features."
+description: "CI/CD for Jira, included in Git Integration for Jira Cloud, links pipeline builds and deployments to Jira issues through issue keys in commit messages."
+post_date: "2022-08-01 11:56:53"
+post_excerpt: "CI/CD for Jira, included in Git Integration for Jira Cloud, links pipeline builds and deployments to Jira issues through issue keys in commit messages."
 product: "Git Integration for Jira Cloud"
 feature: "CI/CD for Jira Cloud"
 content_type: "concept"
@@ -25,6 +27,7 @@ custom_fields:
     card_icon: "infinity"
     card_color: "green"
     card_description: "Learn how to use CI/CD for Jira Cloud to connect your DevOps pipelines with Jira's builds and deployments features"
+    rank_math_description: "CI/CD for Jira, included in Git Integration for Jira Cloud, links pipeline builds and deployments to Jira issues through issue keys in commit messages."
 ---
 <kbd>Last updated: March 2026</kbd>
 
