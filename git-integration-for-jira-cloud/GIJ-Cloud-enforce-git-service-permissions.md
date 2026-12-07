@@ -56,7 +56,7 @@ In the **GIJ Settings: App settings** page, ensure the **Enable Beta Features** 
 
 ### 2. Turn on Enforce Git Service Permissions
 
-In **GIJ Settings: Enforce Git Service Permissions**. It's off by default and applies to the whole app installation, covering every integration at once.
+In **GIJ Settings: Permissions**. It's off by default and applies to the whole app installation, covering every integration at once.
 
 ![EGSP Settings](/wp-content/uploads/EGSP-Settings.png)
 
