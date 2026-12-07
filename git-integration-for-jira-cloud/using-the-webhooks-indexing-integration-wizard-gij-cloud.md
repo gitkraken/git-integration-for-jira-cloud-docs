@@ -1,6 +1,8 @@
 ---
-title: "Using the Webhook indexing integration wizard"
-description: "How to use the Webhook indexing integration wizard for Git Integration for Jira Cloud."
+title: "Using the Webhook Indexing Integration Wizard in Jira Cloud"
+description: "Copy the Webhook URL and Secret key from the Webhook indexing integration wizard in Git Integration for Jira Cloud into a webhook on your git host."
+post_date: "2023-05-01 09:37:08"
+post_excerpt: "Copy the Webhook URL and Secret key from the Webhook indexing integration wizard in Git Integration for Jira Cloud into a webhook on your git host."
 product: "Git Integration for Jira Cloud"
 feature: "Using the Webhook indexing integration wizard"
 content_type: "how-to"
@@ -22,10 +24,11 @@ custom_fields:
     nav_order: 30
     nav_parent: "setting-up-integrations-gij-cloud"
     page_type: "content"
+    rank_math_description: "Copy the Webhook URL and Secret key from the Webhook indexing integration wizard in Git Integration for Jira Cloud into a webhook on your git host."
 ---
 <kbd>Last updated: March 2026</kbd>
 
-Webhook indexing integration enables git servers behind firewalls to send data to Jira. This integration type has limited features, including no branch or pull/merge request creation from Jira.
+Webhook indexing integration in Git Integration for Jira Cloud enables git servers behind firewalls to send data to Jira. This integration type has limited features, including no branch or pull/merge request creation from Jira.
 
 > **Note:** Supported git host services: GitHub, GitLab, Microsoft, and Gerrit.
 

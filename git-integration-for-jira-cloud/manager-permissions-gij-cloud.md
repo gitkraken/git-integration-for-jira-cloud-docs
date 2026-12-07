@@ -1,6 +1,8 @@
 ---
-title: "Manager permissions"
-description: "Learn how to configure manager permissions in Git Integration for Jira Cloud to delegate app administration to non-admin users."
+title: "Manager Permissions in Git Integration for Jira Cloud"
+description: "Manager permissions in Git Integration for Jira Cloud let non-admin Jira users change app settings and manage integrations and repositories."
+post_date: "2023-09-26 11:13:51"
+post_excerpt: "Manager permissions in Git Integration for Jira Cloud let non-admin Jira users change app settings and manage integrations and repositories."
 product: "Git Integration for Jira Cloud"
 feature: "Manager permissions"
 content_type: "how-to"
@@ -25,6 +27,7 @@ custom_fields:
     card_icon: "user-shield"
     card_color: "green"
     card_description: "Learn how to configure manager permissions in Git Integration for Jira Cloud to delegate app administration to non-admin users"
+    rank_math_description: "Manager permissions in Git Integration for Jira Cloud let non-admin Jira users change app settings and manage integrations and repositories."
 ---
 <kbd>Last updated: March 2026</kbd>
 

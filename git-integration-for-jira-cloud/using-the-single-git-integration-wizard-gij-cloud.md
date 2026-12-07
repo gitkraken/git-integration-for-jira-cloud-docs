@@ -1,6 +1,8 @@
 ---
-title: "Using the Single git integration wizard"
-description: "How to connect single git repositories using the integration wizard"
+title: "Using the Single Git Integration Wizard in Jira Cloud"
+description: "The single git integration wizard in Git Integration for Jira Cloud connects one repository by its clone URL, with HTTPS credentials or an SSH private key."
+post_date: "2022-05-04 16:22:04"
+post_excerpt: "The single git integration wizard in Git Integration for Jira Cloud connects one repository by its clone URL, with HTTPS credentials or an SSH private key."
 product: "Git Integration for Jira Cloud"
 feature: "Using the Single git integration wizard"
 content_type: "integration"
@@ -22,6 +24,7 @@ custom_fields:
     nav_order: 20
     nav_parent: "setting-up-integrations-gij-cloud"
     page_type: "content"
+    rank_math_description: "The single git integration wizard in Git Integration for Jira Cloud connects one repository by its clone URL, with HTTPS credentials or an SSH private key."
 ---
 <kbd>Last updated: March 2026</kbd>
 

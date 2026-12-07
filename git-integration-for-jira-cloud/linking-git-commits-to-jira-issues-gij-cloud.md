@@ -1,6 +1,8 @@
 ---
-title: "Linking git commits to Jira issues"
-description: "How to link Git commits, branches, and pull requests to Jira issues"
+title: "Linking Git Commits to Jira Cloud Issues"
+description: "Link Git commits, branches, and pull requests to Jira issues with Git Integration for Jira Cloud by adding the issue key, or associate commits manually."
+post_date: "2022-05-03 15:02:03"
+post_excerpt: "Link Git commits, branches, and pull requests to Jira issues with Git Integration for Jira Cloud by adding the issue key, or associate commits manually."
 product: "Git Integration for Jira Cloud"
 feature: "Linking git commits to Jira issues"
 content_type: "integration"
@@ -25,10 +27,11 @@ custom_fields:
     card_icon: "git-commit"
     card_color: "blue"
     card_description: "How to link Git commits, branches, and pull requests to Jira issues"
+    rank_math_description: "Link Git commits, branches, and pull requests to Jira issues with Git Integration for Jira Cloud by adding the issue key, or associate commits manually."
 ---
 <kbd>Last updated: March 2026</kbd>
 
-Link your git commits to Jira issues by including the issue key in the commit message.
+With Git Integration for Jira Cloud, link your git commits to Jira issues by including the issue key in the commit message.
 
 &nbsp;
 * * *

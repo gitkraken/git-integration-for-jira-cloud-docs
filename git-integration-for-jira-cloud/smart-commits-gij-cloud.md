@@ -1,6 +1,8 @@
 ---
-title: "Smart commits"
-description: "Use Smart commits to perform actions on Jira issues directly from Git commit messages"
+title: "Smart Commits with Git Integration for Jira Cloud"
+description: "Smart Commits in Git Integration for Jira Cloud let you comment, log time, transition, assign, or label Jira issues from a Git commit message."
+post_date: "2022-05-03 15:02:03"
+post_excerpt: "Smart Commits in Git Integration for Jira Cloud let you comment, log time, transition, assign, or label Jira issues from a Git commit message."
 product: "Git Integration for Jira Cloud"
 feature: "Smart commits"
 content_type: "concept"
@@ -25,10 +27,11 @@ custom_fields:
     card_icon: "terminal"
     card_color: "blue"
     card_description: "Use Smart commits to perform actions on Jira issues directly from Git commit messages"
+    rank_math_description: "Smart Commits in Git Integration for Jira Cloud let you comment, log time, transition, assign, or label Jira issues from a Git commit message."
 ---
 <kbd>Last updated: March 2026</kbd>
 
-Smart commits allow your team to perform actions on Jira issues from a single commit. Users can enter the issue key and the desired action such as time tracking or closing an issue.
+Smart commits in Git Integration for Jira Cloud allow your team to perform actions on Jira issues from a single commit. Users can enter the issue key and the desired action such as time tracking or closing an issue.
 
 &nbsp;
 

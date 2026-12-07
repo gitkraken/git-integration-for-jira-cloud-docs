@@ -1,6 +1,8 @@
 ---
-title: "Issue Git Source Code Panel"
-description: "Learn how to view commits, branches, pull requests, and tags in the Issue Git Source Code Panel on Jira issues."
+title: "Issue Git Source Code Panel in Git Integration for Jira Cloud"
+description: "See the commits, branches, pull or merge requests, and tags linked to a Jira issue in the Issue Git Source Code Panel of Git Integration for Jira Cloud."
+post_date: "2022-05-04 19:35:45"
+post_excerpt: "See the commits, branches, pull or merge requests, and tags linked to a Jira issue in the Issue Git Source Code Panel of Git Integration for Jira Cloud."
 product: "Git Integration for Jira Cloud"
 feature: "Issue Git Source Code Panel"
 content_type: "concept"
@@ -25,8 +27,11 @@ custom_fields:
     card_icon: "code"
     card_color: "green"
     card_description: "Learn how to view commits, branches, pull requests, and tags in the Issue Git Source Code Panel on Jira issues"
+    rank_math_description: "See the commits, branches, pull or merge requests, and tags linked to a Jira issue in the Issue Git Source Code Panel of Git Integration for Jira Cloud."
 ---
 <kbd>Last updated: March 2026</kbd>
+
+The Issue Git Source Code Panel in Git Integration for Jira Cloud shows the commits, branches, pull or merge requests, and tags associated with a Jira issue.
 
 > **Note:** **Features**
 >

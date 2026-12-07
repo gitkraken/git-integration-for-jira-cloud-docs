@@ -1,6 +1,8 @@
 ---
-title: "Disconnecting integrations or repositories"
-description: "How to disconnect and remove integrations or repositories from Git Integration for Jira Cloud"
+title: "Disconnecting Integrations or Repositories from Jira Cloud"
+description: "When an integration or repository is no longer needed or is broken, disconnect it from the Manage integrations list in Git Integration for Jira Cloud."
+post_date: "2022-05-04 16:22:04"
+post_excerpt: "When an integration or repository is no longer needed or is broken, disconnect it from the Manage integrations list in Git Integration for Jira Cloud."
 product: "Git Integration for Jira Cloud"
 feature: "Disconnecting integrations or repositories"
 content_type: "integration"
@@ -22,6 +24,7 @@ custom_fields:
     nav_order: 70
     nav_parent: "managing-integration-or-repository-configuration-gij-cloud"
     page_type: "content"
+    rank_math_description: "When an integration or repository is no longer needed or is broken, disconnect it from the Manage integrations list in Git Integration for Jira Cloud."
 ---
 <kbd>Last updated: March 2026</kbd>
 

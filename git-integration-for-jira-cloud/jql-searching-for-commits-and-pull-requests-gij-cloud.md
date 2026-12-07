@@ -1,6 +1,8 @@
 ---
-title: "JQL Searching for Commits and Pull Requests"
-description: "Learn how to use JQL syntax to search for Jira issues based on commit and pull request activity."
+title: "JQL Searching for Commits and Pull Requests in Jira Cloud"
+description: "Find Jira issues that have commits or open pull requests from Git Integration for Jira Cloud by using the JQL development fields."
+post_date: "2022-05-04 20:10:44"
+post_excerpt: "Find Jira issues that have commits or open pull requests from Git Integration for Jira Cloud by using the JQL development fields."
 product: "Git Integration for Jira Cloud"
 feature: "JQL Searching for Commits and Pull Requests"
 content_type: "integration"
@@ -25,12 +27,13 @@ custom_fields:
     card_icon: "search"
     card_color: "green"
     card_description: "Learn how to use JQL syntax to search for Jira issues based on commit and pull request activity"
+    rank_math_description: "Find Jira issues that have commits or open pull requests from Git Integration for Jira Cloud by using the JQL development fields."
 ---
 <kbd>Last updated: August 2026</kbd>
 
 <!-- FEATURES -->
 
-Access JQL searching via _Issues and Filters_ ➜ **Search Issues**.
+Use JQL to find Jira issues by the commits and pull requests that Git Integration for Jira Cloud links to them. Access JQL searching via _Issues and Filters_ ➜ **Search Issues**.
 
 > **Warning:** **Limitation**
 >

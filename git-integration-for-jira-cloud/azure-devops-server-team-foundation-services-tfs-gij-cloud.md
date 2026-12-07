@@ -1,6 +1,8 @@
 ---
-title: "Azure DevOps Server | Team Foundation Services (TFS)"
-description: "Learn how to integrate Azure DevOps Server and Team Foundation Services (TFS) git repositories with Jira Cloud using Git Integration for Jira."
+title: "Azure DevOps Server and TFS with Git Integration for Jira Cloud"
+description: "Connect Azure DevOps Server or TFS to Git Integration for Jira Cloud with a personal access token, or with a username and password on TFS 2013 and 2015."
+post_date: "2022-05-04 17:54:54"
+post_excerpt: "Connect Azure DevOps Server or TFS to Git Integration for Jira Cloud with a personal access token, or with a username and password on TFS 2013 and 2015."
 product: "Git Integration for Jira Cloud"
 feature: "Azure DevOps Server | Team Foundation Services (TFS)"
 content_type: "integration"
@@ -26,6 +28,7 @@ custom_fields:
     card_color: "purple"
     card_description: "Learn how to integrate Azure DevOps Server and Team Foundation Services (TFS) git repositories with Jira Cloud using Git Integration for Jira"
     git_hosts: ["azure-devops-server"]
+    rank_math_description: "Connect Azure DevOps Server or TFS to Git Integration for Jira Cloud with a personal access token, or with a username and password on TFS 2013 and 2015."
 ---
 <kbd>Last updated: March 2026</kbd>
 
@@ -39,7 +42,7 @@ custom_fields:
 
 # Integrate Azure DevOps Server/TFS with Jira Cloud
 
-Quickly learn how to connect Azure DevOps Server/TFS git repositories via Git Integration for Jira app.
+Git Integration for Jira Cloud connects to Azure DevOps Server or Team Foundation Server (TFS) by its Host URL and imports the git repositories from its collections into Jira Cloud. Use a personal access token (PAT) on TFS 2017 and newer, or a username and password on TFS 2013 and 2015.
 
 The Git Integration for Jira app supports Azure Repos.
 

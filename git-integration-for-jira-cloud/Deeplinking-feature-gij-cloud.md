@@ -1,6 +1,8 @@
 ---
-title: "Deep Linking"
-description: "Learn how to use deep linking in Git Integration for Jira Cloud to open repositories, commits, branches, and tags in GitKraken or GitLens."
+title: "Deep Linking in Git Integration for Jira Cloud"
+description: "Deep links in Git Integration for Jira Cloud open repositories, commits, branches, and tags in GitKraken Desktop or in GitLens for VS Code."
+post_date: "2023-03-23 05:34:58"
+post_excerpt: "Deep links in Git Integration for Jira Cloud open repositories, commits, branches, and tags in GitKraken Desktop or in GitLens for VS Code."
 product: "Git Integration for Jira Cloud"
 feature: "Deep Linking"
 content_type: "concept"
@@ -25,13 +27,14 @@ custom_fields:
     card_icon: "external-link"
     card_color: "green"
     card_description: "Learn how to use deep linking in Git Integration for Jira Cloud to open repositories, commits, branches, and tags in GitKraken or GitLens"
+    rank_math_description: "Deep links in Git Integration for Jira Cloud open repositories, commits, branches, and tags in GitKraken Desktop or in GitLens for VS Code."
 ---
 <kbd>Last updated: March 2026</kbd>
 
 <b style='background-color:#EAE5FE; padding:1px 5px; color:#412C92; border-radius:3px; margin: 0 5px; font-size: small;'>NEW FEATURE</b>
 <br>
 
-Deep linking allows you to move quickly between Jira and your Git source code.
+Deep linking in Git Integration for Jira Cloud allows you to move quickly between Jira and your Git source code.
 
 Git Integration for Jira supports deep linking from repositories, commits, branches, and tags into the [GitKraken Git client](https://www.gitkraken.com) and [GitLens VS Code extension](https://www.gitkraken.com/gitlens).
 
@@ -162,7 +165,7 @@ Individual Jira Cloud users can enable or disable the GitLens integration by vis
 
 The GitLens deep linking feature is enabled by default in the Git Integration for Jira General settings.
 
-Jira administrators can enable or disable this feature for all Jira users. Individual users can also enable the GitLens integration separately (see User settings above).
+Jira administrators can enable or disable this feature for all Jira users. Individual users can also enable the GitLens integration separately (see User settings).
 
 1. Go to the Git Integration for Jira – **General settings** tab (sidebar).
 

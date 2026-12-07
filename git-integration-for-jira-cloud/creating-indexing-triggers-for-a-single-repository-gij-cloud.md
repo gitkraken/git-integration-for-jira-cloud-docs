@@ -1,6 +1,8 @@
 ---
-title: "Creating indexing triggers for a single repository"
-description: "Create indexing triggers for individual repositories using webhooks with Git Integration for Jira Cloud."
+title: "Creating Indexing Triggers for a Single Repository in Jira Cloud"
+description: "Send a POST request from a continuous integration service to reindex one repository in Git Integration for Jira Cloud right away."
+post_date: "2022-05-04 18:59:37"
+post_excerpt: "Send a POST request from a continuous integration service to reindex one repository in Git Integration for Jira Cloud right away."
 product: "Git Integration for Jira Cloud"
 feature: "Creating indexing triggers for a single repository"
 content_type: "integration"
@@ -22,10 +24,11 @@ custom_fields:
     nav_order: 80
     nav_parent: "indexing-triggers-gij-cloud"
     page_type: "content"
+    rank_math_description: "Send a POST request from a continuous integration service to reindex one repository in Git Integration for Jira Cloud right away."
 ---
 <kbd>Last updated: March 2026</kbd>
 
-Create an indexing trigger for any individual repository. Use this with continuous integration services to trigger immediate reindexing.
+Create an indexing trigger for any individual repository in Git Integration for Jira Cloud. Use this with continuous integration services to trigger immediate reindexing.
 
 ## Required Headers
 

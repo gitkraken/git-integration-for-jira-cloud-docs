@@ -1,6 +1,8 @@
 ---
-title: "Git Commits Issue Tab and Project Pages (Features)"
-description: "Learn how to view git commits associated with Jira issues and projects using the Git Commits Issue Tab and Project Page."
+title: "Git Commits Issue Tab and Project Pages in Jira Cloud"
+description: "See the git commits linked to a Jira issue or project in Git Integration for Jira Cloud, open a commit's full diff, or change its associated issues."
+post_date: "2022-05-04 19:35:45"
+post_excerpt: "See the git commits linked to a Jira issue or project in Git Integration for Jira Cloud, open a commit's full diff, or change its associated issues."
 product: "Git Integration for Jira Cloud"
 feature: "Git Commits Issue Tab and Project Pages (Features)"
 content_type: "concept"
@@ -25,8 +27,11 @@ custom_fields:
     card_icon: "list-details"
     card_color: "green"
     card_description: "Learn how to view git commits associated with Jira issues and projects using the Git Commits Issue Tab and Project Page"
+    rank_math_description: "See the git commits linked to a Jira issue or project in Git Integration for Jira Cloud, open a commit's full diff, or change its associated issues."
 ---
 <kbd>Last updated: March 2026</kbd>
+
+Git Integration for Jira Cloud lists the git commits associated with a Jira issue on the Git Commits Issue tab, and those associated with a Jira project on the Git Commits Project Page.
 
 <!-- FEATURES -->
 

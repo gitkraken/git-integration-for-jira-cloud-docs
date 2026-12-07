@@ -1,6 +1,8 @@
 ---
-title: "How to Calculate Pricing"
+title: "How to Calculate Git Integration for Jira Cloud Pricing"
 description: "Calculate Git Integration for Jira Cloud pricing using the Atlassian Cloud Pricing Calculator or Marketplace."
+post_date: "2022-05-04 18:19:32"
+post_excerpt: "Calculate Git Integration for Jira Cloud pricing using the Atlassian Cloud Pricing Calculator or Marketplace."
 product: "Git Integration for Jira Cloud"
 feature: "How to Calculate Pricing"
 content_type: "how-to"
@@ -25,6 +27,7 @@ custom_fields:
     card_icon: "calculator"
     card_color: "amber"
     card_description: "Calculate Git Integration for Jira Cloud pricing using the Atlassian Cloud Pricing Calculator or Marketplace"
+    rank_math_description: "Calculate Git Integration for Jira Cloud pricing using the Atlassian Cloud Pricing Calculator or Marketplace."
 ---
 <kbd>Last updated: March 2026</kbd>
 

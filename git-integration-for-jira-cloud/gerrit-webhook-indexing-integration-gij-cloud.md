@@ -1,6 +1,8 @@
 ---
-title: "Gerrit webhook indexing integration"
-description: "Configure webhook indexing integration for Gerrit to work with Git Integration for Jira Cloud behind firewalls."
+title: "Gerrit Webhook Indexing Integration for Jira Cloud"
+description: "For a Gerrit webhook indexing integration in Git Integration for Jira Cloud, install the Gerrit webhook plugin and add the integration's Webhook URL with curl."
+post_date: "2022-05-04 18:08:18"
+post_excerpt: "For a Gerrit webhook indexing integration in Git Integration for Jira Cloud, install the Gerrit webhook plugin and add the integration's Webhook URL with curl."
 product: "Git Integration for Jira Cloud"
 feature: "Gerrit webhook indexing integration"
 content_type: "install"
@@ -23,6 +25,7 @@ custom_fields:
     nav_parent: "webhook-indexing-integration-gij-cloud"
     page_type: "content"
     git_hosts: ["gerrit"]
+    rank_math_description: "For a Gerrit webhook indexing integration in Git Integration for Jira Cloud, install the Gerrit webhook plugin and add the integration's Webhook URL with curl."
 ---
 <kbd>Last updated: July 2026</kbd>
 

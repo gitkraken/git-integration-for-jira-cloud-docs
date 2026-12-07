@@ -1,6 +1,8 @@
 ---
-title: "GitLab CE/EE"
-description: "How to integrate GitLab CE/EE repositories with Jira Cloud"
+title: "Connect GitLab CE/EE to Git Integration for Jira Cloud"
+description: "Set up a GitLab CE/EE server in Git Integration for Jira Cloud with a personal access token and API v4, then create branches and merge requests from Jira."
+post_date: "2022-05-04 17:54:54"
+post_excerpt: "Set up a GitLab CE/EE server in Git Integration for Jira Cloud with a personal access token and API v4, then create branches and merge requests from Jira."
 product: "Git Integration for Jira Cloud"
 feature: "GitLab CE/EE"
 content_type: "integration"
@@ -26,6 +28,7 @@ custom_fields:
     card_color: "purple"
     card_description: "How to integrate GitLab CE/EE repositories with Jira Cloud"
     git_hosts: ["gitlab-self-managed"]
+    rank_math_description: "Set up a GitLab CE/EE server in Git Integration for Jira Cloud with a personal access token and API v4, then create branches and merge requests from Jira."
 ---
 <kbd>Last updated: March 2026</kbd>
 
@@ -39,7 +42,7 @@ custom_fields:
 
 ## Integrate GitLab CE/EE with Jira Cloud
 
-This feature tracks added or deleted repositories from a remote GitLab server (EE/CE) and automatically imports those Git repository references into Jira.
+The GitLab CE/EE integration in Git Integration for Jira Cloud tracks added or deleted repositories from a remote GitLab server (EE/CE) and automatically imports those Git repository references into Jira.
 
 GitLab v10+ stopped accepting username/password credentials for API access and will only recognize Personal Access Tokens (PAT) and OAuth authentications. Service users are strongly advised to switch from using username/password for newer versions of GitLab Server (CE/EE) to using PAT.
 
@@ -58,8 +61,6 @@ For GitLab Server service users, they won't see the issue until they upgrade the
 > **Tip:** BigBrassBand recommends a dedicated user for this integration which has access permissions to the GitLab CE/EE git repositories.
 
 <br>
-
-Quickly learn how to connect GitLab CE/EE git repositories via Git Integration for Jira Server app.
 
 <br>
 <hr>

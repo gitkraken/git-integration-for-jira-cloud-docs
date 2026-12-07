@@ -1,6 +1,8 @@
 ---
-title: "Create Branch and Pull/Merge Request"
-description: "Learn how to create branches and pull/merge requests directly from Jira issues using Git Integration for Jira Cloud."
+title: "Create Branch and Pull/Merge Request in Jira Cloud"
+description: "Create a git branch or pull/merge request from the Jira issue developer panel with Git Integration for Jira Cloud."
+post_date: "2022-05-04 19:35:45"
+post_excerpt: "Create a git branch or pull/merge request from the Jira issue developer panel with Git Integration for Jira Cloud."
 product: "Git Integration for Jira Cloud"
 feature: "Create Branch and Pull/Merge Request"
 content_type: "concept"
@@ -25,6 +27,7 @@ custom_fields:
     card_icon: "git-pull-request"
     card_color: "green"
     card_description: "Learn how to create branches and pull/merge requests directly from Jira issues using Git Integration for Jira Cloud"
+    rank_math_description: "Create a git branch or pull/merge request from the Jira issue developer panel with Git Integration for Jira Cloud."
 ---
 <kbd>Last updated: March 2026</kbd>
 
@@ -135,7 +138,7 @@ Make a commit to this branch, then continue to create a pull/merge request.
 
 > **Note:** **GitLab note**
 >
-> GitLab uses the term Merge Request rather than Pull Request (used by other major git services). In this article, Pull Request and Merge Request are interchangeable.
+> GitLab uses the term Merge Request rather than Pull Request (used by other major git services). Pull Request and Merge Request are interchangeable.
 
 The **Create pull request** feature allows Jira users to create a git pull request directly from the Jira issue.
 

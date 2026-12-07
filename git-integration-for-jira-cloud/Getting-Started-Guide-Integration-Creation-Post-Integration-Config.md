@@ -1,6 +1,8 @@
 ---
-title: "Integration Creation and Post Integration Configuration"
-description: "Step-by-step guidance for creating integrations and configuring post-integration settings"
+title: "Create and Configure Integrations in Git Integration for Jira Cloud"
+description: "Create Git Integration for Jira Cloud integrations one or two at a time with PAT or OAuth, then rename each one and turn on Require User PAT."
+post_date: "2024-08-01 18:07:39"
+post_excerpt: "Create Git Integration for Jira Cloud integrations one or two at a time with PAT or OAuth, then rename each one and turn on Require User PAT."
 product: "Git Integration for Jira Cloud"
 feature: "Integration Creation and Post Integration Configuration"
 content_type: "integration"
@@ -22,8 +24,11 @@ custom_fields:
     nav_order: 20
     nav_parent: "getting-started-guide"
     page_type: "content"
+    rank_math_description: "Create Git Integration for Jira Cloud integrations one or two at a time with PAT or OAuth, then rename each one and turn on Require User PAT."
 ---
 <kbd>Last updated: March 2026</kbd>
+
+Full Featured integrations in Git Integration for Jira Cloud authenticate with a personal access token (PAT) or OAuth, depending on the Git service. After creating them, edit each integration's display name and turn on the "Require User PAT" setting so new branches and pull/merge requests are attributed to the right user.
 
 ## Integration Creation
 
@@ -38,8 +43,6 @@ We recommend OAuth authentication when available. OAuth allows GIJ to perform ce
 PAT authentication is easier to maintain at an organizational level, especially when using multiple service accounts. Git Service Admins typically have easy access to generate PATs for accounts. For detailed instructions, see [Creating Personal Access Tokens](/git-integration-for-jira-cloud/creating-personal-access-tokens-gij-cloud).
 
 ### Creating Your Integrations
-
-Ready for the fun part? It's time to create your integrations.
 
 For detailed step-by-step instructions by Git service, refer to our [Integration Guides](/git-integration-for-jira-cloud/integration-guide-gij-cloud/). See the [Webhook Indexing Integration Guides](/git-integration-for-jira-cloud/webhook-indexing-integration-gij-cloud/) for instructions on supported Git services.
 

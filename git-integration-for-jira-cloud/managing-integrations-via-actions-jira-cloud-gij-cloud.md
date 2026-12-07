@@ -1,6 +1,8 @@
 ---
 title: "Managing integrations via Actions (Jira Cloud)"
-description: "How to use Actions to manage Git integrations and repositories"
+description: "Use the Actions menu in Git Integration for Jira Cloud to reindex, edit, disable, or view the logs of a connected integration or repository."
+post_date: "2022-05-04 16:22:04"
+post_excerpt: "Use the Actions menu in Git Integration for Jira Cloud to reindex, edit, disable, or view the logs of a connected integration or repository."
 product: "Git Integration for Jira Cloud"
 feature: "Managing integrations via Actions (Jira Cloud)"
 content_type: "integration"
@@ -22,10 +24,11 @@ custom_fields:
     nav_order: 10
     nav_parent: "managing-integration-or-repository-configuration-gij-cloud"
     page_type: "content"
+    rank_math_description: "Use the Actions menu in Git Integration for Jira Cloud to reindex, edit, disable, or view the logs of a connected integration or repository."
 ---
 <kbd>Last updated: March 2026</kbd>
 
-After integrating your repository or git host service, you can perform a set of Actions by clicking the Gear icon under the **Actions** column on the integration/repository configuration list.
+After integrating your repository or git host service with Git Integration for Jira Cloud, you can perform a set of Actions by clicking the Gear icon under the **Actions** column on the integration/repository configuration list.
 
 &nbsp;
 

@@ -1,6 +1,8 @@
 ---
-title: "Installation via Atlassian Marketplace"
-description: "How to install Git Integration for Jira Cloud from the Atlassian Marketplace"
+title: "Install Git Integration for Jira Cloud via Atlassian Marketplace"
+description: "Start a 30-day free trial of Git Integration for Jira Cloud from the Atlassian Marketplace, then go to Manage integrations to connect your git repositories."
+post_date: "2022-05-03 21:39:04"
+post_excerpt: "Start a 30-day free trial of Git Integration for Jira Cloud from the Atlassian Marketplace, then go to Manage integrations to connect your git repositories."
 product: "Git Integration for Jira Cloud"
 feature: "Installation via Atlassian Marketplace"
 content_type: "install"
@@ -25,8 +27,11 @@ custom_fields:
     card_icon: "download"
     card_color: "blue"
     card_description: "How to install Git Integration for Jira Cloud from the Atlassian Marketplace"
+    rank_math_description: "Start a 30-day free trial of Git Integration for Jira Cloud from the Atlassian Marketplace, then go to Manage integrations to connect your git repositories."
 ---
 <kbd>Last updated: March 2026</kbd>
+
+Git Integration for Jira Cloud installs from its Atlassian Marketplace page with a 30-day free trial, and the app configures the trial license key automatically.
 
 1.  Go to the [**Git Integration for Jira**](https://marketplace.atlassian.com/apps/4984/git-integration-for-jira?tab=overview&hosting=cloud) app Atlassian Marketplace page.
 

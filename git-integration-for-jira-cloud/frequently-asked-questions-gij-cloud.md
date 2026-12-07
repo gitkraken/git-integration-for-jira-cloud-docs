@@ -1,6 +1,8 @@
 ---
-title: "Frequently Asked Questions"
+title: "Git Integration for Jira Cloud FAQ"
 description: "Find answers to common questions about Git Integration for Jira Cloud, including setup, configuration, and troubleshooting."
+post_date: "2022-05-02 17:12:53"
+post_excerpt: "Find answers to common questions about Git Integration for Jira Cloud, including setup, configuration, and troubleshooting."
 product: "Git Integration for Jira Cloud"
 feature: "Frequently Asked Questions"
 content_type: "faq"
@@ -22,10 +24,11 @@ custom_fields:
     nav_order: 130
     nav_parent: ""
     page_type: "content"
+    rank_math_description: "Find answers to common questions about Git Integration for Jira Cloud, including setup, configuration, and troubleshooting."
 ---
 <kbd>Last updated: March 2026</kbd>
 
-Find answers to questions asked by Git Integration for Jira app users. Use the table of contents below to jump to a specific topic.
+The Git Integration for Jira Cloud FAQ answers common questions about installation, linking commits to Jira issues, SSH, reindexing, and pricing.
 
 Contact our [support team](https://help.gitkraken.com/git-integration-for-jira-cloud/gij-cloud-contact-support/) if you don't see what you're looking for.
 

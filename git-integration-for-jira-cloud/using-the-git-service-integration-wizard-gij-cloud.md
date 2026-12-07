@@ -1,6 +1,8 @@
 ---
-title: "Using the Git service integration wizard"
-description: "How to use the Git service integration wizard to connect repositories"
+title: "Using the Git Service Integration Wizard in Jira Cloud"
+description: "Connect multiple repositories from one git host to Git Integration for Jira Cloud with the Git service integration wizard."
+post_date: "2022-05-04 16:22:04"
+post_excerpt: "Connect multiple repositories from one git host to Git Integration for Jira Cloud with the Git service integration wizard."
 product: "Git Integration for Jira Cloud"
 feature: "Using the Git service integration wizard"
 content_type: "integration"
@@ -22,10 +24,11 @@ custom_fields:
     nav_order: 10
     nav_parent: "setting-up-integrations-gij-cloud"
     page_type: "content"
+    rank_math_description: "Connect multiple repositories from one git host to Git Integration for Jira Cloud with the Git service integration wizard."
 ---
 <kbd>Last updated: March 2026</kbd>
 
-The Git service integration (formerly full feature integration panel) contains special integration for specific git hosts, supports multiple connected repositories, and automates git integration.
+The Git service integration (formerly full feature integration panel) in Git Integration for Jira Cloud contains special integration for specific git hosts, supports multiple connected repositories, and automates git integration.
 
 > **Tip:** We highly recommend this feature for multiple repository configuration.
 

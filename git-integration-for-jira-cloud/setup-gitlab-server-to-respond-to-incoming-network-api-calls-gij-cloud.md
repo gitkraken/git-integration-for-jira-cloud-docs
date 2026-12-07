@@ -1,6 +1,8 @@
 ---
-title: "Setup GitLab Server to respond to incoming network API calls"
-description: "Security and access guide for Setup GitLab Server to respond to incoming network API calls in Git Integration for Jira Cloud for GitLab, for Jira Cloud users."
+title: "Set Up GitLab Server for Incoming API Calls from Jira Cloud"
+description: "Before you add a GitLab server to Git Integration for Jira Cloud, set its external_url so GitLab displays correct repository clone links."
+post_date: "2022-05-03 21:22:08"
+post_excerpt: "Before you add a GitLab server to Git Integration for Jira Cloud, set its external_url so GitLab displays correct repository clone links."
 product: "Git Integration for Jira Cloud"
 feature: "Setup GitLab Server to respond to incoming network API calls"
 content_type: "integration"
@@ -23,10 +25,11 @@ custom_fields:
     nav_parent: "administration-gij-cloud"
     page_type: "content"
     git_hosts: ["gitlab-self-managed"]
+    rank_math_description: "Before you add a GitLab server to Git Integration for Jira Cloud, set its external_url so GitLab displays correct repository clone links."
 ---
 <kbd>Last updated: March 2026</kbd>
 
-In order for GitLab to display correct repository clone links to your users, it needs to know the URL under which it is reached by your users (e.g. `http://gitlab.example.com`)
+GitLab needs to know the URL your users reach it at (for example, `http://gitlab.example.com`) to display correct repository clone links. Set this URL as `external_url` on your GitLab server, and then add its repositories to Git Integration for Jira Cloud.
 
 To reconfigure:
 

@@ -1,6 +1,8 @@
 ---
-title: "Known Issues (GIJ Cloud)"
-description: "Known issues and workarounds for Git Integration for Jira Cloud."
+title: "Known Issues in Git Integration for Jira Cloud"
+description: "Known issues in Git Integration for Jira Cloud include a 10,000-repository limit per integration, a 2GB object limit, and SSH limits on Automation triggers."
+post_date: "2022-05-02 17:12:53"
+post_excerpt: "Known issues in Git Integration for Jira Cloud include a 10,000-repository limit per integration, a 2GB object limit, and SSH limits on Automation triggers."
 product: "Git Integration for Jira Cloud"
 feature: "Known Issues (GIJ Cloud)"
 content_type: "troubleshooting"
@@ -22,10 +24,11 @@ custom_fields:
     nav_order: 10
     nav_parent: "troubleshooting-articles-gij-cloud"
     page_type: "content"
+    rank_math_description: "Known issues in Git Integration for Jira Cloud include a 10,000-repository limit per integration, a 2GB object limit, and SSH limits on Automation triggers."
 ---
 <kbd>Last updated: March 2026</kbd>
 
-This page documents known issues and limitations in Git Integration for Jira Cloud along with available workarounds.
+Git Integration for Jira Cloud has known issues and limitations in repository and object size, Smart Commits, Microsoft integrations, SSH automation, and web linking. The table summarizes each area and its workaround status.
 
 | Issue area | Affected scope | Impact | Workaround status |
 | :--- | :--- | :--- | :--- |

@@ -1,6 +1,8 @@
 ---
-title: "Webhook indexing integration"
-description: "Learn how to configure webhook indexing integration for Git Integration for Jira Cloud to work with git servers behind firewalls."
+title: "Webhook Indexing in Git Integration for Jira Cloud"
+description: "When your git server sits behind a firewall, a webhook indexing integration lets Git Integration for Jira Cloud get git data from outbound webhooks."
+post_date: "2022-05-04 17:54:54"
+post_excerpt: "When your git server sits behind a firewall, a webhook indexing integration lets Git Integration for Jira Cloud get git data from outbound webhooks."
 product: "Git Integration for Jira Cloud"
 feature: "Webhook indexing integration"
 content_type: "concept"
@@ -25,10 +27,11 @@ custom_fields:
     card_icon: "webhook"
     card_color: "purple"
     card_description: "Learn how to configure webhook indexing integration for Git Integration for Jira Cloud to work with git servers behind firewalls"
+    rank_math_description: "When your git server sits behind a firewall, a webhook indexing integration lets Git Integration for Jira Cloud get git data from outbound webhooks."
 ---
 <kbd>Last updated: March 2026</kbd>
 
-Webhook indexing integration enables your git servers to work behind a firewall while still sending git data to Jira Cloud.
+A webhook indexing integration in Git Integration for Jira Cloud enables your git servers to work behind a firewall while still sending git data to Jira.
 
 &nbsp;
 * * *

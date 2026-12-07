@@ -1,6 +1,8 @@
 ---
-title: "Classic Indexing Explainer"
-description: "Learn how Git Integration for Jira Cloud indexes commits, branches, tags, and pull requests using classic indexing."
+title: "Classic Indexing in Git Integration for Jira Cloud"
+description: "Git Integration for Jira Cloud checks each repository for changes based on its recent activity, and a webhook or manual reindex indexes changes immediately."
+post_date: "2022-05-04 19:35:45"
+post_excerpt: "Git Integration for Jira Cloud checks each repository for changes based on its recent activity, and a webhook or manual reindex indexes changes immediately."
 product: "Git Integration for Jira Cloud"
 feature: "Classic Indexing Explainer"
 content_type: "concept"
@@ -25,6 +27,7 @@ custom_fields:
     card_icon: "database"
     card_color: "green"
     card_description: "Learn how Git Integration for Jira Cloud indexes commits, branches, tags, and pull requests using classic indexing"
+    rank_math_description: "Git Integration for Jira Cloud checks each repository for changes based on its recent activity, and a webhook or manual reindex indexes changes immediately."
 ---
 <kbd>Last updated: March 2026</kbd>
 

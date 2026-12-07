@@ -1,6 +1,8 @@
 ---
-title: "Microsoft webhook indexing integration"
-description: "Configure webhook indexing integration for Azure DevOps, Azure Repos, VSTS, or TFS to work with Git Integration for Jira Cloud behind firewalls."
+title: "Microsoft Webhook Indexing Integration for Jira Cloud"
+description: "Create Azure DevOps service hooks for code pushes and pull requests so Git Integration for Jira Cloud can index your repositories without firewall changes."
+post_date: "2022-05-04 18:08:18"
+post_excerpt: "Create Azure DevOps service hooks for code pushes and pull requests so Git Integration for Jira Cloud can index your repositories without firewall changes."
 product: "Git Integration for Jira Cloud"
 feature: "Microsoft webhook indexing integration"
 content_type: "install"
@@ -23,8 +25,11 @@ custom_fields:
     nav_parent: "webhook-indexing-integration-gij-cloud"
     page_type: "content"
     git_hosts: ["azure-devops"]
+    rank_math_description: "Create Azure DevOps service hooks for code pushes and pull requests so Git Integration for Jira Cloud can index your repositories without firewall changes."
 ---
 <kbd>Last updated: March 2026</kbd>
+
+A Microsoft webhook indexing integration in Git Integration for Jira Cloud indexes Azure DevOps Repos and VSTS repositories from service hooks, with a separate subscription for Code pushed, Pull request created, and Pull request updated. These webhooks send commit messages, hashes, dates, and author information, but no changed-file information.
 
 > **Note:** **More information:**
 >

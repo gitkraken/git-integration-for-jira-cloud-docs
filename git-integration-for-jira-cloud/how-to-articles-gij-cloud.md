@@ -1,6 +1,8 @@
 ---
-title: "How-to articles"
+title: "Git Integration for Jira Cloud How-to Articles"
 description: "Browse step-by-step guides for Git Integration for Jira Cloud including pricing, configuration, and integration workflows."
+post_date: "2022-05-02 17:12:53"
+post_excerpt: "Browse step-by-step guides for Git Integration for Jira Cloud including pricing, configuration, and integration workflows."
 product: "Git Integration for Jira Cloud"
 feature: "How-to articles"
 content_type: "overview"
@@ -22,10 +24,11 @@ custom_fields:
     nav_order: 110
     nav_parent: ""
     page_type: "index"
+    rank_math_description: "Browse step-by-step guides for Git Integration for Jira Cloud including pricing, configuration, and integration workflows."
 ---
 <kbd>Last updated: March 2026</kbd>
 
-The How-to Articles hub groups step-by-step Git Integration for Jira Cloud tasks that do not fit into a single setup or feature guide. Use this page when you need targeted instructions for pricing, SSH setup, JMESPath filtering, linking behavior, permissions, or reindex trigger workflows.
+The Git Integration for Jira Cloud how-to articles give step-by-step instructions for pricing, SSH setup, JMESPath filtering, linking behavior, permissions, and reindex triggers.
 
 ---
 

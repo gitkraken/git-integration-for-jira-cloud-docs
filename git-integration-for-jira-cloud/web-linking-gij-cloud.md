@@ -1,6 +1,8 @@
 ---
-title: "Web linking"
-description: "Configuring web links to your git hosting provider in Git Integration for Jira Cloud"
+title: "Web Linking in Git Integration for Jira Cloud"
+description: "For single git repository integrations, set up web links in Git Integration for Jira Cloud so commits in the Git Commits tab link to your git host."
+post_date: "2022-05-03 15:02:03"
+post_excerpt: "For single git repository integrations, set up web links in Git Integration for Jira Cloud so commits in the Git Commits tab link to your git host."
 product: "Git Integration for Jira Cloud"
 feature: "Web linking"
 content_type: "integration"
@@ -25,12 +27,13 @@ custom_fields:
     card_icon: "link"
     card_color: "blue"
     card_description: "Configuring web links to your git hosting provider in Git Integration for Jira Cloud"
+    rank_math_description: "For single git repository integrations, set up web links in Git Integration for Jira Cloud so commits in the Git Commits tab link to your git host."
 ---
 <kbd>Last updated: March 2026</kbd>
 
 <b style='background-color:#FFF1B6; padding:1px 5px; color:#172A4C; border-radius:3px; margin: 0 5px; font-size: small;'>OPTIONAL</b>
 
-The web linking feature adds links to your git hosting provider directly into the **Git Commits** tab. Configure web linking options while editing **repository settings** (![](/wp-content/uploads/actions-icon.png) _Actions ➜ Edit integration_ \| ![](/wp-content/uploads/actions-icon.png) _Actions_ ➜ _Edit repository_) so that commits can include links to the git host pages.
+The web linking feature in Git Integration for Jira Cloud adds links to your git hosting provider directly into the **Git Commits** tab. Configure web linking options while editing **repository settings** (![](/wp-content/uploads/actions-icon.png) _Actions ➜ Edit integration_ \| ![](/wp-content/uploads/actions-icon.png) _Actions_ ➜ _Edit repository_) so that commits can include links to the git host pages.
 
 > **Note:** Git Integration for Jira Cloud automatically configures web links for most git hosts via Git service integration panel.
 

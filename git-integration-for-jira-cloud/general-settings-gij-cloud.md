@@ -1,6 +1,8 @@
 ---
-title: "General Settings"
+title: "General Settings in Git Integration for Jira Cloud"
 description: "Configure Git Integration for Jira Cloud general settings including development panel options, branch naming, and integration features."
+post_date: "2022-05-02 14:00:26"
+post_excerpt: "Configure Git Integration for Jira Cloud general settings including development panel options, branch naming, and integration features."
 product: "Git Integration for Jira Cloud"
 feature: "General Settings"
 content_type: "reference"
@@ -22,6 +24,7 @@ custom_fields:
     nav_order: 10
     nav_parent: "administration-gij-cloud"
     page_type: "content"
+    rank_math_description: "Configure Git Integration for Jira Cloud general settings including development panel options, branch naming, and integration features."
 ---
 <kbd>Last updated: March 2026</kbd>
 
@@ -29,7 +32,7 @@ custom_fields:
 
 > **Warning:** The General Settings page is only accessible to Jira Administrators.
 
-The General Settings page lets Jira administrators control which Git Integration for Jira Cloud features appear in Jira and how some app-wide behaviors work. Use this page when you need to enable or disable issue tabs, repository browser features, beta functionality, branch naming rules, or connected-app visibility.
+The General Settings page lets Jira administrators control which Git Integration for Jira Cloud features appear in Jira and how some app-wide behaviors work. The settings include issue tabs, repository browser features, beta functionality, branch naming rules, and connected-app visibility.
 
 | Settings area | Use it to control | Typical reason to review it |
 | :--- | :--- | :--- |
@@ -72,7 +75,7 @@ Click **Update** to apply your changes.
 
 <img src='/wp-content/uploads/gij-gitcloud-gencfg-enable-beta-features.png' style='margin:25px auto;max-width:100%;display:block;' />
 
-This toggle provides early access to upcoming features. Enable it to use new beta features and display them in General settings. Disable it to hide beta features.
+The beta features toggle provides early access to upcoming features. Enable it to use new beta features and display them in General settings. Disable it to hide beta features.
 
 > **Tip:** Share feedback and ideas to help us improve current beta features. We appreciate your suggestions. If you encounter bugs or performance issues, contact us through [GIJ Cloud Support](https://help.gitkraken.com/git-integration-for-jira-cloud/gij-cloud-contact-support/).
 
@@ -179,7 +182,7 @@ For introductory information on this feature, see [Jira git issue development pa
 
 ## Git Integration Options
 
-These settings take effect at the integration level for projects with connected GitLab/GitHub git hosts. Each setting is _enabled_ by default.
+The Git Integration Options settings take effect at the integration level for projects with connected GitLab/GitHub git hosts. Each setting is _enabled_ by default.
 
 <img src='/wp-content/uploads/gij-gitcloud-gencfg-git-integration-options.png' style='margin:25px auto;max-width:100%;display:block;' />
 

@@ -1,6 +1,8 @@
 ---
-title: "Integration Guide"
-description: "Guide to connecting Git repositories with Jira Cloud using Git Integration for Jira"
+title: "Connect Your Git Host to Git Integration for Jira Cloud"
+description: "When you connect git repositories to Git Integration for Jira Cloud, pick the setup guide for your git host or for a single Plain Git repository."
+post_date: "2022-05-02 17:12:53"
+post_excerpt: "When you connect git repositories to Git Integration for Jira Cloud, pick the setup guide for your git host or for a single Plain Git repository."
 product: "Git Integration for Jira Cloud"
 feature: "Integration Guide"
 content_type: "overview"
@@ -22,10 +24,11 @@ custom_fields:
     nav_order: 80
     nav_parent: ""
     page_type: "index"
+    rank_math_description: "When you connect git repositories to Git Integration for Jira Cloud, pick the setup guide for your git host or for a single Plain Git repository."
 ---
 <kbd>Last updated: March 2026</kbd>
 
-The Integration Guide helps Jira administrators choose the right setup document for each supported git host in Git Integration for Jira Cloud. Use this page when you need the correct host-specific guide for GitHub, GitLab, Azure DevOps, Bitbucket, AWS CodeCommit, or a Plain Git repository.
+Jira administrators connect git repositories to Git Integration for Jira Cloud by following the setup guide for their git host, such as GitHub, GitLab, Azure DevOps, Bitbucket, or AWS CodeCommit, or the guide for a single Plain Git repository.
 
 ---
 

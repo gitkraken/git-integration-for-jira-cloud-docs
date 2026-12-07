@@ -1,6 +1,8 @@
 ---
-title: "SSL verify"
-description: "How to configure SSL verification for Git integrations"
+title: "SSL Verify in Git Integration for Jira Cloud"
+description: "SSL Verify in Git Integration for Jira Cloud is enabled by default and can be turned off for a private git server with a custom SSL certificate."
+post_date: "2022-05-04 16:22:04"
+post_excerpt: "SSL Verify in Git Integration for Jira Cloud is enabled by default and can be turned off for a private git server with a custom SSL certificate."
 product: "Git Integration for Jira Cloud"
 feature: "SSL verify"
 content_type: "security"
@@ -22,10 +24,11 @@ custom_fields:
     nav_order: 50
     nav_parent: "managing-integration-or-repository-configuration-gij-cloud"
     page_type: "content"
+    rank_math_description: "SSL Verify in Git Integration for Jira Cloud is enabled by default and can be turned off for a private git server with a custom SSL certificate."
 ---
 <kbd>Last updated: March 2026</kbd>
 
-Access this feature at the following locations on the Manage Git repositories page:
+The **SSL Verify** setting in Git Integration for Jira Cloud controls whether the app verifies SSL certificates when it connects to a git server. Access this setting at the following locations on the Manage Git repositories page:
 
 <ul style='line-height:2;'>
     <li>

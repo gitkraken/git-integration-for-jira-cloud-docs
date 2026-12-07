@@ -1,6 +1,8 @@
 ---
-title: "Trusted Users"
-description: "Learn how to assign the Trusted role to users for Git Integration for Jira Cloud administrative access."
+title: "Trusted Users in Git Integration for Jira Cloud"
+description: "The Trusted role gives users administrative permissions for Git Integration for Jira Cloud, so they can see every page of the app and invite other users."
+post_date: "2022-05-04 17:54:54"
+post_excerpt: "The Trusted role gives users administrative permissions for Git Integration for Jira Cloud, so they can see every page of the app and invite other users."
 product: "Git Integration for Jira Cloud"
 feature: "Trusted Users"
 content_type: "security"
@@ -16,6 +18,8 @@ tags: ["Git Integration for Jira Cloud", "Jira Cloud", "security", "admin"]
 llms_include: false
 taxonomy:
     category: git-integration-for-jira-cloud
+custom_fields:
+    rank_math_description: "The Trusted role gives users administrative permissions for Git Integration for Jira Cloud, so they can see every page of the app and invite other users."
 ---
 <kbd>Last updated: March 2026</kbd>
 

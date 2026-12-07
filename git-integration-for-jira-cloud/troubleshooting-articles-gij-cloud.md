@@ -1,6 +1,8 @@
 ---
-title: "Troubleshooting articles"
-description: "Solutions and workarounds for common issues with Git Integration for Jira Cloud."
+title: "Troubleshooting Git Integration for Jira Cloud"
+description: "Fix missing commits, license errors, self-hosted connection failures, Azure DevOps OAuth errors, and invalid SSH keys in Git Integration for Jira Cloud."
+post_date: "2022-05-02 17:12:53"
+post_excerpt: "Fix missing commits, license errors, self-hosted connection failures, Azure DevOps OAuth errors, and invalid SSH keys in Git Integration for Jira Cloud."
 product: "Git Integration for Jira Cloud"
 feature: "Troubleshooting articles"
 content_type: "troubleshooting"
@@ -26,10 +28,11 @@ custom_fields:
     entry_role: "Troubleshoot"
     entry_desc: "Solutions and workarounds for common issues with Git Integration for Jira Cloud"
     entry_order: 30
+    rank_math_description: "Fix missing commits, license errors, self-hosted connection failures, Azure DevOps OAuth errors, and invalid SSH keys in Git Integration for Jira Cloud."
 ---
 <kbd>Last updated: March 2026</kbd>
 
-This collection of troubleshooting guides provides workarounds and solutions for common issues with Git Integration for Jira Cloud.
+Common Git Integration for Jira Cloud issues fall into 5 areas: missing commits, licensing and installation errors, self-hosted connection problems, Azure DevOps issues, and SSH or reindexing errors. For each area, the table lists what to check first.
 
 | Problem area | Check first | Primary audience | Related topic |
 | :--- | :--- | :--- | :--- |
@@ -357,7 +360,7 @@ Azure repository list is empty after integration, but status shows INDEXED.
 1. Switch from OAuth to personal access token authentication.
 2. Verify PAT configuration per [Creating Personal Access Tokens](/git-integration-for-jira-cloud/creating-personal-access-tokens-gij-cloud).
 
-If the problem persists, see the Azure DevOps OAuth troubleshooting sections above.
+If the problem persists, see the Azure DevOps OAuth troubleshooting sections.
 
 ## Reconnecting Azure DevOps and VSTS OAuth integrations
 

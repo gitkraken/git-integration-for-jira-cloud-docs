@@ -1,6 +1,8 @@
 ---
-title: "Require Personal Access Tokens for user actions (create branch/pull request)"
+title: "Require Personal Access Tokens in Git Integration for Jira Cloud"
 description: "Configure Git Integration for Jira Cloud to require personal access tokens for user actions like creating branches and pull requests."
+post_date: "2022-05-04 18:19:32"
+post_excerpt: "Configure Git Integration for Jira Cloud to require personal access tokens for user actions like creating branches and pull requests."
 product: "Git Integration for Jira Cloud"
 feature: "Require Personal Access Tokens for user actions (create branch/pull request)"
 content_type: "security"
@@ -25,8 +27,11 @@ custom_fields:
     card_icon: "shield-lock"
     card_color: "amber"
     card_description: "Configure Git Integration for Jira Cloud to require personal access tokens for user actions like creating branches and pull requests"
+    rank_math_description: "Configure Git Integration for Jira Cloud to require personal access tokens for user actions like creating branches and pull requests."
 ---
 <kbd>Last updated: March 2026</kbd>
+
+Jira administrators can set Git Integration for Jira Cloud to require a personal access token from each user who creates a branch or pull request, so the action is attributed to that user's git service account instead of the integration account.
 
 &nbsp;
 * * *

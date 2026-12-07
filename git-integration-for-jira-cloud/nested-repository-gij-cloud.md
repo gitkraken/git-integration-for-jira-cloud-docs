@@ -1,6 +1,8 @@
 ---
-title: "Nested repository"
-description: "Understanding and configuring nested repositories in Git Integration for Jira Cloud"
+title: "Nested Repositories in Git Integration for Jira Cloud"
+description: "Connect a nested repository to Git Integration for Jira Cloud on its own or through an integration, and check the access each Git host needs for submodules."
+post_date: "2025-04-30 14:20:46"
+post_excerpt: "Connect a nested repository to Git Integration for Jira Cloud on its own or through an integration, and check the access each Git host needs for submodules."
 product: "Git Integration for Jira Cloud"
 feature: "Nested repository"
 content_type: "integration"
@@ -22,10 +24,11 @@ custom_fields:
     nav_order: 40
     nav_parent: "setting-up-integrations-gij-cloud"
     page_type: "content"
+    rank_math_description: "Connect a nested repository to Git Integration for Jira Cloud on its own or through an integration, and check the access each Git host needs for submodules."
 ---
 <kbd>Last updated: March 2026</kbd>
 
-A nested repository is a Git repository that exists inside the working directory of another Git repository. In other words, it's a repository within a repository. Each nested repository functions independently, with its own commit history, branches, and remote configurations.
+A nested repository is a Git repository that exists inside the working directory of another Git repository. Each nested repository functions independently, with its own commit history, branches, and remote configurations. Git Integration for Jira Cloud can connect a nested repository on its own, like a plain Git repository, or as part of an integration that contains nested repositories.
 
 &nbsp;
 

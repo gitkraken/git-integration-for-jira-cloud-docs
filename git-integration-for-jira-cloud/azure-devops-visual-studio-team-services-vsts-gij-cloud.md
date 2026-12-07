@@ -1,6 +1,8 @@
 ---
-title: "Azure DevOps | Visual Studio Team Services (VSTS)"
-description: "Learn how to integrate Azure DevOps and Visual Studio Team Services (VSTS) git repositories with Jira Cloud using Git Integration for Jira."
+title: "Azure DevOps (VSTS) with Git Integration for Jira Cloud"
+description: "Use OAuth or a personal access token to connect Azure DevOps (VSTS) repositories to Git Integration for Jira Cloud and create branches and pull requests."
+post_date: "2022-05-04 17:54:54"
+post_excerpt: "Use OAuth or a personal access token to connect Azure DevOps (VSTS) repositories to Git Integration for Jira Cloud and create branches and pull requests."
 product: "Git Integration for Jira Cloud"
 feature: "Azure DevOps | Visual Studio Team Services (VSTS)"
 content_type: "integration"
@@ -26,6 +28,7 @@ custom_fields:
     card_color: "purple"
     card_description: "Learn how to integrate Azure DevOps and Visual Studio Team Services (VSTS) git repositories with Jira Cloud using Git Integration for Jira"
     git_hosts: ["azure-devops"]
+    rank_math_description: "Use OAuth or a personal access token to connect Azure DevOps (VSTS) repositories to Git Integration for Jira Cloud and create branches and pull requests."
 ---
 <kbd>Last updated: March 2026</kbd>
 
@@ -39,7 +42,7 @@ custom_fields:
 
 ### Integrate VSTS/Azure DevOps with Jira Cloud
 
-Quickly learn how to connect Azure DevOps/VSTS git repositories via Git Integration for Jira app.
+Git Integration for Jira Cloud connects Azure DevOps git repositories to Jira Cloud through OAuth or a personal access token. The Azure DevOps organization must have the **Third-party application access via OAuth** policy set to ON.
 
 The Git Integration for Jira app supports Azure Repos.
 
