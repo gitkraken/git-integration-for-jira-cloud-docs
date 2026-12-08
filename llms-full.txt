@@ -2,7 +2,7 @@
 
 > Git Integration for Jira Cloud documentation — connect your Git repositories to Jira Cloud for seamless issue tracking and development visibility.
 
-Generated: 2026-12-04
+Generated: 2026-12-08
 
 ---
 
@@ -8764,7 +8764,7 @@ Non-admin users who are not in the GIJ Managers group cannot see or access:
 URL: https://help.gitkraken.com/git-integration-for-jira-cloud/gij-cloud-enforce-git-service-permissions/
 Description: With Enforce Git Service Permissions, Git Integration for Jira Cloud shows each Jira user only the repositories they can read in the connected Git service.
 
-Last updated: November 2026
+Last updated: December 2026
 
 **Enforce Git Service Permissions** in Git Integration for Jira Cloud shows each Jira user only the repositories they can already read in the connected Git service. By default, the app shows every repository in an integration to every Jira user who can view development information (per Jira's **View Development Tools** permission).
 
@@ -8803,7 +8803,7 @@ In the **GIJ Settings: App settings** page, ensure the **Enable Beta Features** 
 
 ### 2. Turn on Enforce Git Service Permissions
 
-Turn on the setting in **GIJ Settings: Enforce Git Service Permissions**. It's off by default and applies to the whole app installation, covering every integration at once.
+Turn on the setting in **GIJ Settings: Permissions**. It's off by default and applies to the whole app installation, covering every integration at once.
 
 ![EGSP Settings](/wp-content/uploads/EGSP-Settings.png)
 

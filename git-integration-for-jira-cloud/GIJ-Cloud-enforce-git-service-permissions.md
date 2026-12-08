@@ -13,7 +13,7 @@ git_host_support: []
 role_required: "User"
 version_required: "all"
 status: "beta"
-last_verified: "2026-11"
+last_verified: "2026-12"
 tags: ["Git Integration for Jira Cloud", "Jira Cloud", "reference", "developer", "Administrator", "Advanced"]
 llms_include: true
 taxonomy:
@@ -29,7 +29,7 @@ custom_fields:
     card_description: "Show each Jira user only the repositories they can read in the connected Git service"
     rank_math_description: "With Enforce Git Service Permissions, Git Integration for Jira Cloud shows each Jira user only the repositories they can read in the connected Git service."
 ---
-<kbd>Last updated: November 2026</kbd>
+<kbd>Last updated: December 2026</kbd>
 
 **Enforce Git Service Permissions** in Git Integration for Jira Cloud shows each Jira user only the repositories they can already read in the connected Git service. By default, the app shows every repository in an integration to every Jira user who can view development information (per Jira's **View Development Tools** permission).
 
@@ -68,7 +68,7 @@ In the **GIJ Settings: App settings** page, ensure the **Enable Beta Features** 
 
 ### 2. Turn on Enforce Git Service Permissions
 
-Turn on the setting in **GIJ Settings: Enforce Git Service Permissions**. It's off by default and applies to the whole app installation, covering every integration at once.
+Turn on the setting in **GIJ Settings: Permissions**. It's off by default and applies to the whole app installation, covering every integration at once.
 
 ![EGSP Settings](/wp-content/uploads/EGSP-Settings.png)
 
