@@ -1,6 +1,8 @@
 ---
-title: "GitHub webhook indexing integration"
+title: "GitHub Webhook Indexing Integration for Jira Cloud"
 description: "Configure webhook indexing integration for GitHub.com or GitHub Enterprise Server to work with Git Integration for Jira Cloud behind firewalls."
+post_date: "2022-05-04 18:08:18"
+post_excerpt: "Configure webhook indexing integration for GitHub.com or GitHub Enterprise Server to work with Git Integration for Jira Cloud behind firewalls."
 product: "Git Integration for Jira Cloud"
 feature: "GitHub webhook indexing integration"
 content_type: "install"
@@ -13,43 +15,28 @@ version_required: "all"
 status: "GA"
 last_verified: "2026-03"
 tags: ["Git Integration for Jira Cloud", "Jira Cloud", "install", "admin", "GitHub Enterprise Server", "GitHub.com", "Standard, Advanced"]
+llms_include: true
 taxonomy:
     category: git-integration-for-jira-cloud
+custom_fields:
+    nav_category: "integration-guide-gij-cloud"
+    nav_label: "GitHub webhook indexing integration"
+    nav_order: 10
+    nav_parent: "webhook-indexing-integration-gij-cloud"
+    page_type: "content"
+    git_hosts: ["github-enterprise", "github"]
+    rank_math_description: "Configure webhook indexing integration for GitHub.com or GitHub Enterprise Server to work with Git Integration for Jira Cloud behind firewalls."
 ---
 <kbd>Last updated: March 2026</kbd>
 
-<div class="bbb-callout bbb--info">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-        <b>More information:</b>
-        <ul style='margin-bottom:0px;margin-top:-8px;'>
-            <li><a href='/git-integration-for-jira-cloud/webhook-indexing-explainer-gij-cloud'>Webhook Indexing Explainer</a></li>
-            <li><a href='/git-integration-for-jira-cloud/feature-matrix-of-git-integration-for-jira-cloud-gij-cloud'>Feature matrix of Git Integration for Jira Cloud</a></li>
-        </ul>
-    </div>
-    </div>
-</div>
+A GitHub webhook indexing integration lets Git Integration for Jira Cloud show commits, branches, and pull requests from GitHub.com or GitHub Enterprise Server without firewall configuration. Webhook indexing has limited features, so creating branches and pull requests from Jira and viewing source code are not supported.
 
-<div class="bbb-callout bbb--tip">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-        Webhook indexing integration does not require indexing triggers in the git manager configuration page.
-    </div>
-    </div>
-</div>
+> **Note:** **More information:**
+>
+> - [Webhook Indexing Explainer](/git-integration-for-jira-cloud/webhook-indexing-explainer-gij-cloud)
+> - [Feature matrix of Git Integration for Jira Cloud](/git-integration-for-jira-cloud/feature-matrix-of-git-integration-for-jira-cloud-gij-cloud)
 
-**On this page:**
-- [Connect GitHub to Jira Cloud](#connect-github-to-jira-cloud)
-- [Configure repository-level webhooks](#configure-repository-level-webhooks)
-- [Configure organization-level webhooks](#configure-organization-level-webhooks)
-- [Post-setup tips](#post-setup-tips)
-- [Supported features](#supported-features)
+> **Tip:** Webhook indexing integration does not require indexing triggers in the git manager configuration page.
 
 &nbsp;
 * * *

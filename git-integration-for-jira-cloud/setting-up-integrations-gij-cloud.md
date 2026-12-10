@@ -1,6 +1,8 @@
 ---
-title: "Setting up integrations"
-description: "How to set up and manage Git repository integrations in Jira Cloud"
+title: "Setting Up Git Repository Integrations in Jira Cloud"
+description: "Choose between Git service, webhook indexing, and plain Git integrations to connect your repositories to Git Integration for Jira Cloud."
+post_date: "2022-05-03 15:02:03"
+post_excerpt: "Choose between Git service, webhook indexing, and plain Git integrations to connect your repositories to Git Integration for Jira Cloud."
 product: "Git Integration for Jira Cloud"
 feature: "Setting up integrations"
 content_type: "concept"
@@ -13,12 +15,23 @@ version_required: "all"
 status: "GA"
 last_verified: "2026-03"
 tags: ["Git Integration for Jira Cloud", "Jira Cloud", "concept", "admin"]
+llms_include: true
 taxonomy:
     category: git-integration-for-jira-cloud
+custom_fields:
+    nav_category: "documentation-gij-cloud"
+    nav_label: "Setting up integrations"
+    nav_order: 40
+    nav_parent: "documentation-gij-cloud"
+    page_type: "content"
+    card_icon: "plug-connected"
+    card_color: "blue"
+    card_description: "How to set up and manage Git repository integrations in Jira Cloud"
+    rank_math_description: "Choose between Git service, webhook indexing, and plain Git integrations to connect your repositories to Git Integration for Jira Cloud."
 ---
 <kbd>Last updated: March 2026</kbd>
 
-Set up repositories and manage them in the Git Integration app configuration in Jira.
+Set up repositories and manage them in the Git Integration for Jira Cloud app configuration.
 
 ![](/wp-content/uploads/gij-gitcloud-managed-ui-integrations-page-2025.png)
 
@@ -29,15 +42,6 @@ Set up repositories and manage them in the Git Integration app configuration in 
 | Plain Git integration | One specific SSH or HTTP(S) repository | Single repository | Depends on repository access method | Manual setup and narrower scope than the multi-repository flows |
 
 &nbsp;
-
-**On this page:**
-- [Introduction](#introduction)
-- [Menu access locations](#menu-access-locations)
-- [Git integration configuration page](#git-integration-configuration-page)
-- [Git service integration](#git-service-integration)
-- [Plain Git integration](#plain-git-integration)
-- [Reindex selected](#reindex-selected)
-- [More features](#more-features)
 
 &nbsp;
 
@@ -131,16 +135,7 @@ Formerly known as Full feature auto-connect integration.
 
 Use this type of integration to connect specific git host services to Jira. This integration supports multiple connected repositories and automates most git integration settings.
 
-<div class="bbb-callout bbb--tip">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-        <b>We highly recommend this type of integration for multiple repository configuration.</b>
-    </div>
-    </div>
-</div>
+> **Tip:** **We highly recommend this type of integration for multiple repository configuration.**
 
 For more details on supported git host services, see the full feature integration section in our [Integration Guides](/git-integration-for-jira-cloud/integration-guide-gij-cloud/).
 
@@ -150,17 +145,9 @@ For more details on supported git host services, see the full feature integratio
 
 This type of integration has similar features to OAuth but uses PAT (personal access token) instead to automatically connect repository integrations.
 
-<div class="bbb-callout bbb--error">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-        <b>GitLab</b><br>
-        Support for Gitlab API v3 is deprecated. Use <b>GitLab API v4</b> when adding new integrations for increased security.
-    </div>
-    </div>
-</div>
+> **Warning:** **GitLab**
+>
+> Support for Gitlab API v3 is deprecated. Use **GitLab API v4** when adding new integrations for increased security.
 
 ### Webhook Indexing Integration
 
@@ -218,17 +205,9 @@ In the new managed user interface, the **Reindex all** function has been improve
 
 This function performs a reindex queue of all selected integrations/repositories from the list.
 
-<div class="bbb-callout bbb--note">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-        <b>Note</b><br>
-        Reindex is not available for <b style='background-color:#DEEAFE; padding:1px 5px; color:#0C42A3; border-radius:3px; margin: 0 5px; font-size: small;'>DISABLED</b> integrations or repositories. On multiple item selection, Reindex ignores <b style='background-color:#DEEAFE; padding:1px 5px; color:#0C42A3; border-radius:3px; margin: 0 5px; font-size: small;'>DISABLED</b> integrations or repositories. For more information, see <a href='/git-integration-for-jira-cloud/reindexing-gij-cloud'>Reindexing</a>.
-    </div>
-    </div>
-</div>
+> **Note:** **Note**
+>
+> Reindex is not available for **DISABLED** integrations or repositories. On multiple item selection, Reindex ignores **DISABLED** integrations or repositories. For more information, see [Reindexing](/git-integration-for-jira-cloud/reindexing-gij-cloud).
 
 &nbsp;
 

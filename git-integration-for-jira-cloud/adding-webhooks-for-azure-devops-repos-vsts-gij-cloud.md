@@ -1,9 +1,11 @@
 ---
-title: "Adding webhooks for Azure DevOps Repos | VSTS"
-description: "Configure webhooks for Azure DevOps Repos (VSTS) in Git Integration for Jira Cloud."
+title: "Adding Azure DevOps Repos (VSTS) Webhooks for Jira Cloud"
+description: "Set up an Azure DevOps service hook for each code push and pull request event you want Git Integration for Jira Cloud to receive."
+post_date: "2022-05-04 18:59:37"
+post_excerpt: "Set up an Azure DevOps service hook for each code push and pull request event you want Git Integration for Jira Cloud to receive."
 product: "Git Integration for Jira Cloud"
 feature: "Adding webhooks for Azure DevOps Repos | VSTS"
-content_type: "reference"
+content_type: "how-to"
 audience: "admin"
 plan_required: "all"
 deployment: "Jira Cloud"
@@ -13,38 +15,30 @@ version_required: "all"
 status: "GA"
 last_verified: "2026-03"
 tags: ["Git Integration for Jira Cloud", "Jira Cloud", "reference", "admin", "Azure DevOps"]
+llms_include: true
 taxonomy:
     category: git-integration-for-jira-cloud
+custom_fields:
+    nav_category: "how-to-articles-gij-cloud"
+    nav_label: "Adding Indexing Triggers for Azure DevOps Repos | VSTS"
+    nav_order: 40
+    nav_parent: "indexing-triggers-gij-cloud"
+    page_type: "content"
+    git_hosts: ["azure-devops"]
+    rank_math_description: "Set up an Azure DevOps service hook for each code push and pull request event you want Git Integration for Jira Cloud to receive."
 ---
 <kbd>Last updated: March 2026</kbd>
 
-<div class="bbb-callout bbb--info">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-        <b>Supported webhook events:</b>
-        <ul style='margin-bottom:0px'>
-            <li>Code pushed</li>
-            <li>Pull request created</li>
-            <li>Pull request updated</li>
-            <li>Pull request merge attempted</li>
-        </ul>
-    </div>
-    </div>
-</div>
+Azure DevOps Repos sends code push and pull request events to Git Integration for Jira Cloud through service hooks, with one Web Hooks subscription per event.
 
-<div class="bbb-callout bbb--tip">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-        <b>Prerequisite:</b> Enable indexing triggers in the Git Integration for Jira app before proceeding. See <a href='/git-integration-for-jira-cloud/indexing-triggers-gij-cloud'>Indexing Triggers - Getting Started</a>.
-    </div>
-    </div>
-</div>
+> **Note:** **Supported webhook events:**
+>
+> - Code pushed
+> - Pull request created
+> - Pull request updated
+> - Pull request merge attempted
+
+> **Tip:** **Prerequisite:** Enable indexing triggers in the Git Integration for Jira app before proceeding. See [Indexing Triggers - Getting Started](/git-integration-for-jira-cloud/indexing-triggers-gij-cloud).
 
 &nbsp;
 
@@ -94,16 +88,7 @@ taxonomy:
     | Messages to send | None |
     | Detailed messages to send | None |
 
-    <div class="bbb-callout bbb--tip">
-        <div class="irow">
-        <div class="ilogobox">
-            <span class="logoimg"></span>
-        </div>
-        <div class="imsgbox">
-            Setting Messages and Detailed messages to <b>None</b> limits data transfer and prevents performance degradation from excessive webhook traffic.
-        </div>
-        </div>
-    </div>
+    > **Tip:** Setting Messages and Detailed messages to **None** limits data transfer and prevents performance degradation from excessive webhook traffic.
 
 8. Click **Test** to verify the webhook configuration.
 

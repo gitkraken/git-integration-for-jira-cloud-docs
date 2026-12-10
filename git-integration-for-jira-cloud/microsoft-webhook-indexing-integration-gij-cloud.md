@@ -1,6 +1,8 @@
 ---
-title: "Microsoft webhook indexing integration"
-description: "Configure webhook indexing integration for Azure DevOps, Azure Repos, VSTS, or TFS to work with Git Integration for Jira Cloud behind firewalls."
+title: "Microsoft Webhook Indexing Integration for Jira Cloud"
+description: "Create Azure DevOps service hooks for code pushes and pull requests so Git Integration for Jira Cloud can index your repositories without firewall changes."
+post_date: "2022-05-04 18:08:18"
+post_excerpt: "Create Azure DevOps service hooks for code pushes and pull requests so Git Integration for Jira Cloud can index your repositories without firewall changes."
 product: "Git Integration for Jira Cloud"
 feature: "Microsoft webhook indexing integration"
 content_type: "install"
@@ -13,44 +15,28 @@ version_required: "all"
 status: "GA"
 last_verified: "2026-03"
 tags: ["Git Integration for Jira Cloud", "Jira Cloud", "install", "admin", "Azure DevOps Server", "Standard, Advanced"]
+llms_include: true
 taxonomy:
     category: git-integration-for-jira-cloud
+custom_fields:
+    nav_category: "integration-guide-gij-cloud"
+    nav_label: "Microsoft webhook indexing integration"
+    nav_order: 30
+    nav_parent: "webhook-indexing-integration-gij-cloud"
+    page_type: "content"
+    git_hosts: ["azure-devops"]
+    rank_math_description: "Create Azure DevOps service hooks for code pushes and pull requests so Git Integration for Jira Cloud can index your repositories without firewall changes."
 ---
 <kbd>Last updated: March 2026</kbd>
 
-<div class="bbb-callout bbb--info">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-        <b>More information:</b>
-        <ul style='margin-bottom:0px;margin-top:-8px;'>
-            <li><a href='/git-integration-for-jira-cloud/webhook-indexing-explainer-gij-cloud'>Webhook Indexing Explainer</a></li>
-            <li><a href='/git-integration-for-jira-cloud/feature-matrix-of-git-integration-for-jira-cloud'>Feature matrix of Git Integration for Jira Cloud</a></li>
-        </ul>
-    </div>
-    </div>
-</div>
+A Microsoft webhook indexing integration in Git Integration for Jira Cloud indexes Azure DevOps Repos and VSTS repositories from service hooks, with a separate subscription for Code pushed, Pull request created, and Pull request updated. These webhooks send commit messages, hashes, dates, and author information, but no changed-file information.
 
-<div class="bbb-callout bbb--tip">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-        Webhook indexing integration does not require indexing triggers in the git manager configuration page.
-    </div>
-    </div>
-</div>
+> **Note:** **More information:**
+>
+> - [Webhook Indexing Explainer](/git-integration-for-jira-cloud/webhook-indexing-explainer-gij-cloud)
+> - [Feature matrix of Git Integration for Jira Cloud](/git-integration-for-jira-cloud/feature-matrix-of-git-integration-for-jira-cloud)
 
-**On this page:**
-- [Video guide](#video-guide)
-- [Connect Microsoft git services to Jira Cloud](#connect-microsoft-git-services-to-jira-cloud)
-- [Configure project-level service hooks](#configure-project-level-service-hooks)
-- [Configure repository-level service hooks](#configure-repository-level-service-hooks)
-- [Post-setup tips](#post-setup-tips)
-- [Supported features](#supported-features)
+> **Tip:** Webhook indexing integration does not require indexing triggers in the git manager configuration page.
 
 &nbsp;
 * * *
@@ -82,7 +68,7 @@ taxonomy:
 
 3. Select **Visual Studio Team Services (VSTS)** or **Azure DevOps Repos**.
 
-    ![](/wp-content/uploads/https://help.gitkraken.com/wp-content/uploads/gij-gitcloud-managed-ui-git-integration-azure-vsts-2025.png)
+    ![](/wp-content/uploads/gij-gitcloud-managed-ui-git-integration-azure-vsts-2025.png)
 
 4. Select the **Webhook indexing** panel.
 
@@ -172,16 +158,7 @@ To display commits in Jira, include the Jira issue key in your commit messages. 
 
 The Git Roll Up tab is supported for Microsoft webhook indexing integration.
 
-<div class="bbb-callout bbb--info">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-        Microsoft webhooks provide commit messages, hashes, dates, and author information only. Changed file information is not available.
-    </div>
-    </div>
-</div>
+> **Note:** Microsoft webhooks provide commit messages, hashes, dates, and author information only. Changed file information is not available.
 
 | Feature | Status |
 |---------|--------|

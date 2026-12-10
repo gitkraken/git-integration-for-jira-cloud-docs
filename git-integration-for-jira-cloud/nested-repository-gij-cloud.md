@@ -1,6 +1,8 @@
 ---
-title: "Nested repository"
-description: "Understanding and configuring nested repositories in Git Integration for Jira Cloud"
+title: "Nested Repositories in Git Integration for Jira Cloud"
+description: "Connect a nested repository to Git Integration for Jira Cloud on its own or through an integration, and check the access each Git host needs for submodules."
+post_date: "2025-04-30 14:20:46"
+post_excerpt: "Connect a nested repository to Git Integration for Jira Cloud on its own or through an integration, and check the access each Git host needs for submodules."
 product: "Git Integration for Jira Cloud"
 feature: "Nested repository"
 content_type: "integration"
@@ -13,24 +15,22 @@ version_required: "all"
 status: "GA"
 last_verified: "2026-03"
 tags: ["Git Integration for Jira Cloud", "Jira Cloud", "integration"]
+llms_include: true
 taxonomy:
     category: git-integration-for-jira-cloud
+custom_fields:
+    nav_category: "documentation-gij-cloud"
+    nav_label: "Nested repository"
+    nav_order: 40
+    nav_parent: "setting-up-integrations-gij-cloud"
+    page_type: "content"
+    rank_math_description: "Connect a nested repository to Git Integration for Jira Cloud on its own or through an integration, and check the access each Git host needs for submodules."
 ---
 <kbd>Last updated: March 2026</kbd>
 
-A nested repository is a Git repository that exists inside the working directory of another Git repository. In other words, it's a repository within a repository. Each nested repository functions independently, with its own commit history, branches, and remote configurations.
+A nested repository is a Git repository that exists inside the working directory of another Git repository. Each nested repository functions independently, with its own commit history, branches, and remote configurations. Git Integration for Jira Cloud can connect a nested repository on its own, like a plain Git repository, or as part of an integration that contains nested repositories.
 
 &nbsp;
-
-**On this page:**
-- [Permissions](#permissions)
-- [How nested repositories work](#how-nested-repositories-work)
-- [Practical use for developers](#practical-use-for-developers)
-- [Some challenges with using nested repositories](#some-challenges-with-using-nested-repositories)
-- [Nested repository as a formal feature](#nested-repository-as-a-formal-feature)
-- [Adding a nested repository with Git Submodule](#adding-a-nested-repository-with-git-submodule)
-- [Connecting a nested repository with Git Integration for Jira Cloud app](#connecting-a-nested-repository-with-git-integration-for-jira-cloud-app)
-- [Connecting an integration that contains nested repositories](#connecting-an-integration-that-contains-nested-repositories)
 
 &nbsp;
 
@@ -139,16 +139,7 @@ While GitHub does not allow nested repositories (Git doesn't allow this for bare
 
 3.  Commit (`.gitmodules` and `<sub_repo>`), push, and you're done.
 
-<div class="bbb-callout bbb--tip">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-        The <code>git submodule add</code> command works on most Git services that support it. Check your Git service documentation for how to add a submodule.
-    </div>
-    </div>
-</div>
+> **Tip:** The `git submodule add` command works on most Git services that support it. Check your Git service documentation for how to add a submodule.
 
 &nbsp;
 

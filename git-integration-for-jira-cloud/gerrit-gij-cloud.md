@@ -1,6 +1,8 @@
 ---
-title: "Gerrit"
-description: "Learn how to integrate Gerrit git repositories with Jira Cloud using Git Integration for Jira."
+title: "Connect Gerrit to Jira Cloud with Git Integration for Jira"
+description: "Connect a Gerrit server to Git Integration for Jira Cloud with its Host URL and a Gerrit user name and password or token, then view commits on Jira issues."
+post_date: "2022-05-04 17:54:54"
+post_excerpt: "Connect a Gerrit server to Git Integration for Jira Cloud with its Host URL and a Gerrit user name and password or token, then view commits on Jira issues."
 product: "Git Integration for Jira Cloud"
 feature: "Gerrit"
 content_type: "integration"
@@ -13,21 +15,24 @@ version_required: "all"
 status: "GA"
 last_verified: "2026-03"
 tags: ["Git Integration for Jira Cloud", "Jira Cloud", "integration", "admin", "Gerrit"]
+llms_include: true
 taxonomy:
     category: git-integration-for-jira-cloud
+custom_fields:
+    nav_category: "integration-guide-gij-cloud"
+    nav_label: "Gerrit"
+    nav_order: 90
+    nav_parent: "integration-guide-gij-cloud"
+    page_type: "content"
+    card_icon: "git-merge"
+    card_color: "purple"
+    card_description: "Learn how to integrate Gerrit git repositories with Jira Cloud using Git Integration for Jira"
+    git_hosts: ["gerrit"]
+    rank_math_description: "Connect a Gerrit server to Git Integration for Jira Cloud with its Host URL and a Gerrit user name and password or token, then view commits on Jira issues."
 ---
 <kbd>Last updated: March 2026</kbd>
 
-<div class="bbb-callout bbb--info">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-        Using <b>Jira Server</b> or <b>Data Center</b>? <a href='/git-integration-for-jira-self-managed/gerrit-gij-self-managed'>See the corresponding article</a>.
-    </div>
-    </div>
-</div>
+> **Note:** Using **Jira Server** or **Data Center**? [See the corresponding article](/git-integration-for-jira-self-managed/gerrit-gij-self-managed).
 
 &nbsp;
 
@@ -37,16 +42,7 @@ taxonomy:
 
 # Integrate Gerrit with Jira Cloud
 
-Quickly learn how to connect Gerrit git repositories via Git Integration for Jira Cloud.
-
-**What's on this page:**
-- [Integrate Gerrit with Jira Cloud](#integrate-gerrit-with-jira-cloud)
-  - [Git service integration](#git-service-integration)
-  - [Single repository (Manually connect via SSH/HTTP/HTTPS)](#single-repository-manually-connect-via-sshhttphttps)
-  - [Setting up Gerrit web links](#setting-up-gerrit-web-links)
-  - [Viewing git commits in Jira Cloud](#viewing-git-commits-in-jira-cloud)
-  - [Default branch](#default-branch)
-  - [More Integration Guides](#more-integration-guides)
+Gerrit repositories connect to Jira Cloud when you add a **Gerrit (self-managed)** integration in Git Integration for Jira Cloud with your server's Host URL and a user name and password or token.
 
 <br>
 <br>
@@ -103,7 +99,7 @@ The Gerrit git repositories are now connected to Jira Cloud.
 
 BigBrassBand recommends to use the Git service integration for Gerrit.
 
-Use this section for setting up single repository connections or connecting single repositories via SSH.
+Connect a single Gerrit repository to Jira manually, including over SSH.
 
 Login to your Gerrit account. Obtain the repository URL from the Gerrit repository project page. Use either SSH or Anonymous HTTPS.
 
@@ -156,16 +152,8 @@ Most git integrations allow changing of the default branch of the repository/pro
 
 For the case with Gerrit, the default main branch is always “master”.
 
-<div class="bbb-callout bbb--alert">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-        Main branch for repositories within an integration can only be changed on the git server.
-    </div>
-    </div>
-</div>
+> **Warning:** Main branch for repositories within an integration can only be changed on the git server.
+
 <br>
 
 &nbsp;

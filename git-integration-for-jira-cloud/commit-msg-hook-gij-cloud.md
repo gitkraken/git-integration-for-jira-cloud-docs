@@ -1,9 +1,11 @@
 ---
-title: "Commit-msg Hook"
-description: "Configure the commit-msg client-side hook to validate Jira ticket references in commit messages."
+title: "Commit-msg Hook for Git Integration for Jira Cloud"
+description: "Install the commit-msg client-side hook for Git Integration for Jira Cloud, a local Python script that checks each commit message for a valid Jira ticket."
+post_date: "2022-05-04 18:59:37"
+post_excerpt: "Install the commit-msg client-side hook for Git Integration for Jira Cloud, a local Python script that checks each commit message for a valid Jira ticket."
 product: "Git Integration for Jira Cloud"
 feature: "Commit-msg Hook"
-content_type: "faq"
+content_type: "how-to"
 audience: "all"
 plan_required: "all"
 deployment: "Jira Cloud"
@@ -13,18 +15,20 @@ version_required: "all"
 status: "GA"
 last_verified: "2026-03"
 tags: ["Git Integration for Jira Cloud", "Jira Cloud", "faq"]
+llms_include: true
 taxonomy:
     category: git-integration-for-jira-cloud
+custom_fields:
+    nav_category: "how-to-articles-gij-cloud"
+    nav_label: "Commit-msg Hook"
+    nav_order: 10
+    nav_parent: "hooks-and-webhooks-gij-cloud"
+    page_type: "content"
+    rank_math_description: "Install the commit-msg client-side hook for Git Integration for Jira Cloud, a local Python script that checks each commit message for a valid Jira ticket."
 ---
 <kbd>Last updated: March 2026</kbd>
 
-The commit-msg hook validates commit messages before they're accepted. Use this client-side hook to ensure all commits reference valid Jira tickets.
-
-**On this page:**
-- [Understand the commit-msg hook](#understand-the-commit-msg-hook)
-- [Install the hook](#install-the-hook)
-- [Configure the script](#configure-the-script)
-- [Sample script](#sample-script)
+The commit-msg hook validates commit messages before they're accepted. Use this client-side hook with Git Integration for Jira Cloud to ensure all commits reference valid Jira tickets.
 
 &nbsp;
 * * *
@@ -32,7 +36,7 @@ The commit-msg hook validates commit messages before they're accepted. Use this 
 
 ## Understand the Commit-msg Hook
 
-This hook enables developers to:
+The commit-msg hook enables developers to:
 
 - Commit code locally multiple times before pushing to the server
 - Merge auto-commits with auto-messages that don't reference Jira tickets
@@ -52,16 +56,7 @@ The commit-msg hook is a Python script that runs on each developer's local machi
    chmod +x .git/hooks/commit-msg
    ```
 
-<div class="bbb-callout bbb--tip">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-        <b>Windows users:</b> Executable permissions are not required. To run the hook without Python installed, see <a href='https://docs.python.org/2/faq/windows.html#how-do-i-make-an-executable-from-a-python-script'>Python on Windows FAQ</a>.
-    </div>
-    </div>
-</div>
+> **Tip:** **Windows users:** Executable permissions are not required. To run the hook without Python installed, see [Python on Windows FAQ](https://docs.python.org/2/faq/windows.html#how-do-i-make-an-executable-from-a-python-script).
 
 &nbsp;
 

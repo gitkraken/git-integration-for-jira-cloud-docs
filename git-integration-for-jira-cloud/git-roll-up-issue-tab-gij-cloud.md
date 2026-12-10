@@ -1,6 +1,8 @@
 ---
-title: "Git Roll Up Issue Tab (Features)"
-description: "Learn how to use the Git Roll Up Issue Tab to view commit summaries, file changes, and developer activity in Jira issues."
+title: "Git Roll Up Issue Tab in Git Integration for Jira Cloud"
+description: "Open the Git Roll Up Issue tab in Git Integration for Jira Cloud to see which files changed in a Jira issue's commits, by how many lines, and by whom."
+post_date: "2022-05-04 19:35:45"
+post_excerpt: "Open the Git Roll Up Issue tab in Git Integration for Jira Cloud to see which files changed in a Jira issue's commits, by how many lines, and by whom."
 product: "Git Integration for Jira Cloud"
 feature: "Git Roll Up Issue Tab (Features)"
 content_type: "concept"
@@ -13,46 +15,34 @@ version_required: "all"
 status: "GA"
 last_verified: "2026-03"
 tags: ["Git Integration for Jira Cloud", "Jira Cloud", "concept", "admin"]
+llms_include: true
 taxonomy:
     category: git-integration-for-jira-cloud
+custom_fields:
+    nav_category: "features-gij-cloud"
+    nav_label: "Git Roll Up Issue Tab (Features)"
+    nav_order: 110
+    nav_parent: "features-gij-cloud"
+    page_type: "content"
+    card_icon: "stack-2"
+    card_color: "green"
+    card_description: "Learn how to use the Git Roll Up Issue Tab to view commit summaries, file changes, and developer activity in Jira issues"
+    rank_math_description: "Open the Git Roll Up Issue tab in Git Integration for Jira Cloud to see which files changed in a Jira issue's commits, by how many lines, and by whom."
 ---
 <kbd>Last updated: March 2026</kbd>
 
-<div class="bbb-callout bbb--info">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-        <b>Note</b>
-        <ul style='margin-bottom:0px'>
-            <li>
-                By default, <a href='https://marketplace.atlassian.com/4984'>Git Integration for Jira</a> has the Git Roll Up Issue Tab enabled. (<a href='#how-can-a-jira-administrator-enable-or-disable-the-git-roll-up-issue-tab'>How to disable</a>)
-            </li>
-            <li>
-                By default, <a href='https://marketplace.atlassian.com/1219270'>Dev Info for Jira</a> has the Git Roll Up Issue Tab disabled. (<a href='#how-can-a-jira-administrator-enable-or-disable-the-git-roll-up-issue-tab'>How to enable</a>)
-            </li>
-        </ul>
-    </div>
-    </div>
-</div>
+> **Note:** **Note**
+>
+> - By default, [Git Integration for Jira](https://marketplace.atlassian.com/4984) has the Git Roll Up Issue Tab enabled. ([How to disable](#how-can-a-jira-administrator-enable-or-disable-the-git-roll-up-issue-tab))
+> - By default, [Dev Info for Jira](https://marketplace.atlassian.com/1219270) has the Git Roll Up Issue Tab disabled. ([How to enable](#how-can-a-jira-administrator-enable-or-disable-the-git-roll-up-issue-tab))
 
-<div class="bbb-callout bbb--alert">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-        The <b>View developer tools</b> <i>permission</i> is required to view the Git Roll Up Issue Tab. Jira users must also have the <b>Browse Project</b> <i>permissions</i> to a project associated with a repository to view.
-    </div>
-    </div>
-</div>
+> **Warning:** The **View developer tools** *permission* is required to view the Git Roll Up Issue Tab. Jira users must also have the **Browse Project** *permissions* to a project associated with a repository to view.
 
 &nbsp;
 
 ## Introduction
 
-The Git Roll Up Issue tab displays a summary of the files, lines, and developers who made changes in the commits associated with the Jira issue.
+The Git Roll Up Issue tab in Git Integration for Jira Cloud displays a summary of the files, lines, and developers who made changes in the commits associated with the Jira issue.
 
 Notable sections include:
 
@@ -82,17 +72,9 @@ Notable sections include:
 
 <br>
 
-<div class="bbb-callout bbb--info">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-        <b>Contact Us</b><br>
-        If you still have a question, reach out to our <a href='https://help.gitkraken.com/git-integration-for-jira-cloud/gij-cloud-contact-support/'>Support Desk</a> or email us at <a href='mailto:gijsupport@gitkraken.com'>gijsupport@gitkraken.com</a>.
-    </div>
-    </div>
-</div>
+> **Note:** **Contact Us**
+>
+> If you still have a question, reach out to our [Support Desk](https://help.gitkraken.com/git-integration-for-jira-cloud/gij-cloud-contact-support/) or email us at [gijsupport@gitkraken.com](mailto:gijsupport@gitkraken.com).
 
 &nbsp;
 

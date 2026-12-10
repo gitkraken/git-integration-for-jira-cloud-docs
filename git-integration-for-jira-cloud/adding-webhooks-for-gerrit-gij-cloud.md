@@ -1,6 +1,8 @@
 ---
-title: "Adding webhooks for Gerrit"
-description: "Configure webhooks for Gerrit repositories in Git Integration for Jira Cloud."
+title: "Adding Webhooks for Gerrit in Git Integration for Jira Cloud"
+description: "Install the Gerrit webhook plugin, then use curl to add a webhook that points to your Git Integration for Jira Cloud indexing triggers URL."
+post_date: "2022-05-04 18:59:37"
+post_excerpt: "Install the Gerrit webhook plugin, then use curl to add a webhook that points to your Git Integration for Jira Cloud indexing triggers URL."
 product: "Git Integration for Jira Cloud"
 feature: "Adding webhooks for Gerrit"
 content_type: "install"
@@ -13,17 +15,21 @@ version_required: "all"
 status: "GA"
 last_verified: "2026-03"
 tags: ["Git Integration for Jira Cloud", "Jira Cloud", "install", "admin", "Gerrit"]
+llms_include: true
 taxonomy:
     category: git-integration-for-jira-cloud
+custom_fields:
+    nav_category: "how-to-articles-gij-cloud"
+    nav_label: "Adding Indexing Triggers for Gerrit"
+    nav_order: 70
+    nav_parent: "indexing-triggers-gij-cloud"
+    page_type: "content"
+    git_hosts: ["gerrit"]
+    rank_math_description: "Install the Gerrit webhook plugin, then use curl to add a webhook that points to your Git Integration for Jira Cloud indexing triggers URL."
 ---
 <kbd>Last updated: March 2026</kbd>
 
 Webhooks are not built into Gerrit by default. You must install and configure the Gerrit webhook plugin before using webhooks with Git Integration for Jira Cloud.
-
-**On this page:**
-- [Install the webhook plugin](#install-the-webhook-plugin)
-- [Configure webhooks](#configure-webhooks)
-- [Trigger webhooks manually](#trigger-webhooks-manually)
 
 &nbsp;
 * * *

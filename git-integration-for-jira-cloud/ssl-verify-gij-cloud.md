@@ -1,6 +1,8 @@
 ---
-title: "SSL verify"
-description: "How to configure SSL verification for Git integrations"
+title: "SSL Verify in Git Integration for Jira Cloud"
+description: "SSL Verify in Git Integration for Jira Cloud is enabled by default and can be turned off for a private git server with a custom SSL certificate."
+post_date: "2022-05-04 16:22:04"
+post_excerpt: "SSL Verify in Git Integration for Jira Cloud is enabled by default and can be turned off for a private git server with a custom SSL certificate."
 product: "Git Integration for Jira Cloud"
 feature: "SSL verify"
 content_type: "security"
@@ -13,12 +15,20 @@ version_required: "all"
 status: "GA"
 last_verified: "2026-03"
 tags: ["Git Integration for Jira Cloud", "Jira Cloud", "security"]
+llms_include: true
 taxonomy:
     category: git-integration-for-jira-cloud
+custom_fields:
+    nav_category: "documentation-gij-cloud"
+    nav_label: "SSL verify"
+    nav_order: 50
+    nav_parent: "managing-integration-or-repository-configuration-gij-cloud"
+    page_type: "content"
+    rank_math_description: "SSL Verify in Git Integration for Jira Cloud is enabled by default and can be turned off for a private git server with a custom SSL certificate."
 ---
 <kbd>Last updated: March 2026</kbd>
 
-Access this feature at the following locations on the Manage Git repositories page:
+The **SSL Verify** setting in Git Integration for Jira Cloud controls whether the app verifies SSL certificates when it connects to a git server. Access this setting at the following locations on the Manage Git repositories page:
 
 <ul style='line-height:2;'>
     <li>
@@ -51,16 +61,7 @@ The **SSL Verify** option is set to `Enabled` by default. If set to `Disabled`, 
 
 <img src='/wp-content/uploads/gij-gitcloud-edit-repo-cfg-ssl-verify.png' style='margin:25px auto;max-width:100%;display:block;' />
 
-<div class="bbb-callout bbb--info">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-        The <b>SSL Verify</b> setting is available in Jira Server, Data Center, and Jira Cloud. This option is not available for non-fetched repositories.
-    </div>
-    </div>
-</div>
+> **Note:** The **SSL Verify** setting is available in Jira Server, Data Center, and Jira Cloud. This option is not available for non-fetched repositories.
 
 &nbsp;
 * * *

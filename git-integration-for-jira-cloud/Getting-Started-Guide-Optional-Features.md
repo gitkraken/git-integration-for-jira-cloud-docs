@@ -1,6 +1,8 @@
 ---
-title: "Optional Features and Add-on Extensions"
-description: "Explore optional features and free add-on applications that extend Git Integration for Jira functionality"
+title: "Optional Features for Git Integration for Jira Cloud"
+description: "Add Jira Automation triggers and CI/CD for Jira build and deployment data to a working Git Integration for Jira Cloud setup."
+post_date: "2024-08-01 21:50:25"
+post_excerpt: "Add Jira Automation triggers and CI/CD for Jira build and deployment data to a working Git Integration for Jira Cloud setup."
 product: "Git Integration for Jira Cloud"
 feature: "Optional Features and Add-on Extensions"
 content_type: "install"
@@ -13,12 +15,20 @@ version_required: "all"
 status: "GA"
 last_verified: "2026-03"
 tags: ["Git Integration for Jira Cloud", "Jira Cloud", "install", "admin"]
+llms_include: true
 taxonomy:
     category: git-integration-for-jira-cloud
+custom_fields:
+    nav_category: "gijc-getting-started"
+    nav_label: "Optional Features and Add-on Extensions"
+    nav_order: 30
+    nav_parent: "getting-started-guide"
+    page_type: "content"
+    rank_math_description: "Add Jira Automation triggers and CI/CD for Jira build and deployment data to a working Git Integration for Jira Cloud setup."
 ---
 <kbd>Last updated: March 2026</kbd>
 
-Congratulations! You have successfully completed your base GIJ configuration. The following features and free add-on extension applications aren't required for GIJ to operate, but they provide additional value on top of the base functionality. We recommend exploring them.
+After your base Git Integration for Jira Cloud configuration is done, you can add Jira Automation triggers and show build and deployment data with CI/CD for Jira. The app works without either one.
 
 We have created an [End User Guide](/git-integration-for-jira-cloud/End-User-Guide-cloud/) that you can share with your users.
 

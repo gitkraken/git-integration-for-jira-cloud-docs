@@ -1,6 +1,8 @@
 ---
-title: "Known Issues for Signals"
+title: "Known Issues for Signals in Git Integration for Jira Cloud"
 description: "Review known issues and workarounds for the Signals feature in Git Integration for Jira Cloud."
+post_date: "2024-10-31 07:10:14"
+post_excerpt: "Review known issues and workarounds for the Signals feature in Git Integration for Jira Cloud."
 product: "Git Integration for Jira Cloud"
 feature: "Known Issues for Signals"
 content_type: "troubleshooting"
@@ -13,12 +15,20 @@ version_required: "all"
 status: "GA"
 last_verified: "2026-03"
 tags: ["Git Integration for Jira Cloud", "Jira Cloud", "troubleshooting", "Advanced"]
+llms_include: true
 taxonomy:
     category: git-integration-for-jira-cloud
+custom_fields:
+    nav_category: "gijc-advanced-features"
+    nav_label: "Known Issues for Signals"
+    nav_order: 50
+    nav_parent: "signals-gij-cloud"
+    page_type: "content"
+    rank_math_description: "Review known issues and workarounds for the Signals feature in Git Integration for Jira Cloud."
 ---
 <kbd>Last updated: March 2026</kbd>
 
-Signals provides features for team leaders and project leads. This page documents known issues and their workarounds.
+Signals in Git Integration for Jira Cloud has known issues with user search in the contributor and assignee filters, and with issue key search in the Backlog view.
 
 &nbsp;
 

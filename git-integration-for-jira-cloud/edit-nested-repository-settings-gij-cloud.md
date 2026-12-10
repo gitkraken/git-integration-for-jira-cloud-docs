@@ -1,6 +1,8 @@
 ---
-title: "Edit nested repository settings"
-description: "How to modify nested repository configuration settings"
+title: "Edit Nested Repository Settings in Git Integration for Jira Cloud"
+description: "Nested repository settings in Git Integration for Jira Cloud cover the display name, origin, credentials, main branch, tags, and Smart Commits."
+post_date: "2025-04-30 14:20:46"
+post_excerpt: "Nested repository settings in Git Integration for Jira Cloud cover the display name, origin, credentials, main branch, tags, and Smart Commits."
 product: "Git Integration for Jira Cloud"
 feature: "Edit nested repository settings"
 content_type: "integration"
@@ -13,12 +15,20 @@ version_required: "all"
 status: "GA"
 last_verified: "2026-03"
 tags: ["Git Integration for Jira Cloud", "Jira Cloud", "integration"]
+llms_include: true
 taxonomy:
     category: git-integration-for-jira-cloud
+custom_fields:
+    nav_category: "documentation-gij-cloud"
+    nav_label: "Edit nested repository settings"
+    nav_order: 40
+    nav_parent: "managing-integration-or-repository-configuration-gij-cloud"
+    page_type: "content"
+    rank_math_description: "Nested repository settings in Git Integration for Jira Cloud cover the display name, origin, credentials, main branch, tags, and Smart Commits."
 ---
 <kbd>Last updated: March 2026</kbd>
 
-Modify nested repository settings via the Manage repositories page.
+Modify nested repository settings in Git Integration for Jira Cloud via the Manage repositories page.
 
 1.  Go to the **Manage repositories** configuration page and navigate to the nested repository to manage. Click &nbsp;<img src='/wp-content/uploads/actions-icon.png' /> Action ➜ **Edit repository**.
 
@@ -34,38 +44,11 @@ For single connected nested repository integration, click <img src='/wp-content/
 
 &nbsp;
 
-<div class="bbb-callout bbb--info">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-        For Azure DevOps Server and GitHub Enterprise, by default, only PAT is available for editing, regardless of whether the integration was previously installed with user/password or not.
-    </div>
-    </div>
-</div>
+> **Note:** For Azure DevOps Server and GitHub Enterprise, by default, only PAT is available for editing, regardless of whether the integration was previously installed with user/password or not.
 
-<div class="bbb-callout bbb--note">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-        When adding a nested repository to an integration, no SSH key is inherited from the integration because it does not carry the SSH key.
-    </div>
-    </div>
-</div>
+> **Note:** When adding a nested repository to an integration, no SSH key is inherited from the integration because it does not carry the SSH key.
 
-<div class="bbb-callout bbb--info">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-        The login credentials are not inherited with nested repositories to interact with external APIs, and .git is based on the integration's credentials.
-    </div>
-    </div>
-</div>
+> **Note:** The login credentials are not inherited with nested repositories to interact with external APIs, and .git is based on the integration's credentials.
 
 &nbsp;
 

@@ -1,6 +1,8 @@
 ---
-title: "Webhook indexing integration"
-description: "Learn how to configure webhook indexing integration for Git Integration for Jira Cloud to work with git servers behind firewalls."
+title: "Webhook Indexing in Git Integration for Jira Cloud"
+description: "When your git server sits behind a firewall, a webhook indexing integration lets Git Integration for Jira Cloud get git data from outbound webhooks."
+post_date: "2022-05-04 17:54:54"
+post_excerpt: "When your git server sits behind a firewall, a webhook indexing integration lets Git Integration for Jira Cloud get git data from outbound webhooks."
 product: "Git Integration for Jira Cloud"
 feature: "Webhook indexing integration"
 content_type: "concept"
@@ -13,18 +15,23 @@ version_required: "all"
 status: "GA"
 last_verified: "2026-03"
 tags: ["Git Integration for Jira Cloud", "Jira Cloud", "concept", "admin"]
+llms_include: true
 taxonomy:
     category: git-integration-for-jira-cloud
+custom_fields:
+    nav_category: "integration-guide-gij-cloud"
+    nav_label: "Webhook indexing integration"
+    nav_order: 120
+    nav_parent: "integration-guide-gij-cloud"
+    page_type: "content"
+    card_icon: "webhook"
+    card_color: "purple"
+    card_description: "Learn how to configure webhook indexing integration for Git Integration for Jira Cloud to work with git servers behind firewalls"
+    rank_math_description: "When your git server sits behind a firewall, a webhook indexing integration lets Git Integration for Jira Cloud get git data from outbound webhooks."
 ---
 <kbd>Last updated: March 2026</kbd>
 
-Webhook indexing integration enables your git servers to work behind a firewall while still sending git data to Jira Cloud.
-
-**On this page:**
-- [Understand webhook indexing](#understand-webhook-indexing)
-- [Configure webhook indexing](#configure-webhook-indexing)
-- [Supported integrations](#supported-integrations)
-- [Frequently asked questions](#frequently-asked-questions)
+A webhook indexing integration in Git Integration for Jira Cloud enables your git servers to work behind a firewall while still sending git data to Jira.
 
 &nbsp;
 * * *
@@ -50,16 +57,7 @@ The system uses git metadata from webhook payloads to index commits, branches, a
 2. The administrator configures the git server to send webhooks to a unique, password-protected address
 3. Future commit, branch, and pull/merge request activity is automatically indexed
 
-<div class="bbb-callout bbb--tip">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-        Set up webhooks at the organization/group/project level in your git server to configure multiple repositories at once.
-    </div>
-    </div>
-</div>
+> **Tip:** Set up webhooks at the organization/group/project level in your git server to configure multiple repositories at once.
 
 &nbsp;
 

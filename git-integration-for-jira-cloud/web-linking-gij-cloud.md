@@ -1,6 +1,8 @@
 ---
-title: "Web linking"
-description: "Configuring web links to your git hosting provider in Git Integration for Jira Cloud"
+title: "Web Linking in Git Integration for Jira Cloud"
+description: "For single git repository integrations, set up web links in Git Integration for Jira Cloud so commits in the Git Commits tab link to your git host."
+post_date: "2022-05-03 15:02:03"
+post_excerpt: "For single git repository integrations, set up web links in Git Integration for Jira Cloud so commits in the Git Commits tab link to your git host."
 product: "Git Integration for Jira Cloud"
 feature: "Web linking"
 content_type: "integration"
@@ -13,25 +15,27 @@ version_required: "all"
 status: "GA"
 last_verified: "2026-03"
 tags: ["Git Integration for Jira Cloud", "Jira Cloud", "integration"]
+llms_include: true
 taxonomy:
     category: git-integration-for-jira-cloud
+custom_fields:
+    nav_category: "documentation-gij-cloud"
+    nav_label: "Web linking"
+    nav_order: 70
+    nav_parent: "documentation-gij-cloud"
+    page_type: "content"
+    card_icon: "link"
+    card_color: "blue"
+    card_description: "Configuring web links to your git hosting provider in Git Integration for Jira Cloud"
+    rank_math_description: "For single git repository integrations, set up web links in Git Integration for Jira Cloud so commits in the Git Commits tab link to your git host."
 ---
 <kbd>Last updated: March 2026</kbd>
 
 <b style='background-color:#FFF1B6; padding:1px 5px; color:#172A4C; border-radius:3px; margin: 0 5px; font-size: small;'>OPTIONAL</b>
 
-The web linking feature adds links to your git hosting provider directly into the **Git Commits** tab. Configure web linking options while editing **repository settings** (![](/wp-content/uploads/actions-icon.png) _Actions ➜ Edit integration_ \| ![](/wp-content/uploads/actions-icon.png) _Actions_ ➜ _Edit repository_) so that commits can include links to the git host pages.
+The web linking feature in Git Integration for Jira Cloud adds links to your git hosting provider directly into the **Git Commits** tab. Configure web linking options while editing **repository settings** (![](/wp-content/uploads/actions-icon.png) _Actions ➜ Edit integration_ \| ![](/wp-content/uploads/actions-icon.png) _Actions_ ➜ _Edit repository_) so that commits can include links to the git host pages.
 
-<div class="bbb-callout bbb--info">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-        Git Integration for Jira Cloud automatically configures web links for most git hosts via Git service integration panel.
-    </div>
-    </div>
-</div>
+> **Note:** Git Integration for Jira Cloud automatically configures web links for most git hosts via Git service integration panel.
 
 For single git repository integration, web link setup is optional. However, git links become available in Git Commits tab when configured.
 
@@ -62,16 +66,7 @@ The following providers are supported:
 
 Select a git host from the **Web Link** list. The web linking format fields are automatically filled out with corresponding variables for the selected git host service. Change the variables according to the actual URL settings of the git host.
 
-<div class="bbb-callout bbb--alert">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-        Only configure the variables enclosed in <code>&lt;&gt;</code> (tags) and leave variables enclosed in <code>{}</code> (brackets) as is.
-    </div>
-    </div>
-</div>
+> **Warning:** Only configure the variables enclosed in `<>` (tags) and leave variables enclosed in `{}` (brackets) as is.
 
 You can create several custom configurations to support other git hosting providers. Configure the following five URLs for setup:
 
@@ -83,42 +78,15 @@ You can create several custom configurations to support other git hosting provid
 | _**Branch Format**_ | This is the URL to display content of branches. |
 | _**Tag Format**_ | This is the URL to display content for tag information. |
 
-<div class="bbb-callout bbb--tip">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-        <b>Git Integration for Jira</b> supports an unlimited number of repositories.
-    </div>
-    </div>
-</div>
+> **Tip:** **Git Integration for Jira** supports an unlimited number of repositories.
 
-<div class="bbb-callout bbb--info">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-        Some git hosts require web linking to be configured via Git Integration for Jira ➜ Actions ➜ <b>Edit repository</b> screen (<i>mostly single git repository integrations</i>).
-    </div>
-    </div>
-</div>
+> **Note:** Some git hosts require web linking to be configured via Git Integration for Jira ➜ Actions ➜ **Edit repository** screen (*mostly single git repository integrations*).
 
-<div class="bbb-callout bbb--note">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-        The Bonobo git server requires a branch name to construct URL. Use <code>$convert(${branch},"/","~2")</code> for web linking since Bonobo requires substitution of <code>/</code> with <code>~2</code> in the branch name.
-        <p style='margin-bottom:-10px'>
-            <b>For example:</b><br>
-            <code>http://&lt;host&gt;/Bonobo.Git.Server/Repository/&lt;project&gt;/$convert(${branch},"/","~2")/Commit/${rev}</code>
-        </p>
-    </div>
-    </div>
-</div>
+> **Note:** The Bonobo git server requires a branch name to construct URL. Use `$convert(${branch},"/","~2")` for web linking since Bonobo requires substitution of `/` with `~2` in the branch name.
+>
+> **For example:**
+>
+> `http://<host>/Bonobo.Git.Server/Repository/<project>/$convert(${branch},"/","~2")/Commit/${rev}`
 
 Any git host that is accessible via SSH, HTTP, HTTPS, and git protocol is supported.
 

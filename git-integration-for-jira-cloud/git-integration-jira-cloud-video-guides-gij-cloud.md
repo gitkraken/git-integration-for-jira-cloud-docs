@@ -1,9 +1,11 @@
 ---
 title: "Git Integration (Jira Cloud) - Video Guides"
 description: "Watch video tutorials covering installation, integration, administration, and customization of Git Integration for Jira Cloud."
+post_date: "2022-05-02 17:12:53"
+post_excerpt: "Watch video tutorials covering installation, integration, administration, and customization of Git Integration for Jira Cloud."
 product: "Git Integration for Jira Cloud"
 feature: "Git Integration (Jira Cloud) - Video Guides"
-content_type: "install"
+content_type: "overview"
 audience: "admin"
 plan_required: "all"
 deployment: "Jira Cloud"
@@ -13,19 +15,15 @@ version_required: "all"
 status: "GA"
 last_verified: "2026-03"
 tags: ["Git Integration for Jira Cloud", "Jira Cloud", "install", "admin"]
+llms_include: false
 taxonomy:
     category: git-integration-for-jira-cloud
+custom_fields:
+    rank_math_description: "Watch video tutorials covering installation, integration, administration, and customization of Git Integration for Jira Cloud."
 ---
 <kbd>Last updated: March 2026</kbd>
 
 These video tutorials walk you through key features of Git Integration for Jira Cloud, including installation, connecting git hosts, and viewing commits from Jira.
-
-**On this page:**
-- [Get started with installation](#get-started-with-installation)
-- [Configure administration settings](#configure-administration-settings)
-- [Connect your git host](#connect-your-git-host)
-- [Customize your integration](#customize-your-integration)
-- [Set up authentication](#set-up-authentication)
 
 &nbsp;
 * * *

@@ -1,6 +1,8 @@
 ---
-title: "JQL Searching for Commits and Pull Requests"
-description: "Learn how to use JQL syntax to search for Jira issues based on commit and pull request activity."
+title: "JQL Searching for Commits and Pull Requests in Jira Cloud"
+description: "Find Jira issues that have commits or open pull requests from Git Integration for Jira Cloud by using the JQL development fields."
+post_date: "2022-05-04 20:10:44"
+post_excerpt: "Find Jira issues that have commits or open pull requests from Git Integration for Jira Cloud by using the JQL development fields."
 product: "Git Integration for Jira Cloud"
 feature: "JQL Searching for Commits and Pull Requests"
 content_type: "integration"
@@ -13,26 +15,29 @@ version_required: "all"
 status: "GA"
 last_verified: "2026-08"
 tags: ["Git Integration for Jira Cloud", "Jira Cloud", "integration", "developer", "jql", "pull request", "commit"]
+llms_include: true
 taxonomy:
     category: git-integration-for-jira-cloud
+custom_fields:
+    nav_category: "features-gij-cloud"
+    nav_label: "JQL Searching for Commits and Pull Requests"
+    nav_order: 70
+    nav_parent: "features-gij-cloud"
+    page_type: "content"
+    card_icon: "search"
+    card_color: "green"
+    card_description: "Learn how to use JQL syntax to search for Jira issues based on commit and pull request activity"
+    rank_math_description: "Find Jira issues that have commits or open pull requests from Git Integration for Jira Cloud by using the JQL development fields."
 ---
 <kbd>Last updated: August 2026</kbd>
 
 <!-- FEATURES -->
 
-Access JQL searching via _Issues and Filters_ ➜ **Search Issues**.
+Use JQL to find Jira issues by the commits and pull requests that Git Integration for Jira Cloud links to them. Access JQL searching via _Issues and Filters_ ➜ **Search Issues**.
 
-<div class="bbb-callout bbb--alert">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-        <b>Limitation</b><br>
-Only Jira <b><i>Company-managed</i></b> projects support development JQL searching. <b><i>Team-managed</i></b> projects are not currently supported.
-    </div>
-    </div>
-</div>
+> **Warning:** **Limitation**
+>
+> Only Jira ***Company-managed*** projects support development JQL searching. ***Team-managed*** projects are not currently supported.
 
 &nbsp;
 
@@ -81,16 +86,7 @@ Find all issues with any open pull requests:
 development[pullrequests].open > 0
 ```
 
-<div class="bbb-callout bbb--tip">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-        <a href='https://confluence.atlassian.com/jirasoftwarecloud/advanced-searching-developer-reference-967312910.html'><b>More information from Atlassian</b></a>
-    </div>
-    </div>
-</div>
+> **Tip:** [**More information from Atlassian**](https://confluence.atlassian.com/jirasoftwarecloud/advanced-searching-developer-reference-967312910.html)
 
 &nbsp;
 

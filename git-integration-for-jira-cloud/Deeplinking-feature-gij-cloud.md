@@ -1,6 +1,8 @@
 ---
-title: "Deep Linking"
-description: "Learn how to use deep linking in Git Integration for Jira Cloud to open repositories, commits, branches, and tags in GitKraken or GitLens."
+title: "Deep Linking in Git Integration for Jira Cloud"
+description: "Deep links in Git Integration for Jira Cloud open repositories, commits, branches, and tags in GitKraken Desktop or in GitLens for VS Code."
+post_date: "2023-03-23 05:34:58"
+post_excerpt: "Deep links in Git Integration for Jira Cloud open repositories, commits, branches, and tags in GitKraken Desktop or in GitLens for VS Code."
 product: "Git Integration for Jira Cloud"
 feature: "Deep Linking"
 content_type: "concept"
@@ -13,15 +15,26 @@ version_required: "all"
 status: "GA"
 last_verified: "2026-03"
 tags: ["Git Integration for Jira Cloud", "Jira Cloud", "concept", "admin"]
+llms_include: true
 taxonomy:
     category: git-integration-for-jira-cloud
+custom_fields:
+    nav_category: "features-gij-cloud"
+    nav_label: "Deep Linking"
+    nav_order: 50
+    nav_parent: "features-gij-cloud"
+    page_type: "content"
+    card_icon: "external-link"
+    card_color: "green"
+    card_description: "Learn how to use deep linking in Git Integration for Jira Cloud to open repositories, commits, branches, and tags in GitKraken or GitLens"
+    rank_math_description: "Deep links in Git Integration for Jira Cloud open repositories, commits, branches, and tags in GitKraken Desktop or in GitLens for VS Code."
 ---
 <kbd>Last updated: March 2026</kbd>
 
 <b style='background-color:#EAE5FE; padding:1px 5px; color:#412C92; border-radius:3px; margin: 0 5px; font-size: small;'>NEW FEATURE</b>
 <br>
 
-Deep linking allows you to move quickly between Jira and your Git source code.
+Deep linking in Git Integration for Jira Cloud allows you to move quickly between Jira and your Git source code.
 
 Git Integration for Jira supports deep linking from repositories, commits, branches, and tags into the [GitKraken Git client](https://www.gitkraken.com) and [GitLens VS Code extension](https://www.gitkraken.com/gitlens).
 
@@ -30,21 +43,6 @@ Git Integration for Jira supports deep linking from repositories, commits, branc
 GitKraken also supports deep linking into Git Integration for Jira. To learn more, see [GitKraken Integrations: Git Integration for Jira](https://support.gitkraken.com/integrations/git-integration-for-jira/).
 
 GitLens 13.3 introduced deep linking support, allowing users to open commits, tags, and repository links in GitLens. To learn more, see [GitLens Deep Linking support](https://help.gitkraken.com/gitlens/gitlens-release-notes-current/#deep-linking-support).
-
-<div class="bbb-callout bbb--info">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-        <b>On this page:</b><br>
-        <ul style='margin-bottom:0px;'>
-            <li><a href='#deep-linking-to-the-gitkraken-client'>Deep Linking to the GitKraken Client</a></li>
-            <li><a href='#deep-linking-to-gitlens'>Deep Linking to GitLens</a></li>
-        </ul>
-    </div>
-    </div>
-</div>
 
 &nbsp;
 
@@ -167,7 +165,7 @@ Individual Jira Cloud users can enable or disable the GitLens integration by vis
 
 The GitLens deep linking feature is enabled by default in the Git Integration for Jira General settings.
 
-Jira administrators can enable or disable this feature for all Jira users. Individual users can also enable the GitLens integration separately (see User settings above).
+Jira administrators can enable or disable this feature for all Jira users. Individual users can also enable the GitLens integration separately (see User settings).
 
 1. Go to the Git Integration for Jira – **General settings** tab (sidebar).
 

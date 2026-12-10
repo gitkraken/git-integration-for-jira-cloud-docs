@@ -1,6 +1,8 @@
 ---
-title: "GitHub App integration"
-description: "How to integrate GitHub repositories using the GitHub App with Jira Cloud"
+title: "Connect a GitHub App to Git Integration for Jira Cloud"
+description: "Install a GitHub App in your GitHub.com or GitHub Enterprise Cloud organization to connect its repositories to Git Integration for Jira Cloud."
+post_date: "2025-06-11 21:35:16"
+post_excerpt: "Install a GitHub App in your GitHub.com or GitHub Enterprise Cloud organization to connect its repositories to Git Integration for Jira Cloud."
 product: "Git Integration for Jira Cloud"
 feature: "GitHub App integration"
 content_type: "install"
@@ -13,12 +15,24 @@ version_required: "all"
 status: "GA"
 last_verified: "2026-03"
 tags: ["Git Integration for Jira Cloud", "Jira Cloud", "install", "admin", "GitHub"]
+llms_include: true
 taxonomy:
     category: git-integration-for-jira-cloud
+custom_fields:
+    nav_category: "features-gij-cloud"
+    nav_label: "GitHub App integration"
+    nav_order: 20
+    nav_parent: "features-gij-cloud"
+    page_type: "content"
+    card_icon: "brand-github"
+    card_color: "green"
+    card_description: "How to integrate GitHub repositories using the GitHub App with Jira Cloud"
+    git_hosts: ["github"]
+    rank_math_description: "Install a GitHub App in your GitHub.com or GitHub Enterprise Cloud organization to connect its repositories to Git Integration for Jira Cloud."
 ---
 <kbd>Last updated: March 2026</kbd>
 
-GitHub offers several integration options: API, OAuth, and GitHub Apps. GitHub Apps provide these advantages over OAuth:
+A GitHub App connects a GitHub.com or GitHub Enterprise Cloud organization to Git Integration for Jira Cloud after an organization admin installs it. GitHub offers several integration options: API, OAuth, and GitHub Apps. GitHub Apps provide these advantages over OAuth:
 
 *   GitHub Apps install at the organization level without requiring a separate GitHub account or service user.
 
@@ -44,16 +58,7 @@ Key terms:
 
 ### Permissions
 
-<div class="bbb-callout bbb--alert">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-        You must be a GitHub organization owner or have GitHub admin permissions in a repository to install/uninstall a GitHub App on that organization. If a GitHub App is installed in a repository and requires organization permissions, the GitHub organization owner must approve the application.
-    </div>
-    </div>
-</div>
+> **Warning:** You must be a GitHub organization owner or have GitHub admin permissions in a repository to install/uninstall a GitHub App on that organization. If a GitHub App is installed in a repository and requires organization permissions, the GitHub organization owner must approve the application.
 
 To check GitHub Apps permissions for your organization:
 

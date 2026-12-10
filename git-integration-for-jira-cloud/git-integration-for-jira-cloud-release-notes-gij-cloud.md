@@ -1,9 +1,11 @@
 ---
 title: "Git Integration for Jira Cloud - Release Notes"
 description: "Release notes documenting new features, improvements, bug fixes, and security updates for Git Integration for Jira Cloud"
+post_date: "2022-05-02 17:12:53"
+post_excerpt: "Release notes documenting new features, improvements, bug fixes, and security updates for Git Integration for Jira Cloud"
 product: "Git Integration for Jira Cloud"
 feature: "Git Integration for Jira Cloud - Release Notes"
-content_type: "reference"
+content_type: "release-notes"
 audience: "admin"
 plan_required: "all"
 deployment: "Jira Cloud"
@@ -13,8 +15,16 @@ version_required: "all"
 status: "GA"
 last_verified: "2026-03"
 tags: ["Git Integration for Jira Cloud", "Jira Cloud", "reference", "admin"]
+llms_include: true
 taxonomy:
     category: git-integration-for-jira-cloud
+custom_fields:
+    nav_category: "git-integration-for-jira-cloud-release-notes-gij-cloud"
+    nav_label: "Git Integration for Jira Cloud Release Notes"
+    nav_order: 40
+    nav_parent: ""
+    page_type: "content"
+    rank_math_description: "Release notes documenting new features, improvements, bug fixes, and security updates for Git Integration for Jira Cloud"
 ---
 <kbd>Last updated: March 2026</kbd>
 
@@ -474,16 +484,7 @@ Jira administrators can now edit the names of integrations and repositories that
 
 ![](/wp-content/uploads/gij-gitcloud-integration-repo-display-name-feature.gif)
 
-<div class="bbb-callout bbb--tip">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-        Use the Display Name feature to record information about the git server account.
-    </div>
-    </div>
-</div>
+> **Tip:** Use the Display Name feature to record information about the git server account.
 
 ![](/wp-content/uploads/gij-gitcloud-edit-integration-repo-settings-display-name.png)
 

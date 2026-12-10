@@ -1,6 +1,8 @@
 ---
-title: "Automatically connect to HTTPS git repositories with self-signed SSL certificates or other SSL issues"
-description: "How to set up integrations with self-signed SSL certificates using automatic connection"
+title: "Automatically Connect Self-Signed HTTPS Git Repositories to Jira Cloud"
+description: "When an HTTPS Git server's SSL certificate is self-signed or expired, Git Integration for Jira Cloud can ignore certificate errors and connect its repositories."
+post_date: "2022-05-04 16:22:04"
+post_excerpt: "When an HTTPS Git server's SSL certificate is self-signed or expired, Git Integration for Jira Cloud can ignore certificate errors and connect its repositories."
 product: "Git Integration for Jira Cloud"
 feature: "Automatically connect to HTTPS git repositories with self-signed SSL certificates or other SSL issues"
 content_type: "security"
@@ -10,17 +12,25 @@ deployment: "Jira Cloud"
 git_host_support: []
 role_required: "Jira Administrator"
 version_required: "all"
-status: "deprecated"
+status: "GA"
 last_verified: "2026-03"
 tags: ["Git Integration for Jira Cloud", "Jira Cloud", "security", "admin", "deprecated"]
+llms_include: true
 taxonomy:
     category: git-integration-for-jira-cloud
+custom_fields:
+    nav_category: "documentation-gij-cloud"
+    nav_label: "Automatically connect to HTTPS git repositories with self-signed SSL certificates or other SSL issues"
+    nav_order: 10
+    nav_parent: "self-signed-https-integration-gij-cloud"
+    page_type: "content"
+    rank_math_description: "When an HTTPS Git server's SSL certificate is self-signed or expired, Git Integration for Jira Cloud can ignore certificate errors and connect its repositories."
 ---
 <kbd>Last updated: March 2026</kbd>
 
 <b style='background-color:#EAE5FE; padding:1px 5px; color:#412C92; border-radius:3px; margin: 0 5px; font-size: small;'>GITHUB ENTERPRISE</b> <b style='background-color:#FFE3B2; padding:1px 5px; color:#A35F00; border-radius:3px; margin: 0 5px; font-size: small;'>GITLAB CE/EE</b>
 
-Perform full feature integration with HTTPS git repositories that have self-signed SSL certificates or other SSL issues.
+Perform full feature integration in Git Integration for Jira Cloud with HTTPS git repositories that have self-signed SSL certificates or other SSL issues.
 
 For this guide, we use GitLab Server as an example:
 

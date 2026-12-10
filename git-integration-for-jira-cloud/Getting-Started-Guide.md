@@ -1,6 +1,8 @@
 ---
-title: "Admin Getting Started Guide"
-description: "Essential configuration guide for Jira Admins setting up Git Integration for Jira Cloud"
+title: "Git Integration for Jira Cloud Admin Getting Started Guide"
+description: "Before you configure Git Integration for Jira Cloud, see what it shows in Jira issues and check your team's rules on code cloning and project visibility."
+post_date: "2024-08-01 18:07:39"
+post_excerpt: "Before you configure Git Integration for Jira Cloud, see what it shows in Jira issues and check your team's rules on code cloning and project visibility."
 product: "Git Integration for Jira Cloud"
 feature: "Admin Getting Started Guide"
 content_type: "concept"
@@ -13,16 +15,29 @@ version_required: "all"
 status: "GA"
 last_verified: "2026-03"
 tags: ["Git Integration for Jira Cloud", "Jira Cloud", "concept", "admin"]
+llms_include: true
 taxonomy:
     category: git-integration-for-jira-cloud
+custom_fields:
+    nav_category: "gijc-getting-started"
+    nav_label: "Admin Getting Started Guide"
+    nav_order: 10
+    nav_parent: "gijc-getting-started"
+    page_type: "content"
+    card_icon: "rocket"
+    card_color: "green"
+    card_description: "Essential configuration guide for Jira Admins setting up Git Integration for Jira Cloud"
+    entry_title: "Admin Getting Started Guide"
+    entry_role: "Jira admin"
+    entry_desc: "Essential configuration guide for Jira Admins setting up Git Integration for Jira Cloud"
+    entry_order: 10
+    rank_math_description: "Before you configure Git Integration for Jira Cloud, see what it shows in Jira issues and check your team's rules on code cloning and project visibility."
 ---
 <kbd>Last updated: March 2026</kbd>
 
 ## Application Overview
 
-Thank you for choosing Git Integration for Jira Cloud (GIJ). This guide provides Jira Admins with essential information for configuring Git Integration for Jira effectively.
-
-GIJ is designed as a "set it and forget it" application. Jira Admins who read each page of this guide can expect to save significant time on configuration. Let's get started.
+Git Integration for Jira Cloud (GIJ) is designed as a "set it and forget it" application: once a Jira Admin configures it, the app shows commits, branches, and pull/merge requests on each Jira issue whose key they include.
 
 &nbsp;
 

@@ -1,6 +1,8 @@
 ---
-title: "Server-side Hook"
-description: "Configure server-side hooks to enforce Jira ticket policies on git pushes."
+title: "Server-side Hook for Git Integration for Jira Cloud"
+description: "Server-side hooks for Git Integration for Jira Cloud reject pushes to your Git server when commit messages lack a valid Jira ticket key."
+post_date: "2022-05-04 18:59:37"
+post_excerpt: "Server-side hooks for Git Integration for Jira Cloud reject pushes to your Git server when commit messages lack a valid Jira ticket key."
 product: "Git Integration for Jira Cloud"
 feature: "Server-side Hook"
 content_type: "install"
@@ -13,18 +15,20 @@ version_required: "all"
 status: "GA"
 last_verified: "2026-03"
 tags: ["Git Integration for Jira Cloud", "Jira Cloud", "install", "admin"]
+llms_include: true
 taxonomy:
     category: git-integration-for-jira-cloud
+custom_fields:
+    nav_category: "how-to-articles-gij-cloud"
+    nav_label: "Server-side Hook"
+    nav_order: 20
+    nav_parent: "hooks-and-webhooks-gij-cloud"
+    page_type: "content"
+    rank_math_description: "Server-side hooks for Git Integration for Jira Cloud reject pushes to your Git server when commit messages lack a valid Jira ticket key."
 ---
 <kbd>Last updated: March 2026</kbd>
 
-Server-side hooks enforce project policies by running scripts before and after pushes. Use these hooks to require valid Jira ticket references in commit messages.
-
-**On this page:**
-- [Understand server-side hooks](#understand-server-side-hooks)
-- [Install the pre-receive hook](#install-the-pre-receive-hook)
-- [Configure the script](#configure-the-script)
-- [Sample script](#sample-script)
+Server-side hooks enforce project policies by running scripts before and after pushes. Use these hooks with Git Integration for Jira Cloud to require valid Jira ticket references in commit messages.
 
 &nbsp;
 * * *

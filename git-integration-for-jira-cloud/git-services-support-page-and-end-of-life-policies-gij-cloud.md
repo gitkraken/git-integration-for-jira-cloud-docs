@@ -1,6 +1,8 @@
 ---
-title: "Git Services Support Page and End-of-Life Policies"
-description: "End-of-life policies and support information for git services compatible with Git Integration for Jira Cloud."
+title: "Git Service Versions Supported by Git Integration for Jira Cloud"
+description: "Check which git service versions Git Integration for Jira Cloud supports and find the end-of-life policy for each git host."
+post_date: "2022-05-02 17:12:53"
+post_excerpt: "Check which git service versions Git Integration for Jira Cloud supports and find the end-of-life policy for each git host."
 product: "Git Integration for Jira Cloud"
 feature: "Git Services Support Page and End-of-Life Policies"
 content_type: "reference"
@@ -13,19 +15,20 @@ version_required: "all"
 status: "GA"
 last_verified: "2026-03"
 tags: ["Git Integration for Jira Cloud", "Jira Cloud", "reference"]
+llms_include: true
 taxonomy:
     category: git-integration-for-jira-cloud
+custom_fields:
+    nav_category: "git-integration-for-jira-cloud-release-notes-gij-cloud"
+    nav_label: "Git Services Support Page and End-of-Life Policies"
+    nav_order: 30
+    nav_parent: "git-integration-for-jira-cloud-release-notes-gij-cloud"
+    page_type: "content"
+    rank_math_description: "Check which git service versions Git Integration for Jira Cloud supports and find the end-of-life policy for each git host."
 ---
 <kbd>Last updated: March 2026</kbd>
 
 Git Integration for Jira Cloud supports all cloud-hosted versions and officially supported versions of self-hosted git services.
-
-**On this page:**
-- [GitHub Enterprise](#github-enterprise-eol)
-- [GitLab CE/EE](#gitlab-ceee-eol-support-policy)
-- [Bitbucket Server/Cloud](#bitbucket-servercloud-eol-support-policy)
-- [Azure DevOps Server / TFS](#azure-devops-server-lifecycle-policies)
-- [Gerrit](#gerrit-end-of-life-eol)
 
 Most git services have End-of-Life (EOL) policies ranging from one year or more following the release date.
 

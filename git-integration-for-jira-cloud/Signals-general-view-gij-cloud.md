@@ -1,6 +1,8 @@
 ---
-title: "General View (Signals)"
-description: "Learn how to use the General View in Signals to monitor Jira issues, track activity timelines, and filter by projects, sprints, and team members."
+title: "Signals General View in Git Integration for Jira Cloud"
+description: "In Git Integration for Jira Cloud, the Signals General View lists Jira issues on an activity timeline you can filter by project, sprint, and assignee."
+post_date: "2024-03-12 13:58:47"
+post_excerpt: "In Git Integration for Jira Cloud, the Signals General View lists Jira issues on an activity timeline you can filter by project, sprint, and assignee."
 product: "Git Integration for Jira Cloud"
 feature: "General View (Signals)"
 content_type: "concept"
@@ -13,14 +15,22 @@ version_required: "all"
 status: "GA"
 last_verified: "2026-03"
 tags: ["Git Integration for Jira Cloud", "Jira Cloud", "concept", "developer", "Advanced"]
+llms_include: true
 taxonomy:
     category: git-integration-for-jira-cloud
+custom_fields:
+    nav_category: "gijc-advanced-features"
+    nav_label: "General View (Signals)"
+    nav_order: 10
+    nav_parent: "signals-gij-cloud"
+    page_type: "content"
+    rank_math_description: "In Git Integration for Jira Cloud, the Signals General View lists Jira issues on an activity timeline you can filter by project, sprint, and assignee."
 ---
 <kbd>Last updated: March 2026</kbd>
 
 ![](/wp-content/uploads/tij-gitcloud-general-view-tab-access.png)
 
-General View is the default Signals view. This page explains how to navigate and use its features effectively.
+General View is the default Signals view in Git Integration for Jira Cloud. It shows Jira issues in a list, with a sprint timeline of their activity on the right.
 
 To switch views, click the tabs at the top to select General, Teams, or Backlog. To display epics instead of issues, select **Show epics** in the Issues column header.
 

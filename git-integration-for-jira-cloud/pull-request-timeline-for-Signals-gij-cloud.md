@@ -1,6 +1,8 @@
 ---
-title: "Pull Request timeline for Signals"
-description: "Learn about pull request timeline reindexing and permission requirements for GitHub and GitLab integrations with Signals."
+title: "Signals Pull Request Timeline in Git Integration for Jira Cloud"
+description: "If Signals pull request timeline reindexing fails in Git Integration for Jira Cloud, check the GitHub or GitLab token permissions it needs."
+post_date: "2024-03-14 06:43:10"
+post_excerpt: "If Signals pull request timeline reindexing fails in Git Integration for Jira Cloud, check the GitHub or GitLab token permissions it needs."
 product: "Git Integration for Jira Cloud"
 feature: "Pull Request timeline for Signals"
 content_type: "install"
@@ -13,23 +15,23 @@ version_required: "all"
 status: "GA"
 last_verified: "2026-03"
 tags: ["Git Integration for Jira Cloud", "Jira Cloud", "install", "admin", "GitHub", "GitLab", "Advanced"]
+llms_include: true
 taxonomy:
     category: git-integration-for-jira-cloud
+custom_fields:
+    nav_category: "gijc-advanced-features"
+    nav_label: "Pull Request timeline for Signals"
+    nav_order: 40
+    nav_parent: "signals-gij-cloud"
+    page_type: "content"
+    git_hosts: ["github", "github-enterprise", "gitlab", "gitlab-self-managed"]
+    rank_math_description: "If Signals pull request timeline reindexing fails in Git Integration for Jira Cloud, check the GitHub or GitLab token permissions it needs."
 ---
 <kbd>Last updated: March 2026</kbd>
 
-<div class="bbb-callout bbb--tip">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-        This feature requires Git Integration for Jira to display pull request data in Signals.
-    </div>
-    </div>
-</div>
+> **Tip:** This feature requires Git Integration for Jira to display pull request data in Signals.
 
-The pull request timeline feature captures pull/merge request (PR/MR) event history and projects reindex data to Signals. Install Git Integration for Jira to see detailed information in tasks and Backlog View.
+The pull request timeline feature in Git Integration for Jira Cloud captures pull/merge request (PR/MR) event history and projects reindex data to Signals. Install Git Integration for Jira to see detailed information in tasks and Backlog View.
 
 Currently supported git services: GitHub and GitLab.
 

@@ -1,6 +1,8 @@
 ---
-title: "Managing integration or repository configuration"
-description: "How to manage Git integrations and repositories in Jira Cloud"
+title: "Managing Integration or Repository Configuration in Jira Cloud"
+description: "The Manage integrations and Manage repositories pages in Git Integration for Jira Cloud show each connection's index status, features, and actions."
+post_date: "2022-05-04 16:22:04"
+post_excerpt: "The Manage integrations and Manage repositories pages in Git Integration for Jira Cloud show each connection's index status, features, and actions."
 product: "Git Integration for Jira Cloud"
 feature: "Managing integration or repository configuration"
 content_type: "integration"
@@ -13,8 +15,19 @@ version_required: "all"
 status: "GA"
 last_verified: "2026-03"
 tags: ["Git Integration for Jira Cloud", "Jira Cloud", "integration", "admin"]
+llms_include: true
 taxonomy:
     category: git-integration-for-jira-cloud
+custom_fields:
+    nav_category: "documentation-gij-cloud"
+    nav_label: "Managing integration or repository configuration"
+    nav_order: 50
+    nav_parent: "documentation-gij-cloud"
+    page_type: "content"
+    card_icon: "adjustments"
+    card_color: "blue"
+    card_description: "How to manage Git integrations and repositories in Jira Cloud"
+    rank_math_description: "The Manage integrations and Manage repositories pages in Git Integration for Jira Cloud show each connection's index status, features, and actions."
 ---
 <kbd>Last updated: March 2026</kbd>
 
@@ -46,7 +59,7 @@ The Manage integrations page allows administrators to integrate and manage suppo
 
 The Manage repositories page displays connected git repositories in Jira. All integration repositories appear here.
 
-![](/wp-content/uploads/gitcloud-managed-ui-git-repo-list.png)
+![](/wp-content/uploads/gij-gitcloud-managed-ui-git-repo-list.png)
 
 <br>
 
@@ -62,7 +75,7 @@ The Manage repositories page displays connected git repositories in Jira. All in
 
 ## Introduction to Action Commands
 
-Manage connected integrations or repositories using the <img src='/wp-content/uploads/actions-icon.png' /> **Actions** commands on the git configuration page. To learn more about these functions, proceed to the next page.
+Manage connected integrations or repositories using the <img src='/wp-content/uploads/actions-icon.png' /> **Actions** commands on the git configuration page.
 
 ![](/wp-content/uploads/gij-gitcloud-managed-ui-manage-integrations-actions-sel-2025.png)
 

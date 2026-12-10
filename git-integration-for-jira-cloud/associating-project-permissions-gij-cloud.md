@@ -1,6 +1,8 @@
 ---
-title: "Associating project permissions"
-description: "How to configure project-level permissions for Git integrations and repositories"
+title: "Associating Project Permissions in Git Integration for Jira Cloud"
+description: "Restrict which users see development information by associating Git Integration for Jira Cloud integrations and repositories with specific Jira projects."
+post_date: "2022-05-04 16:22:04"
+post_excerpt: "Restrict which users see development information by associating Git Integration for Jira Cloud integrations and repositories with specific Jira projects."
 product: "Git Integration for Jira Cloud"
 feature: "Associating project permissions"
 content_type: "integration"
@@ -13,12 +15,20 @@ version_required: "all"
 status: "GA"
 last_verified: "2026-03"
 tags: ["Git Integration for Jira Cloud", "Jira Cloud", "integration", "developer"]
+llms_include: true
 taxonomy:
     category: git-integration-for-jira-cloud
+custom_fields:
+    nav_category: "documentation-gij-cloud"
+    nav_label: "Associating project permissions"
+    nav_order: 80
+    nav_parent: "managing-integration-or-repository-configuration-gij-cloud"
+    page_type: "content"
+    rank_math_description: "Restrict which users see development information by associating Git Integration for Jira Cloud integrations and repositories with specific Jira projects."
 ---
 <kbd>Last updated: March 2026</kbd>
 
-Integrations and repositories can be associated with one or more Jira projects to restrict which users can view development information. All newly-connected repositories or integrations are associated with all Jira projects by default.
+In Git Integration for Jira Cloud, integrations and repositories can be associated with one or more Jira projects to restrict which users can view development information. All newly-connected repositories or integrations are associated with all Jira projects by default.
 
 This feature is displayed in the following locations:
 
@@ -133,16 +143,7 @@ To configure project permissions for repositories within an integration:
 
 Project permissions are available in Git Integration for Jira Cloud. The default setting for new repository/integration connections is **Associated with all Jira projects**.
 
-<div class="bbb-callout bbb--alert">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-        When you update <b>integration</b> settings for project permissions, the repository settings are overwritten.
-    </div>
-    </div>
-</div>
+> **Warning:** When you update **integration** settings for project permissions, the repository settings are overwritten.
 
 Watch the video below to learn about different settings for each project permissions level.
 

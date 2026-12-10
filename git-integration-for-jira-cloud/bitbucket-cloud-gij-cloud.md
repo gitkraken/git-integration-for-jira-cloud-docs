@@ -1,6 +1,8 @@
 ---
-title: "Bitbucket Cloud"
-description: "Learn how to integrate Bitbucket Cloud git repositories with Jira Cloud using Git Integration for Jira."
+title: "Bitbucket Cloud with Git Integration for Jira Cloud"
+description: "Bitbucket Cloud repositories connect to Git Integration for Jira Cloud through OAuth, or one at a time by their SSH or HTTPS clone URL."
+post_date: "2022-05-04 17:54:54"
+post_excerpt: "Bitbucket Cloud repositories connect to Git Integration for Jira Cloud through OAuth, or one at a time by their SSH or HTTPS clone URL."
 product: "Git Integration for Jira Cloud"
 feature: "Bitbucket Cloud"
 content_type: "integration"
@@ -13,21 +15,24 @@ version_required: "all"
 status: "GA"
 last_verified: "2026-03"
 tags: ["Git Integration for Jira Cloud", "Jira Cloud", "integration", "admin", "Bitbucket Cloud"]
+llms_include: true
 taxonomy:
     category: git-integration-for-jira-cloud
+custom_fields:
+    nav_category: "integration-guide-gij-cloud"
+    nav_label: "Bitbucket Cloud"
+    nav_order: 100
+    nav_parent: "integration-guide-gij-cloud"
+    page_type: "content"
+    card_icon: "brand-bitbucket"
+    card_color: "purple"
+    card_description: "Learn how to integrate Bitbucket Cloud git repositories with Jira Cloud using Git Integration for Jira"
+    git_hosts: ["bitbucket"]
+    rank_math_description: "Bitbucket Cloud repositories connect to Git Integration for Jira Cloud through OAuth, or one at a time by their SSH or HTTPS clone URL."
 ---
 <kbd>Last updated: March 2026</kbd>
 
-<div class="bbb-callout bbb--tip">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-        Using <b>Jira Server</b> or <b>Data Center</b>? <a href=''>See the corresponding article</a>.
-    </div>
-    </div>
-</div>
+> **Tip:** Using **Jira Server** or **Data Center**? [See the corresponding article]().
 
 &nbsp;
 
@@ -37,19 +42,7 @@ taxonomy:
 
 # Integrate Bitbucket Cloud with Jira Cloud
 
-Quickly learn how to connect Bitbucket Cloud git repositories via Git Integration for Jira Cloud app.
-
-**What's on this page:**
-- [Integrate Bitbucket Cloud with Jira Cloud](#integratebitbucket-cloud-with-jira-cloud)
-  - [Permissions](#permissions)
-  - [Using Git service integration](#using-git-service-integration)
-  - [Single repository connection](#single-repository-connection)
-  - [Viewing git commits in Jira Cloud](#viewing-git-commits-in-jira-cloud)
-  - [Working with branches and pull requests with Bitbucket](#working-with-branches-and-pull-requests-with-bitbucket)
-    - [Default Branch](#default-branch)
-    - [Creating branches](#creating-branches)
-    - [Creating pull/merge requests](#creating-pullmerge-requests)
-  - [More Integration Guides](#more-integration-guides)
+After you sign in to Bitbucket Cloud and grant OAuth access, Git Integration for Jira Cloud lists your repositories and connects the ones you choose to Jira Cloud.
 
 <br>
 <br>
@@ -128,7 +121,7 @@ Obtain the repository URL from the Bitbucket Cloud repository project page. Cho
 
 3.  At the bottom section on the following screen, enter the git clone URL in the provided box.
 
-    ![](/wp-content/uploads/ij-gitcloud-managed-ui-git-integration-single-https-bitbucket.png)
+    ![](/wp-content/uploads/gij-gitcloud-managed-ui-git-integration-single-https-bitbucket.png)
 
 4.  Click **Connect** to proceed.
 
@@ -163,16 +156,8 @@ For Workspace users, the user must have the **Write** permissions.
 
 Most git integrations allow changing of the default branch of the repository/project other than "master". This change is reflected in the  Repository Settings of the Git Integration for Jira app on the next reindex. Full feature integrations support this function where Git Integration for Jira app gets the default branch from almost all integrations and apply this setting at repository level.
 
-<div class="bbb-callout bbb--alert">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-        Main branch for repositories within an integration can only be changed on the git server.
-    </div>
-    </div>
-</div>
+> **Warning:** Main branch for repositories within an integration can only be changed on the git server.
+
 <br><br>
 
 ### Creating branches
@@ -199,16 +184,8 @@ On your Jira Cloud, open a Jira issue. On the Jira Git integration development p
 
 4.  lick **Create branch** to complete this process.
 
-<div class="bbb-callout bbb--info">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-        For more detailed information on this feature, see <a href='/git-integration-for-jira-cloud/create-branch-gij-cloud'>Create branch</a>.
-    </div>
-    </div>
-</div>
+> **Note:** For more detailed information on this feature, see [Create branch](/git-integration-for-jira-cloud/create-branch-gij-cloud).
+
 <br>
 
 The newly-created branch is now listed in the developer panel under **Branches**. Perform a commit to the newly-created branch to be ready for merge.
@@ -240,38 +217,12 @@ The pull request feature works the same as merge request. On your Jira Cloud, op
 
 5.  Click **Create pull request** to complete this process. Follow the link to the PR to setup for review and approval.
 
-<div class="bbb-callout bbb--note">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-        Pull/merge requests are still indexed based on branch name even if the PR/MR title does not have the Jira issue key – as long as the branch name contains the Jira issue key.
-    </div>
-    </div>
-</div>
+> **Note:** Pull/merge requests are still indexed based on branch name even if the PR/MR title does not have the Jira issue key – as long as the branch name contains the Jira issue key.
 
-<div class="bbb-callout bbb--tip">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-        <b>Preview</b> allows you to see the comparison view of the current changes in the selected <b>Source branch</b> vs <b>Target branch</b> (<i>usually master</i>).
-    </div>
-    </div>
-</div>
+> **Tip:** **Preview** allows you to see the comparison view of the current changes in the selected **Source branch** vs **Target branch** (*usually master*).
 
-<div class="bbb-callout bbb--info">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-        For more detailed information on this feature, see <a href='/git-integration-for-jira-cloud/create-pull-or-merge-request-gij-cloud'>Create pull/merge request</a>.
-    </div>
-    </div>
-</div>
+> **Note:** For more detailed information on this feature, see [Create pull/merge request](/git-integration-for-jira-cloud/create-pull-or-merge-request-gij-cloud).
+
 <br>
 
 Pull/merge requests are still indexed based on branch name even if the PR/MR title does not have the Jira issue key – as long as the branch name contains the Jira issue key.

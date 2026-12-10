@@ -1,6 +1,8 @@
 ---
-title: "Manually connect to HTTPS git repositories with self-signed SSL certificates or other SSL issues"
-description: "How to manually set up git repository connections with self-signed SSL certificates"
+title: "Manually Connect HTTPS Git Repositories with SSL Issues to Jira Cloud"
+description: "If a self-signed certificate blocks a private HTTPS git repository, add it to Git Integration for Jira Cloud and ignore the certificate errors."
+post_date: "2022-05-04 16:22:04"
+post_excerpt: "If a self-signed certificate blocks a private HTTPS git repository, add it to Git Integration for Jira Cloud and ignore the certificate errors."
 product: "Git Integration for Jira Cloud"
 feature: "Manually connect to HTTPS git repositories with self-signed SSL certificates or other SSL issues"
 content_type: "troubleshooting"
@@ -13,14 +15,22 @@ version_required: "all"
 status: "GA"
 last_verified: "2026-03"
 tags: ["Git Integration for Jira Cloud", "Jira Cloud", "troubleshooting", "admin"]
+llms_include: true
 taxonomy:
     category: git-integration-for-jira-cloud
+custom_fields:
+    nav_category: "documentation-gij-cloud"
+    nav_label: "Manually connect to HTTPS git repositories with self-signed SSL certificates or other SSL issues"
+    nav_order: 20
+    nav_parent: "self-signed-https-integration-gij-cloud"
+    page_type: "content"
+    rank_math_description: "If a self-signed certificate blocks a private HTTPS git repository, add it to Git Integration for Jira Cloud and ignore the certificate errors."
 ---
 <kbd>Last updated: March 2026</kbd>
 
 <b style='background-color:#EAE5FE; padding:1px 5px; color:#412C92; border-radius:3px; margin: 0 5px; font-size: small;'>GITHUB ENTERPRISE</b> <b style='background-color:#FFE3B2; padding:1px 5px; color:#A35F00; border-radius:3px; margin: 0 5px; font-size: small;'>GITLAB CE/EE</b>
 
-When connecting to a private HTTPS git repository, a custom (self-signed) certificate may cause problems. Follow these steps to work around this issue:
+When connecting Git Integration for Jira Cloud to a private HTTPS git repository, a custom (self-signed) certificate may cause problems. Follow these steps to work around this issue:
 
 1.  Configure the repository to disable verification of the SSL certificate:
 

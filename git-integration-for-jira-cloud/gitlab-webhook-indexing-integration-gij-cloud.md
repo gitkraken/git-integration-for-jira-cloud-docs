@@ -1,6 +1,8 @@
 ---
-title: "GitLab webhook indexing integration"
-description: "Configure webhook indexing integration for GitLab.com or GitLab CE/EE to work with Git Integration for Jira Cloud behind firewalls."
+title: "GitLab Webhook Indexing Integration for Jira Cloud"
+description: "GitLab webhooks at the repository or group level send commits, branches, and merge requests to Git Integration for Jira Cloud, even from behind a firewall."
+post_date: "2022-05-04 18:08:18"
+post_excerpt: "GitLab webhooks at the repository or group level send commits, branches, and merge requests to Git Integration for Jira Cloud, even from behind a firewall."
 product: "Git Integration for Jira Cloud"
 feature: "GitLab webhook indexing integration"
 content_type: "install"
@@ -13,44 +15,28 @@ version_required: "all"
 status: "GA"
 last_verified: "2026-03"
 tags: ["Git Integration for Jira Cloud", "Jira Cloud", "install", "admin", "GitLab CE/EE", "GitLab.com", "Standard, Advanced"]
+llms_include: true
 taxonomy:
     category: git-integration-for-jira-cloud
+custom_fields:
+    nav_category: "integration-guide-gij-cloud"
+    nav_label: "GitLab webhook indexing integration"
+    nav_order: 20
+    nav_parent: "webhook-indexing-integration-gij-cloud"
+    page_type: "content"
+    git_hosts: ["gitlab-self-managed", "gitlab"]
+    rank_math_description: "GitLab webhooks at the repository or group level send commits, branches, and merge requests to Git Integration for Jira Cloud, even from behind a firewall."
 ---
 <kbd>Last updated: March 2026</kbd>
 
-<div class="bbb-callout bbb--info">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-        <b>More information:</b>
-        <ul style='margin-bottom:0px;margin-top:-8px;'>
-            <li><a href='/git-integration-for-jira-cloud/webhook-indexing-explainer-gij-cloud'>Webhook Indexing Explainer</a></li>
-            <li><a href='/git-integration-for-jira-cloud/features-gij-cloud'>Feature matrix of Git Integration for Jira Cloud</a></li>
-        </ul>
-    </div>
-    </div>
-</div>
+GitLab can send commits, branches, and merge requests to Git Integration for Jira Cloud through webhooks, so a self-hosted GitLab server behind a firewall still shows its git data in Jira. Set up the webhook on one repository, or on a GitLab group to cover all of its repositories.
 
-<div class="bbb-callout bbb--tip">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-        Webhook indexing integration does not require indexing triggers in the git manager configuration page.
-    </div>
-    </div>
-</div>
+> **Note:** **More information:**
+>
+> - [Webhook Indexing Explainer](/git-integration-for-jira-cloud/webhook-indexing-explainer-gij-cloud)
+> - [Feature matrix of Git Integration for Jira Cloud](/git-integration-for-jira-cloud/features-gij-cloud)
 
-**On this page:**
-- [Video guides](#video-guides)
-- [Connect GitLab to Jira Cloud](#connect-gitlab-to-jira-cloud)
-- [Configure repository-level webhooks](#configure-repository-level-webhooks)
-- [Configure group-level webhooks](#configure-group-level-webhooks)
-- [Post-setup tips](#post-setup-tips)
-- [Supported features](#supported-features)
+> **Tip:** Webhook indexing integration does not require indexing triggers in the git manager configuration page.
 
 &nbsp;
 * * *
@@ -175,7 +161,7 @@ To display commits in Jira, include the Jira issue key in your commit messages. 
 
 The Git Roll Up tab is supported for GitLab webhook indexing integration.
 
-![](/wp-content/uploads/gij-gitcloud-webhook-indexing-compare-vs-full-gitlab.png)
+![](/wp-content/uploads/gij-gitcloud-webhook-indexing-compare-vs-full.png)
 
 | Feature | Status |
 |---------|--------|

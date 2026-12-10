@@ -1,6 +1,8 @@
 ---
-title: "Working with Custom API Path"
+title: "Working with Custom API Path in Git Integration for Jira Cloud"
 description: "Configure Custom API Path to filter and retrieve specific repositories from GitHub, GitLab, and Bitbucket integrations in Git Integration for Jira Cloud."
+post_date: "2022-05-04 18:33:27"
+post_excerpt: "Configure Custom API Path to filter and retrieve specific repositories from GitHub, GitLab, and Bitbucket integrations in Git Integration for Jira Cloud."
 product: "Git Integration for Jira Cloud"
 feature: "Working with Custom API Path"
 content_type: "integration"
@@ -13,8 +15,20 @@ version_required: "all"
 status: "GA"
 last_verified: "2026-03"
 tags: ["Git Integration for Jira Cloud", "Jira Cloud", "integration", "GitHub", "GitLab", "Bitbucket"]
+llms_include: true
 taxonomy:
     category: git-integration-for-jira-cloud
+custom_fields:
+    nav_category: "how-to-articles-gij-cloud"
+    nav_label: "Working with Custom API Path"
+    nav_order: 70
+    nav_parent: "how-to-articles-gij-cloud"
+    page_type: "content"
+    card_icon: "api"
+    card_color: "amber"
+    card_description: "Configure Custom API Path to filter and retrieve specific repositories from GitHub, GitLab, and Bitbucket integrations in Git Integration for Jira Cloud"
+    git_hosts: ["github", "github-enterprise", "gitlab", "gitlab-self-managed", "bitbucket"]
+    rank_math_description: "Configure Custom API Path to filter and retrieve specific repositories from GitHub, GitLab, and Bitbucket integrations in Git Integration for Jira Cloud."
 ---
 <kbd>Last updated: March 2026</kbd>
 
@@ -25,13 +39,6 @@ Git Integration for Jira calls the Custom API Path during:
 - Settings changes
 - Scheduled reindexing
 - Manual reindexing
-
-**On this page:**
-- [Access Custom API Path settings](#access-custom-api-path-settings)
-- [GitHub.com examples](#githubcom-examples)
-- [GitHub Enterprise examples](#github-enterprise-examples)
-- [GitLab.com and GitLab CE/EE examples](#gitlabcom-and-gitlab-ceee-examples)
-- [Bitbucket Cloud examples](#bitbucket-cloud-examples)
 
 &nbsp;
 * * *
@@ -227,31 +234,12 @@ Returns projects within a group and all its nested subgroups.
 
 For more information, see the [GitLab API documentation](https://docs.gitlab.com/ee/api/projects.html).
 
-<div class="bbb-callout bbb--info">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-        <b>GitLab API version support:</b><br>
-        <ul style='margin-bottom:0px'>
-            <li>GitLab v9.5 and later: API v4 only</li>
-            <li>GitLab v9.0 to v9.4.x: API v3 and API v4</li>
-        </ul>
-    </div>
-    </div>
-</div>
+> **Note:** **GitLab API version support:**
+>
+> - GitLab v9.5 and later: API v4 only
+> - GitLab v9.0 to v9.4.x: API v3 and API v4
 
-<div class="bbb-callout bbb--note">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-        The GitLab.com API returns all public projects. For GitLab.com, use JMESPath filters instead of Custom API Path when possible. See <a href='/git-integration-for-jira-cloud/working-with-jmespath-filters'>Working with JMESPath filters</a>.
-    </div>
-    </div>
-</div>
+> **Note:** The GitLab.com API returns all public projects. For GitLab.com, use JMESPath filters instead of Custom API Path when possible. See [Working with JMESPath filters](/git-integration-for-jira-cloud/working-with-jmespath-filters).
 
 &nbsp;
 * * *
@@ -261,7 +249,7 @@ For more information, see the [GitLab API documentation](https://docs.gitlab.com
 
 ## Bitbucket Cloud Examples
 
-The default behavior now is scanning all available workspaces and fetching repositories for each one of those if no api is specified.
+When no Custom API Path is specified for Bitbucket Cloud, Git Integration for Jira scans all available workspaces and fetches the repositories in each one.
 
 ### List Repositories for a Workspace
 
@@ -273,16 +261,7 @@ Returns repositories for the specified workspace ID.
 
 **Example:** `/2.0/repositories/acme-workspace`
 
-<div class="bbb-callout bbb--tip">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-        Custom API Path and JMESPath filters are not mutually exclusive. You can use one, both, or neither.
-    </div>
-    </div>
-</div>
+> **Tip:** Custom API Path and JMESPath filters are not mutually exclusive. You can use one, both, or neither.
 
 &nbsp;
 

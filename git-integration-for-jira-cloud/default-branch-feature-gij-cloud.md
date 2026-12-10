@@ -1,6 +1,8 @@
 ---
-title: "Default branch feature"
-description: "Learn how to configure default branches for repositories when creating new branches from Jira issues."
+title: "Default Branch Feature in Git Integration for Jira Cloud"
+description: "When you create a branch from a Jira issue, Git Integration for Jira Cloud selects the default branch you configured for that repository."
+post_date: "2022-05-04 20:10:44"
+post_excerpt: "When you create a branch from a Jira issue, Git Integration for Jira Cloud selects the default branch you configured for that repository."
 product: "Git Integration for Jira Cloud"
 feature: "Default branch feature"
 content_type: "integration"
@@ -13,14 +15,17 @@ version_required: "all"
 status: "GA"
 last_verified: "2026-03"
 tags: ["Git Integration for Jira Cloud", "Jira Cloud", "integration"]
+llms_include: false
 taxonomy:
     category: git-integration-for-jira-cloud
+custom_fields:
+    rank_math_description: "When you create a branch from a Jira issue, Git Integration for Jira Cloud selects the default branch you configured for that repository."
 ---
 <kbd>Last updated: March 2026</kbd>
 
 ![](/wp-content/uploads/gij-gitcloud-user-settings-default-branches.png)
 
-Configure a default branch for a repository when creating new branches. The system automatically selects your configured default branch each time you create a new branch from a Jira issue.
+Configure a default branch for a repository when creating new branches in Git Integration for Jira Cloud. The system automatically selects your configured default branch each time you create a new branch from a Jira issue.
 
 Click **+ Add default branch** to set up a default branch for the selected repository. The following dialog appears:
 

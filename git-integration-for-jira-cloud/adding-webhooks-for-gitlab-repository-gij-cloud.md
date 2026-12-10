@@ -1,9 +1,11 @@
 ---
-title: "Adding webhooks for GitLab repository"
-description: "Configure webhooks for GitLab repositories in Git Integration for Jira Cloud."
+title: "Adding GitLab Webhooks for Git Integration for Jira Cloud"
+description: "Paste the Git Integration for Jira Cloud secret URL into a GitLab repository webhook and turn on push and merge request events."
+post_date: "2022-05-04 18:59:37"
+post_excerpt: "Paste the Git Integration for Jira Cloud secret URL into a GitLab repository webhook and turn on push and merge request events."
 product: "Git Integration for Jira Cloud"
 feature: "Adding webhooks for GitLab repository"
-content_type: "reference"
+content_type: "how-to"
 audience: "admin"
 plan_required: "all"
 deployment: "Jira Cloud"
@@ -13,47 +15,30 @@ version_required: "all"
 status: "GA"
 last_verified: "2026-03"
 tags: ["Git Integration for Jira Cloud", "Jira Cloud", "reference", "admin", "GitLab"]
+llms_include: true
 taxonomy:
     category: git-integration-for-jira-cloud
+custom_fields:
+    nav_category: "how-to-articles-gij-cloud"
+    nav_label: "Adding Indexing Triggers for GitLab repository"
+    nav_order: 20
+    nav_parent: "indexing-triggers-gij-cloud"
+    page_type: "content"
+    git_hosts: ["gitlab", "gitlab-self-managed"]
+    rank_math_description: "Paste the Git Integration for Jira Cloud secret URL into a GitLab repository webhook and turn on push and merge request events."
 ---
 <kbd>Last updated: March 2026</kbd>
 
-<div class="bbb-callout bbb--tip">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-        <b>Supported webhook events:</b>
-        <ul style='margin-bottom:0px !important'>
-            <li>Push events</li>
-            <li>Merge request events</li>
-        </ul>
-    </div>
-    </div>
-</div>
+In GitLab, a repository webhook that uses the Secret URL from Git Integration for Jira Cloud can send push events, merge request events, or both.
 
-<div class="bbb-callout bbb--tip">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-        <b>GitLab System Hooks:</b> For self-hosted GitLab instances, use System Hooks (Admin Area ➜ System Hooks ➜ Merge Request events) to reduce configuration time.
-    </div>
-    </div>
-</div>
+> **Tip:** **Supported webhook events:**
+>
+> - Push events
+> - Merge request events
 
-<div class="bbb-callout bbb--error">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-        <b>Prerequisite:</b> Enable webhooks in the Git Integration for Jira app before proceeding. See <a href='/git-integration-for-jira-cloud/indexing-triggers-gij-cloud'><b>Indexing Triggers - Getting Started</b></a>.
-    </div>
-    </div>
-</div>
+> **Tip:** **GitLab System Hooks:** For self-hosted GitLab instances, use System Hooks (Admin Area ➜ System Hooks ➜ Merge Request events) to reduce configuration time.
+
+> **Warning:** **Prerequisite:** Enable webhooks in the Git Integration for Jira app before proceeding. See [**Indexing Triggers - Getting Started**](/git-integration-for-jira-cloud/indexing-triggers-gij-cloud).
 
 &nbsp;
 

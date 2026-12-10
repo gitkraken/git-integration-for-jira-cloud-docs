@@ -1,6 +1,8 @@
 ---
 title: "Managing integrations via Actions (Jira Cloud)"
-description: "How to use Actions to manage Git integrations and repositories"
+description: "Use the Actions menu in Git Integration for Jira Cloud to reindex, edit, disable, or view the logs of a connected integration or repository."
+post_date: "2022-05-04 16:22:04"
+post_excerpt: "Use the Actions menu in Git Integration for Jira Cloud to reindex, edit, disable, or view the logs of a connected integration or repository."
 product: "Git Integration for Jira Cloud"
 feature: "Managing integrations via Actions (Jira Cloud)"
 content_type: "integration"
@@ -10,15 +12,23 @@ deployment: "Jira Cloud"
 git_host_support: []
 role_required: "Jira Administrator"
 version_required: "all"
-status: "deprecated"
+status: "GA"
 last_verified: "2026-03"
 tags: ["Git Integration for Jira Cloud", "Jira Cloud", "integration", "admin", "deprecated"]
+llms_include: true
 taxonomy:
     category: git-integration-for-jira-cloud
+custom_fields:
+    nav_category: "documentation-gij-cloud"
+    nav_label: "Managing integrations via Actions (Jira Cloud)"
+    nav_order: 10
+    nav_parent: "managing-integration-or-repository-configuration-gij-cloud"
+    page_type: "content"
+    rank_math_description: "Use the Actions menu in Git Integration for Jira Cloud to reindex, edit, disable, or view the logs of a connected integration or repository."
 ---
 <kbd>Last updated: March 2026</kbd>
 
-After integrating your repository or git host service, you can perform a set of Actions by clicking the Gear icon under the **Actions** column on the integration/repository configuration list.
+After integrating your repository or git host service with Git Integration for Jira Cloud, you can perform a set of Actions by clicking the Gear icon under the **Actions** column on the integration/repository configuration list.
 
 &nbsp;
 
@@ -36,16 +46,8 @@ Use the following actions to manage integrations in Jira Cloud:
 | _**View logs**_ | Opens a dialog showing the indexing log of the selected integration. |
 | _**Disconnect integration**_ | Disconnects the selected integration and removes its settings from the Git Integration for Jira Cloud app integration configuration page. |
 
-<div class="bbb-callout bbb--info">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-        The <b>Show integration repositories</b> command is deprecated. Integration repositories are now on the <b>Manage repositories</b> page.
-    </div>
-    </div>
-</div>
+> **Note:** The **Show integration repositories** command is deprecated. Integration repositories are now on the **Manage repositories** page.
+
 <br>
 
 Jump to [Edit integration](/git-integration-for-jira-cloud/edit-integration-gij-cloud) settings page documentation.
@@ -65,18 +67,12 @@ Use the following actions to manage repositories in Jira Cloud:
 | _**View log**_ | Opens a dialog showing the indexing log of the selected repository. |
 | _**Disable repository**_ | Disables specific repositories if you are not using them with Jira. Enable them again when needed. |
 
-<div class="bbb-callout bbb--tip">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-        <b>Disconnecting unused repositories</b><br>
-        Disconnect or disable selected repositories if they are not used for faster integration reindex.
-        <p style=margin-bottom:-10px>To disconnect a repository integration (plain git), use the relative action command from the Manage integrations page to remove its settings and clone data from Git Integration for Jira Cloud.</p>
-    </div>
-    </div>
-</div>
+> **Tip:** **Disconnecting unused repositories**
+>
+> Disconnect or disable selected repositories if they are not used for faster integration reindex.
+>
+> To disconnect a repository integration (plain git), use the relative action command from the Manage integrations page to remove its settings and clone data from Git Integration for Jira Cloud.
+
 <br>
 
 Jump to [Edit repository](/git-integration-for-jira-cloud/edit-repository-gij-cloud) settings page documentation.

@@ -1,6 +1,8 @@
 ---
-title: "User Settings"
+title: "Git Integration for Jira Cloud User Settings"
 description: "Configure default repositories, default branches, connected apps, and personal access tokens in Git Integration for Jira Cloud user settings."
+post_date: "2022-05-02 17:12:53"
+post_excerpt: "Configure default repositories, default branches, connected apps, and personal access tokens in Git Integration for Jira Cloud user settings."
 product: "Git Integration for Jira Cloud"
 feature: "User Settings"
 content_type: "security"
@@ -13,12 +15,15 @@ version_required: "all"
 status: "GA"
 last_verified: "2026-03"
 tags: ["Git Integration for Jira Cloud", "Jira Cloud", "security", "developer"]
+llms_include: false
 taxonomy:
     category: git-integration-for-jira-cloud
+custom_fields:
+    rank_math_description: "Configure default repositories, default branches, connected apps, and personal access tokens in Git Integration for Jira Cloud user settings."
 ---
 <kbd>Last updated: March 2026</kbd>
 
-The User Settings page allows users to set a default repository for the selected Jira project and configure a personal access token for a specific git integration.
+The User Settings page in Git Integration for Jira Cloud allows users to set a default repository for the selected Jira project and configure a personal access token for a specific git integration.
 
 Go to Jira User Profile ➜ **Git Integration: User Settings**.
 

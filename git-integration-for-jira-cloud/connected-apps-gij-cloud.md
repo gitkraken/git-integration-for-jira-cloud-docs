@@ -1,6 +1,8 @@
 ---
-title: "Connected apps"
-description: "Learn how to enable or disable GitKraken integration and deep linking features in Git Integration for Jira Cloud."
+title: "Connected Apps in Git Integration for Jira Cloud"
+description: "In Git Integration for Jira Cloud user settings, the Connected apps toggle turns GitKraken deep links on or off for commits, branches, tags, and repositories."
+post_date: "2022-05-04 20:10:44"
+post_excerpt: "In Git Integration for Jira Cloud user settings, the Connected apps toggle turns GitKraken deep links on or off for commits, branches, tags, and repositories."
 product: "Git Integration for Jira Cloud"
 feature: "Connected apps"
 content_type: "concept"
@@ -13,8 +15,11 @@ version_required: "all"
 status: "GA"
 last_verified: "2026-03"
 tags: ["Git Integration for Jira Cloud", "Jira Cloud", "concept"]
+llms_include: false
 taxonomy:
     category: git-integration-for-jira-cloud
+custom_fields:
+    rank_math_description: "In Git Integration for Jira Cloud user settings, the Connected apps toggle turns GitKraken deep links on or off for commits, branches, tags, and repositories."
 ---
 <kbd>Last updated: March 2026</kbd>
 

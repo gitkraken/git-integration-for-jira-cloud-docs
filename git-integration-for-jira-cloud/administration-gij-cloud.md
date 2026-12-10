@@ -1,9 +1,11 @@
 ---
-title: "Administration"
-description: "Administration resources for Git Integration for Jira Cloud including manager permissions, trusted users, and general settings."
+title: "Git Integration for Jira Cloud Administration"
+description: "Git Integration for Jira Cloud admin pages cover manager permissions, the Trusted role, General Settings, and GitLab server setup for incoming API calls."
+post_date: "2022-05-02 17:12:53"
+post_excerpt: "Git Integration for Jira Cloud admin pages cover manager permissions, the Trusted role, General Settings, and GitLab server setup for incoming API calls."
 product: "Git Integration for Jira Cloud"
 feature: "Administration"
-content_type: "security"
+content_type: "overview"
 audience: "admin"
 plan_required: "all"
 deployment: "Jira Cloud"
@@ -13,12 +15,20 @@ version_required: "all"
 status: "GA"
 last_verified: "2026-03"
 tags: ["Git Integration for Jira Cloud", "Jira Cloud", "security", "admin"]
+llms_include: true
 taxonomy:
     category: git-integration-for-jira-cloud
+custom_fields:
+    nav_category: "administration-gij-cloud"
+    nav_label: "Administration"
+    nav_order: 70
+    nav_parent: ""
+    page_type: "content"
+    rank_math_description: "Git Integration for Jira Cloud admin pages cover manager permissions, the Trusted role, General Settings, and GitLab server setup for incoming API calls."
 ---
 <kbd>Last updated: March 2026</kbd>
 
-The Administration hub collects the Git Integration for Jira Cloud pages Jira administrators use to delegate access, manage app-wide settings, and handle trusted-user administration. Use this page when you need to decide which admin guide applies to permissions, settings, or GitLab server API behavior.
+The Administration hub collects the Git Integration for Jira Cloud pages Jira administrators use to delegate access, manage app-wide settings, and handle trusted-user administration.
 
 | Administrative task | Use this page | When it applies |
 | :--- | :--- | :--- |

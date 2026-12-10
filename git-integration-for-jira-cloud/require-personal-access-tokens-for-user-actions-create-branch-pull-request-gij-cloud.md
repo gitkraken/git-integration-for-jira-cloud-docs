@@ -1,6 +1,8 @@
 ---
-title: "Require Personal Access Tokens for user actions (create branch/pull request)"
+title: "Require Personal Access Tokens in Git Integration for Jira Cloud"
 description: "Configure Git Integration for Jira Cloud to require personal access tokens for user actions like creating branches and pull requests."
+post_date: "2022-05-04 18:19:32"
+post_excerpt: "Configure Git Integration for Jira Cloud to require personal access tokens for user actions like creating branches and pull requests."
 product: "Git Integration for Jira Cloud"
 feature: "Require Personal Access Tokens for user actions (create branch/pull request)"
 content_type: "security"
@@ -13,16 +15,23 @@ version_required: "all"
 status: "GA"
 last_verified: "2026-03"
 tags: ["Git Integration for Jira Cloud", "Jira Cloud", "security", "admin"]
+llms_include: true
 taxonomy:
     category: git-integration-for-jira-cloud
+custom_fields:
+    nav_category: "how-to-articles-gij-cloud"
+    nav_label: "Require Personal Access Tokens for user actions (create branch/pull request)"
+    nav_order: 90
+    nav_parent: "how-to-articles-gij-cloud"
+    page_type: "content"
+    card_icon: "shield-lock"
+    card_color: "amber"
+    card_description: "Configure Git Integration for Jira Cloud to require personal access tokens for user actions like creating branches and pull requests"
+    rank_math_description: "Configure Git Integration for Jira Cloud to require personal access tokens for user actions like creating branches and pull requests."
 ---
 <kbd>Last updated: March 2026</kbd>
 
-**On this page:**
-- [Understand user attribution](#understand-user-attribution)
-- [Enable the Require User PAT setting](#enable-the-require-user-pat-setting)
-- [User experience after enabling](#user-experience-after-enabling)
-- [Supported integrations](#supported-integrations)
+Jira administrators can set Git Integration for Jira Cloud to require a personal access token from each user who creates a branch or pull request, so the action is attributed to that user's git service account instead of the integration account.
 
 &nbsp;
 * * *
@@ -84,16 +93,7 @@ With a valid PAT saved, the user can create branches and pull requests normally:
 - The same token applies to both branch and pull request creation
 - Users must have **View Development Tools** permission in the Jira project context to view Git Integration for Jira content
 
-<div class="bbb-callout bbb--alert">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-        <b>TFS 2013 and TFS 2015 limitation:</b> These versions do not support PATs. If you enable <b>Require User PAT</b> for these integrations, users cannot create or delete branches and pull requests.
-    </div>
-    </div>
-</div>
+> **Warning:** **TFS 2013 and TFS 2015 limitation:** These versions do not support PATs. If you enable **Require User PAT** for these integrations, users cannot create or delete branches and pull requests.
 
 &nbsp;
 

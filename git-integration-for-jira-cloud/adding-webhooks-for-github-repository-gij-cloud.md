@@ -1,9 +1,11 @@
 ---
-title: "Adding webhooks for GitHub repository"
-description: "Configure webhooks for GitHub repositories in Git Integration for Jira Cloud."
+title: "Adding Webhooks for GitHub Repositories in Jira Cloud"
+description: "Add a GitHub webhook for pushes and pull requests, or let Git Integration for Jira Cloud register it automatically if you connect GitHub as a repository admin."
+post_date: "2022-05-04 18:59:37"
+post_excerpt: "Add a GitHub webhook for pushes and pull requests, or let Git Integration for Jira Cloud register it automatically if you connect GitHub as a repository admin."
 product: "Git Integration for Jira Cloud"
 feature: "Adding webhooks for GitHub repository"
-content_type: "reference"
+content_type: "how-to"
 audience: "developer"
 plan_required: "all"
 deployment: "Jira Cloud"
@@ -13,36 +15,28 @@ version_required: "all"
 status: "GA"
 last_verified: "2026-03"
 tags: ["Git Integration for Jira Cloud", "Jira Cloud", "reference", "developer", "GitHub"]
+llms_include: true
 taxonomy:
     category: git-integration-for-jira-cloud
+custom_fields:
+    nav_category: "how-to-articles-gij-cloud"
+    nav_label: "Adding Indexing Triggers for GitHub repository"
+    nav_order: 10
+    nav_parent: "indexing-triggers-gij-cloud"
+    page_type: "content"
+    git_hosts: ["github", "github-enterprise"]
+    rank_math_description: "Add a GitHub webhook for pushes and pull requests, or let Git Integration for Jira Cloud register it automatically if you connect GitHub as a repository admin."
 ---
 <kbd>Last updated: March 2026</kbd>
 
-<div class="bbb-callout bbb--info">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-        <b>Supported webhook events:</b>
-        <ul style='margin-bottom:0px;'>
-            <li>Pushes</li>
-            <li>Pull requests</li>
-        </ul>
-    </div>
-    </div>
-</div>
+Add a webhook to a GitHub repository so Git Integration for Jira Cloud receives its push and pull request events. When the connecting GitHub user is the organization owner or has repository admin rights, Git Integration for Jira Cloud registers these indexing triggers automatically.
 
-<div class="bbb-callout bbb--error">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-        <b>Prerequisite:</b> Enable indexing triggers in the Git Integration for Jira app before proceeding. See <a href='/git-integration-for-jira-cloud/indexing-triggers-gij-cloud'><b>Indexing Triggers - Getting Started</b></a>.
-    </div>
-    </div>
-</div>
+> **Note:** **Supported webhook events:**
+>
+> - Pushes
+> - Pull requests
+
+> **Warning:** **Prerequisite:** Enable indexing triggers in the Git Integration for Jira app before proceeding. See [**Indexing Triggers - Getting Started**](/git-integration-for-jira-cloud/indexing-triggers-gij-cloud).
 
 &nbsp;
 
@@ -108,24 +102,7 @@ Indexing triggers are automatically registered for each GitHub repository connec
 - The Organization Owner, OR
 - Have repository **ADMIN** rights
 
-<div class="bbb-callout bbb--info">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-        Indexing triggers for GitHub are deleted when you disconnect the GitHub integration from Git Integration for Jira Cloud.
-    </div>
-    </div>
-</div>
+> **Note:** Indexing triggers for GitHub are deleted when you disconnect the GitHub integration from Git Integration for Jira Cloud.
 
-<div class="bbb-callout bbb--note">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-        Git Integration for Jira indexes only the repositories indicated by the GitHub organization webhook, not all repositories.
-    </div>
-    </div>
-</div>
+> **Note:** Git Integration for Jira indexes only the repositories indicated by the GitHub organization webhook, not all repositories.
+

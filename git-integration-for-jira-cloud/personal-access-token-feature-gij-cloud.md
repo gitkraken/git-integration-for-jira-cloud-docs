@@ -1,6 +1,8 @@
 ---
-title: "Personal access token feature"
-description: "Learn how to configure personal access tokens for git integrations in Git Integration for Jira Cloud."
+title: "Personal Access Token Feature in Git Integration for Jira Cloud"
+description: "Add a personal access token to each connected git integration from your Git Integration for Jira Cloud user settings, or generate a new one."
+post_date: "2022-05-04 20:10:44"
+post_excerpt: "Add a personal access token to each connected git integration from your Git Integration for Jira Cloud user settings, or generate a new one."
 product: "Git Integration for Jira Cloud"
 feature: "Personal access token feature"
 content_type: "security"
@@ -13,14 +15,17 @@ version_required: "all"
 status: "GA"
 last_verified: "2026-03"
 tags: ["Git Integration for Jira Cloud", "Jira Cloud", "security"]
+llms_include: false
 taxonomy:
     category: git-integration-for-jira-cloud
+custom_fields:
+    rank_math_description: "Add a personal access token to each connected git integration from your Git Integration for Jira Cloud user settings, or generate a new one."
 ---
 <kbd>Last updated: March 2026</kbd>
 
 <!-- USER SETTINGS -->
 
-Configure personal access tokens for connected git integrations.
+Configure personal access tokens for your connected git integrations in Git Integration for Jira Cloud.
 
 <img src='/wp-content/uploads/gij-gitcloud-user-settings-pat-feature.png' style='margin:25px auto;max-width:100%;display:block;' />
 

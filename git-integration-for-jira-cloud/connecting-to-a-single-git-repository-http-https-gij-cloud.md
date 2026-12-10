@@ -1,6 +1,8 @@
 ---
-title: "Connecting to a Single Git Repository"
-description: "Learn how to connect a single git repository to Jira Cloud using HTTP/HTTPS or SSH protocols with Git Integration for Jira."
+title: "Connecting a Single Git Repository to Jira Cloud"
+description: "Connect one git repository to Git Integration for Jira Cloud over HTTPS or SSH by entering its git clone URL in the Quick start integration section."
+post_date: "2022-05-04 18:08:18"
+post_excerpt: "Connect one git repository to Git Integration for Jira Cloud over HTTPS or SSH by entering its git clone URL in the Quick start integration section."
 product: "Git Integration for Jira Cloud"
 feature: "Connecting to a Single Git Repository"
 content_type: "security"
@@ -13,17 +15,23 @@ version_required: "all"
 status: "GA"
 last_verified: "2026-03"
 tags: ["Git Integration for Jira Cloud", "Jira Cloud", "security", "admin"]
+llms_include: true
 taxonomy:
     category: git-integration-for-jira-cloud
+custom_fields:
+    nav_category: "integration-guide-gij-cloud"
+    nav_label: "Single Repo Plain Git Connections"
+    nav_order: 110
+    nav_parent: "integration-guide-gij-cloud"
+    page_type: "content"
+    card_icon: "git-branch"
+    card_color: "purple"
+    card_description: "Learn how to connect a single git repository to Jira Cloud using HTTP/HTTPS or SSH protocols with Git Integration for Jira"
+    rank_math_description: "Connect one git repository to Git Integration for Jira Cloud over HTTPS or SSH by entering its git clone URL in the Quick start integration section."
 ---
 <kbd>Last updated: March 2026</kbd>
 
-This guide covers connecting a single git repository to Jira using either HTTP/HTTPS or SSH protocols.
-
-**On this page:**
-- [Connecting via HTTP/HTTPS](#connecting-via-httphttps)
-- [Connecting via SSH](#connecting-via-ssh)
-- [Configuring Repository Settings](#configuring-repository-settings)
+Git Integration for Jira Cloud connects a single git repository to Jira over HTTP/HTTPS or SSH, using the repository's git clone URL.
 
 &nbsp;
 
@@ -33,7 +41,7 @@ This guide covers connecting a single git repository to Jira using either HTTP/H
 
 ## Connecting via HTTP/HTTPS
 
-This process requires an existing git host repository. Obtain the **HTTPS** git clone URL from the repository home of your git host service. The figure below is an example from GitHub:
+An HTTPS connection requires an existing git host repository. Obtain the **HTTPS** git clone URL from the repository home of your git host service. The figure below is an example from GitHub:
 
 ![](/wp-content/uploads/gij-github-single-repo-demo-clone-url-2025.png)
 
@@ -70,7 +78,7 @@ The repository is now connected for use with Jira.
 
 ## Connecting via SSH
 
-This process requires an existing git host repository. Obtain the **SSH** git clone URL from the repository home of your git host service. The figure below is an example from GitHub:
+An SSH connection requires an existing git host repository. Obtain the **SSH** git clone URL from the repository home of your git host service. The figure below is an example from GitHub:
 
 ![](/wp-content/uploads/gij-gitcloud-github-clone-repo-url-ssh-2025.png)
 

@@ -1,6 +1,8 @@
 ---
-title: "Signals Backlog View"
-description: "Learn how to use the Backlog View in Signals to track sprint progress, identify work risks, and manage backlog priorities."
+title: "Signals Backlog View in Git Integration for Jira Cloud"
+description: "The Signals Backlog View in Git Integration for Jira Cloud groups issues by sprint so you can track sprint progress and spot at-risk work."
+post_date: "2024-02-10 09:38:09"
+post_excerpt: "The Signals Backlog View in Git Integration for Jira Cloud groups issues by sprint so you can track sprint progress and spot at-risk work."
 product: "Git Integration for Jira Cloud"
 feature: "Signals Backlog View"
 content_type: "concept"
@@ -13,8 +15,16 @@ version_required: "all"
 status: "GA"
 last_verified: "2026-03"
 tags: ["Git Integration for Jira Cloud", "Jira Cloud", "concept", "Advanced"]
+llms_include: true
 taxonomy:
     category: git-integration-for-jira-cloud
+custom_fields:
+    nav_category: "gijc-advanced-features"
+    nav_label: "Signals Backlog View"
+    nav_order: 30
+    nav_parent: "signals-gij-cloud"
+    page_type: "content"
+    rank_math_description: "The Signals Backlog View in Git Integration for Jira Cloud groups issues by sprint so you can track sprint progress and spot at-risk work."
 ---
 <kbd>Last updated: March 2026</kbd>
 
@@ -26,7 +36,7 @@ taxonomy:
     <i>Right click <a href='https://www.youtube.com/watch?v=nxp_D7UuVU8'><b>here</b></a> to open this video in a new browser tab for more viewing options.</i>
 </div>
 
-Backlog View tracks work progress and highlights items needing attention. This page explains how to use Backlog View to monitor sprints and identify risks.
+The Signals Backlog View in Git Integration for Jira Cloud tracks work progress and highlights items needing attention.
 
 &nbsp;
 
@@ -64,16 +74,7 @@ The activity timeline displays sprint duration and user activity. A two-week spr
 
 To view sprint changes, hover over activity boxes. A popup displays issue additions, removals, and status changes. This audit window shows progress and modifications throughout the sprint.
 
-<div class="bbb-callout bbb--tip">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-        Hover over daily activities to see work performed on each specific day.
-    </div>
-    </div>
-</div>
+> **Tip:** Hover over daily activities to see work performed on each specific day.
 
 &nbsp;
 
@@ -83,16 +84,7 @@ To expand a sprint and view issue activities, click the expand icon (**\>**).
 
 ![](/wp-content/uploads/tij-gitcloud-backlog-view-open-item-detail.png)
 
-<div class="bbb-callout bbb--info">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-        Hover on issue rows to display the active date period beside the status column.
-    </div>
-    </div>
-</div>
+> **Note:** Hover on issue rows to display the active date period beside the status column.
 
 &nbsp;
 
@@ -126,16 +118,7 @@ To display issues with code changes, click **Show diff**. To hide code differenc
 
 #### Using the actions menu
 
-<div class="bbb-callout bbb--alert">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-        Requires Jira write permissions.
-    </div>
-    </div>
-</div>
+> **Warning:** Requires Jira write permissions.
 
 <img src='/wp-content/uploads/tij-gitcloud-backlog-view-actions-menu.png' style='margin:25px auto 35px auto;max-width:100%;display:block;' />
 
@@ -198,7 +181,7 @@ Enter text to search for issues. Apply filters to narrow results.
 
 #### Filtering by sprint type
 
-![](/wp-content/uploads/tij-gitcloud-backlog-view-search-pane-typel.png)
+![](/wp-content/uploads/tij-gitcloud-backlog-view-search-pane-type.png)
 
 Select sprint types to display: active, future, or backlog. The counter shows the number of matches per type.
 

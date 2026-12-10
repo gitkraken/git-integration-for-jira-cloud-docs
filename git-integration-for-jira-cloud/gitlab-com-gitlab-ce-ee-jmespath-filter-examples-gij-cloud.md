@@ -1,6 +1,8 @@
 ---
-title: "GitLab.com | GitLab CE/EE JMESPath filter examples"
-description: "Step-by-step guide to GitLab.com | GitLab CE/EE JMESPath filter examples in Git Integration for Jira Cloud for GitLab CE/EE, GitLab.com, GitLab, for Jira Cloud users."
+title: "GitLab.com and GitLab CE/EE JMESPath Filter Examples for Jira Cloud"
+description: "When you connect GitLab.com or GitLab CE/EE to Git Integration for Jira Cloud, a JMESPath filter can select repositories by name or project tag."
+post_date: "2022-05-04 18:33:27"
+post_excerpt: "When you connect GitLab.com or GitLab CE/EE to Git Integration for Jira Cloud, a JMESPath filter can select repositories by name or project tag."
 product: "Git Integration for Jira Cloud"
 feature: "GitLab.com | GitLab CE/EE JMESPath filter examples"
 content_type: "integration"
@@ -13,8 +15,17 @@ version_required: "all"
 status: "GA"
 last_verified: "2026-03"
 tags: ["Git Integration for Jira Cloud", "Jira Cloud", "integration", "GitLab CE/EE", "GitLab.com"]
+llms_include: true
 taxonomy:
     category: git-integration-for-jira-cloud
+custom_fields:
+    nav_category: "how-to-articles-gij-cloud"
+    nav_label: "GitLab.com | GitLab CE/EE JMESPath filter examples"
+    nav_order: 20
+    nav_parent: "working-with-jmespath-filters-gij-cloud"
+    page_type: "content"
+    git_hosts: ["gitlab-self-managed", "gitlab"]
+    rank_math_description: "When you connect GitLab.com or GitLab CE/EE to Git Integration for Jira Cloud, a JMESPath filter can select repositories by name or project tag."
 ---
 <kbd>Last updated: March 2026</kbd>
 
@@ -24,7 +35,7 @@ taxonomy:
 
 &nbsp;
 
-An optional JMESPath filter can be configured when adding GitLab integration or repositories.
+Git Integration for Jira Cloud accepts an optional JMESPath filter when you add a GitLab integration or repositories.
 
 &nbsp;
 
@@ -56,16 +67,7 @@ This is a filter based on text in the repository name. It will list all the repo
 
 **3** – Lists repositories with names that either do not contain the words `'firstword'` OR `'secondword'`.
 
-<div class="bbb-callout bbb--note">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-        The <code>!condition</code> must be wrapped in a parenthesis so it won’t invert the whole expression.
-    </div>
-    </div>
-</div>
+> **Note:** The `!condition` must be wrapped in a parenthesis so it won’t invert the whole expression.
 
 ### 3\. Tags
 
@@ -75,17 +77,9 @@ This is a filter based on text in the repository name. It will list all the repo
 
 Whitelists project tag.
 
-<div class="bbb-callout bbb--note">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-        <b>Note!</b><br>
-        GitLab refers to <b><i>project tags</i></b> as tags in the API and in some places in the UI but the actual setting is called <b>Topics</b>.
-    </div>
-    </div>
-</div>
+> **Note:** **Note!**
+>
+> GitLab refers to ***project tags*** as tags in the API and in some places in the UI but the actual setting is called **Topics**.
 
 ### 4\. Starts with or ends with
 

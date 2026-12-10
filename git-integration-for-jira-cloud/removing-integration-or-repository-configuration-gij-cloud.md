@@ -1,6 +1,8 @@
 ---
-title: "Disconnecting integrations or repositories"
-description: "How to disconnect and remove integrations or repositories from Git Integration for Jira Cloud"
+title: "Disconnecting Integrations or Repositories from Jira Cloud"
+description: "When an integration or repository is no longer needed or is broken, disconnect it from the Manage integrations list in Git Integration for Jira Cloud."
+post_date: "2022-05-04 16:22:04"
+post_excerpt: "When an integration or repository is no longer needed or is broken, disconnect it from the Manage integrations list in Git Integration for Jira Cloud."
 product: "Git Integration for Jira Cloud"
 feature: "Disconnecting integrations or repositories"
 content_type: "integration"
@@ -13,18 +15,22 @@ version_required: "all"
 status: "GA"
 last_verified: "2026-03"
 tags: ["Git Integration for Jira Cloud", "Jira Cloud", "integration", "admin"]
+llms_include: true
 taxonomy:
     category: git-integration-for-jira-cloud
+custom_fields:
+    nav_category: "documentation-gij-cloud"
+    nav_label: "Removing integration or repository configuration"
+    nav_order: 70
+    nav_parent: "managing-integration-or-repository-configuration-gij-cloud"
+    page_type: "content"
+    rank_math_description: "When an integration or repository is no longer needed or is broken, disconnect it from the Manage integrations list in Git Integration for Jira Cloud."
 ---
 <kbd>Last updated: March 2026</kbd>
 
 Disconnect a repository or integration if it isn't needed or is broken in the Git Integration for Jira app configuration list.
 
 &nbsp;
-
-**On this page:**
-- [Disconnecting an integration or repository](#disconnecting-an-integration-or-repository)
-- [Disconnecting a nested repository](#disconnecting-a-nested-repository)
 
 &nbsp;
 
@@ -54,17 +60,9 @@ Click **Cancel** to abort this process.
 
 ## Disconnecting a Nested Repository
 
-<div class="bbb-callout bbb--note">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-        <b>Note</b><br>
-        You can only disconnect a nested git repository settings if it's a standalone integration.
-    </div>
-    </div>
-</div>
+> **Note:** **Note**
+>
+> You can only disconnect a nested git repository settings if it's a standalone integration.
 
 Go to the **Manage integrations** configuration page and choose a plain git integration with the nested repository to disconnect.
 

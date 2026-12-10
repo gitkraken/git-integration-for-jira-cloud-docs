@@ -1,6 +1,8 @@
 ---
-title: "Working with JMESPath Filters"
-description: "Learn how to use JMESPath query language to filter API results and control which repositories are integrated with Jira Cloud."
+title: "Working with JMESPath Filters in Git Integration for Jira Cloud"
+description: "Set a JMESPath filter when you add an integration, or later in its settings, to control which repositories Git Integration for Jira Cloud connects."
+post_date: "2022-05-04 18:33:27"
+post_excerpt: "Set a JMESPath filter when you add an integration, or later in its settings, to control which repositories Git Integration for Jira Cloud connects."
 product: "Git Integration for Jira Cloud"
 feature: "Working with JMESPath Filters"
 content_type: "integration"
@@ -13,8 +15,19 @@ version_required: "all"
 status: "GA"
 last_verified: "2026-03"
 tags: ["Git Integration for Jira Cloud", "Jira Cloud", "integration"]
+llms_include: true
 taxonomy:
     category: git-integration-for-jira-cloud
+custom_fields:
+    nav_category: "how-to-articles-gij-cloud"
+    nav_label: "Working with JMESPath Filters"
+    nav_order: 60
+    nav_parent: "how-to-articles-gij-cloud"
+    page_type: "content"
+    card_icon: "filter"
+    card_color: "amber"
+    card_description: "Learn how to use JMESPath query language to filter API results and control which repositories are integrated with Jira Cloud"
+    rank_math_description: "Set a JMESPath filter when you add an integration, or later in its settings, to control which repositories Git Integration for Jira Cloud connects."
 ---
 <kbd>Last updated: March 2026</kbd>
 
@@ -23,10 +36,6 @@ JMESPath is a query language for JSON. Use JMESPath filters to control which rep
 For help writing expressions, contact [support](mailto:gijsupport@gitkraken.com) or submit a request through the [Support portal](/git-integration-for-jira-cloud/gij-cloud-contact-support/).
 
 Learn more about JMESPath expressions on the [JMESPath website](http://jmespath.org/).
-
-**On this page:**
-- [Access JMESPath filter settings](#access-jmespath-filter-settings)
-- [Supported git services](#supported-git-services)
 
 &nbsp;
 * * *

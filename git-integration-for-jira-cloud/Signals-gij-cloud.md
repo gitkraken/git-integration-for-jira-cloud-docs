@@ -1,6 +1,8 @@
 ---
-title: "Signals - GIJ Advanced"
-description: "Learn how to use Signals (Team Insights for Jira) to monitor team activity, track sprint progress, and identify work risks in Git Integration for Jira Cloud."
+title: "Signals in Git Integration for Jira Cloud (Advanced)"
+description: "Signals (Team Insights for Jira) in Git Integration for Jira Cloud shows git and Jira team activity by project, epic, and sprint, and highlights at-risk work."
+post_date: "2024-02-10 09:38:09"
+post_excerpt: "Signals (Team Insights for Jira) in Git Integration for Jira Cloud shows git and Jira team activity by project, epic, and sprint, and highlights at-risk work."
 product: "Git Integration for Jira Cloud"
 feature: "Signals - GIJ Advanced"
 content_type: "install"
@@ -13,8 +15,19 @@ version_required: "all"
 status: "GA"
 last_verified: "2026-03"
 tags: ["Git Integration for Jira Cloud", "Jira Cloud", "install", "admin", "Advanced"]
+llms_include: true
 taxonomy:
     category: git-integration-for-jira-cloud
+custom_fields:
+    nav_category: "gijc-advanced-features"
+    nav_label: "Signals – GIJ Advanced"
+    nav_order: 20
+    nav_parent: "gijc-advanced-features"
+    page_type: "content"
+    card_icon: "chart-line"
+    card_color: "purple"
+    card_description: "Learn how to use Signals (Team Insights for Jira) to monitor team activity, track sprint progress, and identify work risks in Git Integration for Jira Cloud"
+    rank_math_description: "Signals (Team Insights for Jira) in Git Integration for Jira Cloud shows git and Jira team activity by project, epic, and sprint, and highlights at-risk work."
 ---
 <kbd>Last updated: March 2026</kbd>
 
@@ -26,22 +39,13 @@ taxonomy:
     <i>Right click <a href='https://www.youtube.com/watch?v=ctzCdY9CXOg'><b>here</b></a> to open this video in a new browser tab for more viewing options.</i>
 </div>
 
-Signals monitors git history and Jira team activity at the project, epic, and sprint levels. Managers use Signals to prioritize work, identify risks, reveal trends, and make informed decisions about team workflows.
+Signals in Git Integration for Jira Cloud (formerly Team Insights for Jira) monitors git history and Jira team activity at the project, epic, and sprint levels. Managers use Signals to prioritize work, identify risks, reveal trends, and make informed decisions about team workflows.
 
 ![](/wp-content/uploads/tij-gitcloud-main-default-view-general-tab.png)
 
 Signals provides a complete view of team work and progress, highlighting at-risk items based on activity and progress metrics.
 
-<div class="bbb-callout bbb--tip">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-        Install Git Integration for Jira Cloud to add Git data to your views and enhance planning workflows.
-    </div>
-    </div>
-</div>
+> **Tip:** Install Git Integration for Jira Cloud to add Git data to your views and enhance planning workflows.
 
 &nbsp;
 
@@ -132,16 +136,7 @@ To access Signals from the Jira dashboard, navigate to **Apps** ➜ **Git Integr
 
 Signals displays Git activity across projects and issues, revealing collaboration patterns and development progress.
 
-<div class="bbb-callout bbb--info">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-        Analyze Git activity to identify trends, track progress, and make data-driven decisions.
-    </div>
-    </div>
-</div>
+> **Note:** Analyze Git activity to identify trends, track progress, and make data-driven decisions.
 
 &nbsp;
 
@@ -149,16 +144,7 @@ Signals displays Git activity across projects and issues, revealing collaboratio
 
 View timelines by epics, issues, and sub-tasks. Filter by project, sprint, team members, issue status, and more. Sort tasks by days since last status update or by commit count.
 
-<div class="bbb-callout bbb--tip">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-        These sorting options reveal workflow bottlenecks and help you stay organized.
-    </div>
-    </div>
-</div>
+> **Tip:** These sorting options reveal workflow bottlenecks and help you stay organized.
 
 &nbsp;
 
@@ -180,16 +166,7 @@ Signals displays your team's Jira and Git activity over time, enabling you to tr
 
 Signals shows Jira activity for all users. When you install [Git Integration for Jira](https://www.gitkraken.com/git-integration-for-jira), branches, commits, pull requests, and tags appear automatically in your views.
 
-<div class="bbb-callout bbb--tip">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-        This combination enhances team workflows with no additional setup required.
-    </div>
-    </div>
-</div>
+> **Tip:** This combination enhances team workflows with no additional setup required.
 
 &nbsp;
 

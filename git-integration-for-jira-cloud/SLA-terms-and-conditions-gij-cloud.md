@@ -1,9 +1,11 @@
 ---
-title: "GIJ Terms and Conditions"
-description: "Support coverage, commitments, and service level agreements for Git Integration for Jira."
+title: "Git Integration for Jira Cloud Support Terms and Conditions"
+description: "GitKraken's service level agreements for Git Integration for Jira Cloud set support hours, response times for each edition, and what support covers."
+post_date: "2024-01-06 14:22:51"
+post_excerpt: "GitKraken's service level agreements for Git Integration for Jira Cloud set support hours, response times for each edition, and what support covers."
 product: "Git Integration for Jira Cloud"
 feature: "GIJ Terms and Conditions"
-content_type: "integration"
+content_type: "policy"
 audience: "all"
 plan_required: "all"
 deployment: "Jira Cloud"
@@ -13,20 +15,22 @@ version_required: "all"
 status: "GA"
 last_verified: "2026-03"
 tags: ["Git Integration for Jira Cloud", "Jira Cloud", "integration"]
+llms_include: true
 taxonomy:
     category: git-integration-for-jira-cloud
+custom_fields:
+    nav_category: "sla-terms-and-conditions-gij-cloud"
+    nav_label: "GIJ Terms and Conditions"
+    nav_order: 140
+    nav_parent: ""
+    page_type: "content"
+    rank_math_description: "GitKraken's service level agreements for Git Integration for Jira Cloud set support hours, response times for each edition, and what support covers."
 ---
 <kbd>Last updated: March 2026</kbd>
 
-GitKraken's goal is to ensure you can use Git Integration for Jira (GIJ) effortlessly and with minimal friction. This page covers terms and conditions for Git Integration for Jira Cloud.
+The terms and conditions for Git Integration for Jira Cloud (GIJ) set out GitKraken's support hours, response times for each edition, the scope of technical support, and what the SLA does not cover.
 
 Contact us via [Support](https://help.gitkraken.com/git-integration-for-jira-cloud/gij-cloud-contact-support/).
-
-**On this page:**
-- [Support coverage and commitments](#support-coverage-and-commitments)
-- [Scope of technical support](#scope-of-technical-support)
-- [Support exceptions and limitations](#support-exceptions-and-limitations)
-- [Platform compatibility and customer responsibilities](#platform-compatibility-and-customer-responsibilities)
 
 &nbsp;
 * * *
@@ -51,16 +55,7 @@ GitKraken provides technical support for Git Integration for Jira in alignment w
 |---------------|-----------------|
 | One business day | Email |
 
-<div class="bbb-callout bbb--info">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-        SLA commitments apply exclusively to <b>paid Git Integration for Jira licenses</b> with <b>current and active License Maintenance coverage</b>.
-    </div>
-    </div>
-</div>
+> **Note:** SLA commitments apply exclusively to **paid Git Integration for Jira licenses** with **current and active License Maintenance coverage**.
 
 For details on supported Jira versions, browser compatibility, service limitations, and end-of-life policies, see [Support & Compatibility Information](https://help.gitkraken.com).
 
@@ -116,13 +111,5 @@ See the [Atlassian Marketplace Versions Page](https://marketplace.atlassian.com/
 
 GitKraken adheres to Atlassian's deprecation and support timelines for Jira Cloud, monitoring and adapting to platform changes for continued compatibility.
 
-<div class="bbb-callout bbb--tip">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-        Keep your Java Runtime Environment (JRE) up-to-date for the latest security patches and application features.
-    </div>
-    </div>
-</div>
+> **Tip:** Keep your Java Runtime Environment (JRE) up-to-date for the latest security patches and application features.
+

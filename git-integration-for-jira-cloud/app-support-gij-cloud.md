@@ -1,6 +1,8 @@
 ---
-title: "App Support"
+title: "Git Integration for Jira Cloud App Support"
 description: "Get help with Git Integration for Jira Cloud including installation, migration, and troubleshooting."
+post_date: "2022-05-03 21:22:08"
+post_excerpt: "Get help with Git Integration for Jira Cloud including installation, migration, and troubleshooting."
 product: "Git Integration for Jira Cloud"
 feature: "App Support"
 content_type: "troubleshooting"
@@ -13,19 +15,23 @@ version_required: "all"
 status: "GA"
 last_verified: "2026-03"
 tags: ["Git Integration for Jira Cloud", "Jira Cloud", "troubleshooting", "admin"]
+llms_include: true
 taxonomy:
     category: git-integration-for-jira-cloud
+custom_fields:
+    nav_category: "documentation-gij-cloud"
+    nav_label: "App Support"
+    nav_order: 180
+    nav_parent: "documentation-gij-cloud"
+    page_type: "content"
+    card_icon: "lifebuoy"
+    card_color: "blue"
+    card_description: "Get help with Git Integration for Jira Cloud including installation, migration, and troubleshooting"
+    rank_math_description: "Get help with Git Integration for Jira Cloud including installation, migration, and troubleshooting."
 ---
 <kbd>Last updated: March 2026</kbd>
 
-We are committed to providing efficient and reliable support. This page contains helpful tips to get started.
-
-**On this page:**
-- [Jira Server platform migration planning](#jira-server-platform-migration-planning)
-- [Browser compatibility](#browser-compatibility)
-- [Quick installation video](#quick-installation-video)
-- [View reindex logs](#view-reindex-logs)
-- [Atlassian support end of life](#atlassian-support-end-of-life)
+Git Integration for Jira Cloud needs no changes to your Git server, and a Jira administrator installs it from Atlassian Marketplace in the browser. The app supports the desktop browsers that Atlassian supports for Jira Cloud.
 
 &nbsp;
 * * *
@@ -87,17 +93,9 @@ If an error occurs when connecting to a repository, the indexing error log displ
 
 ## Atlassian Support End of Life
 
-<div class="bbb-callout bbb--info">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-        <b>Important changes to Atlassian server and Data Center products</b><br>
-        Atlassian ended new server license sales on February 2, 2021 and ended server support on February 2, 2024. <a href='https://www.atlassian.com/migration/journey-to-cloud'>Learn what this means for you</a>.
-    </div>
-    </div>
-</div>
+> **Note:** **Important changes to Atlassian server and Data Center products**
+>
+> Atlassian ended new server license sales on February 2, 2021 and ended server support on February 2, 2024. [Learn what this means for you](https://www.atlassian.com/migration/journey-to-cloud).
 
 **Deprecated support:**
 - Java 7
@@ -110,14 +108,7 @@ With the release of the Edge browser in 2015, IE has not received major updates.
 - **Atlassian Cloud products:** Support ended March 31, 2020
 - **Atlassian server and data center products:** Last IE11-supported version released between September 2019 and March 2020
 
-<div class="bbb-callout bbb--info">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-        <b>Contact Us</b><br>
-        Reach out to our <a href='https://help.gitkraken.com/git-integration-for-jira-cloud/gij-cloud-contact-support/'>Support Desk</a> or email us at <a href='mailto:gijsupport@gitkraken.com'>gijsupport@gitkraken.com</a>.
-    </div>
-    </div>
-</div>
+> **Note:** **Contact Us**
+>
+> Reach out to our [Support Desk](https://help.gitkraken.com/git-integration-for-jira-cloud/gij-cloud-contact-support/) or email us at [gijsupport@gitkraken.com](mailto:gijsupport@gitkraken.com).
+

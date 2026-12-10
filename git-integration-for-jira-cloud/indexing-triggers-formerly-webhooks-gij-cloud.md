@@ -1,6 +1,8 @@
 ---
-title: "Indexing triggers (formerly Webhooks)"
-description: "How to configure indexing triggers for faster repository updates in Git Integration for Jira Cloud."
+title: "Indexing Triggers (formerly Webhooks) in Jira Cloud"
+description: "Turn on indexing triggers in Git Integration for Jira Cloud and add the Webhook URL to your git host so repositories reindex as soon as git data changes."
+post_date: "2022-05-03 15:02:03"
+post_excerpt: "Turn on indexing triggers in Git Integration for Jira Cloud and add the Webhook URL to your git host so repositories reindex as soon as git data changes."
 product: "Git Integration for Jira Cloud"
 feature: "Indexing triggers (formerly Webhooks)"
 content_type: "install"
@@ -13,18 +15,25 @@ version_required: "all"
 status: "GA"
 last_verified: "2026-03"
 tags: ["Git Integration for Jira Cloud", "Jira Cloud", "install", "admin"]
+llms_include: true
 taxonomy:
     category: git-integration-for-jira-cloud
+custom_fields:
+    nav_category: "documentation-gij-cloud"
+    nav_label: "Indexing triggers (formerly Webhooks)"
+    nav_order: 170
+    nav_parent: "documentation-gij-cloud"
+    page_type: "content"
+    card_icon: "bolt"
+    card_color: "blue"
+    card_description: "How to configure indexing triggers for faster repository updates in Git Integration for Jira Cloud"
+    rank_math_description: "Turn on indexing triggers in Git Integration for Jira Cloud and add the Webhook URL to your git host so repositories reindex as soon as git data changes."
 ---
 <kbd>Last updated: March 2026</kbd>
 
-Indexing triggers enable immediate reindexing of your repositories from remote systems. When your git data changes, triggers send near real-time data to Jira, eliminating the wait for the regular 5-minute polling interval.
+Indexing triggers (formerly webhooks) in Git Integration for Jira Cloud enable immediate reindexing of your repositories from remote systems. When your git data changes, triggers send near real-time data to Jira, eliminating the wait for the regular 5-minute polling interval.
 
 Most git providers also support account-level or organization-level webhooks. For details, see [About GitLab Webhooks](https://gitlab.com/gitlab-org/gitlab-ce/blob/master/doc/web_hooks/web_hooks.md).
-
-**On this page:**
-- [Enable indexing triggers](#enable-indexing-triggers)
-- [Configure the webhook URL](#configure-the-webhook-url)
 
 &nbsp;
 * * *
@@ -56,17 +65,9 @@ The **Secret Key** is a secure, randomly-generated alphanumeric string created w
 <JIRA_BASE_URL>/git/webhook/reindex/<SECRET_KEY>
 ```
 
-<div class="bbb-callout bbb--info">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-        Activating this URL through <code>GET</code>, <code>POST</code>, or <code>PUT</code> triggers reindexing of all repositories when webhooks are enabled.
-        <p style='margin-bottom:-10px'><code>DELETE</code> and <code>HEAD</code> methods are not supported.</p>
-    </div>
-    </div>
-</div>
+> **Note:** Activating this URL through `GET`, `POST`, or `PUT` triggers reindexing of all repositories when webhooks are enabled.
+>
+> `DELETE` and `HEAD` methods are not supported.
 
 &nbsp;
 

@@ -1,6 +1,8 @@
 ---
-title: "Migrating from Jira Data Center to Jira Cloud"
-description: "Step-by-step guide for migrating Git Integration for Jira Data Center to Jira Cloud using the Jira Cloud Migration Assistant (JCMA)"
+title: "Migrating Git Integration for Jira from Data Center to Jira Cloud"
+description: "Move Git Integration for Jira integrations and manual commits from Jira Data Center to Jira Cloud with the Jira Cloud Migration Assistant (JCMA)."
+post_date: "2022-05-04 19:35:45"
+post_excerpt: "Move Git Integration for Jira integrations and manual commits from Jira Data Center to Jira Cloud with the Jira Cloud Migration Assistant (JCMA)."
 product: "Git Integration for Jira Cloud"
 feature: "Migrating from Jira Data Center to Jira Cloud"
 content_type: "integration"
@@ -13,17 +15,24 @@ version_required: "4.29.5, 5.5.3, 6.1.3"
 status: "GA"
 last_verified: "2026-08"
 tags: ["Git Integration for Jira Cloud", "Jira Cloud", "integration", "admin", "migration", "JCMA"]
+llms_include: true
 taxonomy:
     category: git-integration-for-jira-cloud
+custom_fields:
+    nav_category: "features-gij-cloud"
+    nav_label: "Migrating from Jira Data Center to Jira Cloud"
+    nav_order: 140
+    nav_parent: "features-gij-cloud"
+    page_type: "content"
+    card_icon: "cloud-upload"
+    card_color: "green"
+    card_description: "Step-by-step guide for migrating Git Integration for Jira Data Center to Jira Cloud using the Jira Cloud Migration Assistant (JCMA)"
+    git_hosts: ["github", "github-enterprise", "gitlab", "gitlab-self-managed", "azure-devops", "azure-devops-server"]
+    rank_math_description: "Move Git Integration for Jira integrations and manual commits from Jira Data Center to Jira Cloud with the Jira Cloud Migration Assistant (JCMA)."
 ---
 <kbd>Last updated: August 2026</kbd>
 
-**What’s on this page:**
-- [Let us assist you with your migration to Jira Cloud!](#let-us-assist-you)
-- [Important Notes](#important-notes)
-- [Migrating through the Jira Cloud Migration Assistant (JCMA)](#migrating-through-the-jcma)
-- [Manual steps to migrate](#manual-steps-to-migrate)
-- [Links](#links)
+The Jira Cloud Migration Assistant (JCMA) moves your Git Integration for Jira integrations and manual commits from Jira Data Center to Jira Cloud, and issue associations from commit messages are preserved. JCMA needs at least Git Integration for Jira v4.29.5 on Jira 9, v5.5.3 on Jira 10, or v6.1.3 on Jira 11.
 
 &nbsp;
 * * *
@@ -32,7 +41,7 @@ taxonomy:
 
 ## ![](/wp-content/uploads/gij-handshake-icon.png) Let us assist you with your migration to Jira Cloud!
 
-Use this page as a resource to get all the information you need to start your migration. If you need additional support or one-on-one assistance, we'll be glad to help. Contact us at [GIJ Cloud Support](https://help.gitkraken.com/git-integration-for-jira-cloud/gij-cloud-contact-support).
+If you need additional support or one-on-one assistance, we'll be glad to help. Contact us at [GIJ Cloud Support](https://help.gitkraken.com/git-integration-for-jira-cloud/gij-cloud-contact-support).
 
 <p id='important-notes'>&nbsp;</p>
 
@@ -114,16 +123,7 @@ All the official Jira Cloud migration resources.
 
 &nbsp;
 
-<div class="bbb-callout bbb--info">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-        If you need additional support - contact <a href='https://help.gitkraken.com/git-integration-for-jira-cloud/gij-cloud-contact-support/'>GIJ Cloud Support</a>.
-    </div>
-    </div>
-</div>
+> **Note:** If you need additional support - contact [GIJ Cloud Support](https://help.gitkraken.com/git-integration-for-jira-cloud/gij-cloud-contact-support/).
 
 &nbsp;
 

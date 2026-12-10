@@ -1,6 +1,8 @@
 ---
-title: "GIJ Standard vs Advanced"
-description: "Learn about the differences between the Standard and Advanced versions of Git Integration for Jira"
+title: "Git Integration for Jira Cloud Standard vs Advanced Limits and Support"
+description: "Compare usage limits and support entitlements in the Standard and Advanced editions of Git Integration for Jira Cloud."
+post_date: "2025-05-12 20:11:31"
+post_excerpt: "Compare usage limits and support entitlements in the Standard and Advanced editions of Git Integration for Jira Cloud."
 product: "Git Integration for Jira Cloud"
 feature: "GIJ Standard vs Advanced"
 content_type: "integration"
@@ -13,12 +15,23 @@ version_required: "all"
 status: "GA"
 last_verified: "2026-03"
 tags: ["Git Integration for Jira Cloud", "Jira Cloud", "integration", "Standard, Advanced"]
+llms_include: true
 taxonomy:
     category: git-integration-for-jira-cloud
+custom_fields:
+    nav_category: "gijc-app-editions-standard-vs-advanced"
+    nav_label: "GIJ Standard vs Advanced"
+    nav_order: 10
+    nav_parent: "gijc-app-editions-standard-vs-advanced"
+    page_type: "content"
+    card_icon: "scale"
+    card_color: "amber"
+    card_description: "Learn about the differences between the Standard and Advanced versions of Git Integration for Jira"
+    rank_math_description: "Compare usage limits and support entitlements in the Standard and Advanced editions of Git Integration for Jira Cloud."
 ---
 <kbd>Last updated: March 2026</kbd>
 
-Git Integration for Jira (GIJ) Advanced is a higher-tier edition designed for organizations that need greater indexing performance, reduced maintenance, and enhanced monitoring capabilities. Product and Engineering teams use the Advanced edition to monitor risks and consistently meet deadlines. Advanced edition users also benefit from higher configuration limits for repositories.
+Git Integration for Jira Cloud (GIJ) comes in Standard and Advanced editions, which differ in usage limits, support entitlements, and features. The Advanced edition has higher limits on connected repositories, commits, and daily indexing, and faster support response times.
 
 &nbsp;
 
@@ -33,16 +46,7 @@ Git Integration for Jira (GIJ) Advanced is a higher-tier edition designed for or
 
 *If your organization requires usage limits beyond the Advanced Edition, contact our Customer Success team at gijsales@gitkraken.com.
 
-<div class="bbb-callout bbb--info">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-        Active enforcement of GIJ Standard limits will begin on May 16th, 2026. If you are over your repository limits and are still on a Standard plan, you will need to either disconnect repositories until you get under the 200 limit, or upgrade to the GIJ Advanced plan. Starting on May 17th, indexing will be stopped for any repositories over 200, starting with repositories with lowest number of commits. The 200 repositories with the highest number of commits will continue to be indexed as normal. On June 12th, any remaining repositories over 200 will be disconnected automatically.
-    </div>
-    </div>
-</div>
+> **Note:** Active enforcement of GIJ Standard limits will begin on May 16th, 2026. If you are over your repository limits and are still on a Standard plan, you will need to either disconnect repositories until you get under the 200 limit, or upgrade to the GIJ Advanced plan. Starting on May 17th, indexing will be stopped for any repositories over 200, starting with repositories with lowest number of commits. The 200 repositories with the highest number of commits will continue to be indexed as normal. On June 12th, any remaining repositories over 200 will be disconnected automatically.
 
 &nbsp;
 
@@ -63,15 +67,6 @@ The Standard and Advanced editions also differ in support offerings:
 
 For a detailed breakdown of feature differences between the two editions, see [GIJ Standard vs Advanced Feature Breakdown](/git-integration-for-jira-cloud/GIJ-Standard-vs-Advanced-features).
 
-<div class="bbb-callout bbb--info">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-        If your organization requires additional usage limits or support beyond the Advanced Edition, contact our Customer Success team at gijsales@gitkraken.com.
-    </div>
-    </div>
-</div>
+> **Note:** If your organization requires additional usage limits or support beyond the Advanced Edition, contact our Customer Success team at gijsales@gitkraken.com.
 
 <p>&nbsp;</p>

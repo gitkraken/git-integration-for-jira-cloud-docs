@@ -1,6 +1,8 @@
 ---
-title: "Reindexing"
-description: "How to manually reindex repositories in Git Integration for Jira Cloud"
+title: "Reindexing in Git Integration for Jira Cloud"
+description: "When synchronization needs a manual start, reindex selected integrations or one repository from the Actions menu in Git Integration for Jira Cloud."
+post_date: "2022-05-03 15:02:03"
+post_excerpt: "When synchronization needs a manual start, reindex selected integrations or one repository from the Actions menu in Git Integration for Jira Cloud."
 product: "Git Integration for Jira Cloud"
 feature: "Reindexing"
 content_type: "install"
@@ -13,28 +15,31 @@ version_required: "all"
 status: "GA"
 last_verified: "2026-03"
 tags: ["Git Integration for Jira Cloud", "Jira Cloud", "install", "admin"]
+llms_include: true
 taxonomy:
     category: git-integration-for-jira-cloud
+custom_fields:
+    nav_category: "documentation-gij-cloud"
+    nav_label: "Reindexing"
+    nav_order: 160
+    nav_parent: "documentation-gij-cloud"
+    page_type: "content"
+    card_icon: "refresh"
+    card_color: "blue"
+    card_description: "How to manually reindex repositories in Git Integration for Jira Cloud"
+    rank_math_description: "When synchronization needs a manual start, reindex selected integrations or one repository from the Actions menu in Git Integration for Jira Cloud."
 ---
 <kbd>Last updated: March 2026</kbd>
 
-<div class="bbb-callout bbb--alert">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-        <b>Permissions</b><br>
-        You must be a member of the <b>jira-developers</b> <i>group</i> to start reindex.
-    </div>
-    </div>
-</div>
+> **Warning:** **Permissions**
+>
+> You must be a member of the **jira-developers** *group* to start reindex.
 
 &nbsp;
 
 ## Getting Started
 
-Synchronization between the repository and app starts automatically. However, reindexing may be required to manually start the synchronization process.
+Synchronization between the repository and Git Integration for Jira Cloud starts automatically. However, reindexing may be required to manually start the synchronization process.
 
 There are two ways to do this:
 

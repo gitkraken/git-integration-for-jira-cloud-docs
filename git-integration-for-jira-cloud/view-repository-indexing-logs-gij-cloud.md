@@ -1,6 +1,8 @@
 ---
-title: "View repository indexing logs"
-description: "How to view and download repository indexing logs"
+title: "View Repository Indexing Logs in Git Integration for Jira Cloud"
+description: "Git Integration for Jira Cloud shows part of a repository's indexing log in a dialog, and you can download the full log to send to support."
+post_date: "2022-05-04 16:22:04"
+post_excerpt: "Git Integration for Jira Cloud shows part of a repository's indexing log in a dialog, and you can download the full log to send to support."
 product: "Git Integration for Jira Cloud"
 feature: "View repository indexing logs"
 content_type: "integration"
@@ -13,14 +15,22 @@ version_required: "all"
 status: "GA"
 last_verified: "2026-03"
 tags: ["Git Integration for Jira Cloud", "Jira Cloud", "integration"]
+llms_include: true
 taxonomy:
     category: git-integration-for-jira-cloud
+custom_fields:
+    nav_category: "documentation-gij-cloud"
+    nav_label: "View repository indexing logs"
+    nav_order: 60
+    nav_parent: "managing-integration-or-repository-configuration-gij-cloud"
+    page_type: "content"
+    rank_math_description: "Git Integration for Jira Cloud shows part of a repository's indexing log in a dialog, and you can download the full log to send to support."
 ---
 <kbd>Last updated: March 2026</kbd>
 
 ![](/wp-content/uploads/gij-gitcloud-actions-view-logs-2025.png)
 
-Access the repository indexing logs via ![](/wp-content/uploads/actions-icon.png) Actions ➜ **View log**. The Integration indexing log dialog appears.
+Access the repository indexing logs in Git Integration for Jira Cloud via ![](/wp-content/uploads/actions-icon.png) Actions ➜ **View log**. The Integration indexing log dialog appears.
 
 ![](/wp-content/uploads/gij-gitcloud-actions-view-logs-dialog-2025.png)
 

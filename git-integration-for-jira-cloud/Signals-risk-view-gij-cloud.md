@@ -1,6 +1,8 @@
 ---
-title: "Signals Risk View Settings"
-description: "Configure risk thresholds and severity levels for sprints, issues, and pull requests in Signals to identify potential project risks."
+title: "Signals Risk View Settings in Git Integration for Jira Cloud"
+description: "Set the thresholds and severity levels at which Signals in Git Integration for Jira Cloud flags at-risk sprints, issues, and pull requests."
+post_date: "2025-02-19 05:38:01"
+post_excerpt: "Set the thresholds and severity levels at which Signals in Git Integration for Jira Cloud flags at-risk sprints, issues, and pull requests."
 product: "Git Integration for Jira Cloud"
 feature: "Signals Risk View Settings"
 content_type: "concept"
@@ -13,16 +15,24 @@ version_required: "all"
 status: "GA"
 last_verified: "2026-03"
 tags: ["Git Integration for Jira Cloud", "Jira Cloud", "concept", "developer", "Advanced"]
+llms_include: true
 taxonomy:
     category: git-integration-for-jira-cloud
+custom_fields:
+    nav_category: "gijc-advanced-features"
+    nav_label: "Signals Risk View Settings"
+    nav_order: 60
+    nav_parent: "signals-gij-cloud"
+    page_type: "content"
+    rank_math_description: "Set the thresholds and severity levels at which Signals in Git Integration for Jira Cloud flags at-risk sprints, issues, and pull requests."
 ---
 <kbd>Last updated: March 2026</kbd>
 
-Signals highlights sprints or issues not progressing as expected, drawing attention to potential delays. Managers can activate or deactivate risk alerts based on project requirements. Each risk has a configurable severity level that indicates its impact on the project.
+Signals in Git Integration for Jira Cloud highlights sprints or issues not progressing as expected, drawing attention to potential delays. Managers can activate or deactivate risk alerts based on project requirements. Each risk has a configurable severity level that indicates its impact on the project.
 
 When issues or sprints reach predefined thresholds, visual alerts appear on the timeline showing the risk severity. Use these alerts to assess, classify, and prioritize potential impacts on your project.
 
-This page explains how to configure Risk View Settings to highlight the risks that require immediate attention.
+Risk View Settings control which risks Signals highlights and at what severity.
 
 &nbsp;
 

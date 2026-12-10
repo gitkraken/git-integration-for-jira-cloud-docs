@@ -1,6 +1,8 @@
 ---
-title: "Issue Git Source Code Panel"
-description: "Learn how to view commits, branches, pull requests, and tags in the Issue Git Source Code Panel on Jira issues."
+title: "Issue Git Source Code Panel in Git Integration for Jira Cloud"
+description: "See the commits, branches, pull or merge requests, and tags linked to a Jira issue in the Issue Git Source Code Panel of Git Integration for Jira Cloud."
+post_date: "2022-05-04 19:35:45"
+post_excerpt: "See the commits, branches, pull or merge requests, and tags linked to a Jira issue in the Issue Git Source Code Panel of Git Integration for Jira Cloud."
 product: "Git Integration for Jira Cloud"
 feature: "Issue Git Source Code Panel"
 content_type: "concept"
@@ -13,40 +15,30 @@ version_required: "all"
 status: "GA"
 last_verified: "2026-03"
 tags: ["Git Integration for Jira Cloud", "Jira Cloud", "concept", "admin"]
+llms_include: true
 taxonomy:
     category: git-integration-for-jira-cloud
+custom_fields:
+    nav_category: "features-gij-cloud"
+    nav_label: "Issue Git Source Code Panel"
+    nav_order: 90
+    nav_parent: "features-gij-cloud"
+    page_type: "content"
+    card_icon: "code"
+    card_color: "green"
+    card_description: "Learn how to view commits, branches, pull requests, and tags in the Issue Git Source Code Panel on Jira issues"
+    rank_math_description: "See the commits, branches, pull or merge requests, and tags linked to a Jira issue in the Issue Git Source Code Panel of Git Integration for Jira Cloud."
 ---
 <kbd>Last updated: March 2026</kbd>
 
-<div class="bbb-callout bbb--note">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-        <b>Features</b><br>
-        <ul style='margin-bottom:0px'>
-            <li>
-                By default, <a href="https://marketplace.atlassian.com/4984" target="_blank">Git Integration for Jira</a> has the Git Source Code Panel enabled. (<a href="#how-can-a-jira-administrator-enable-or-disable-the-issue-git-source-code-panel">How to disable</a>)
-            </li>
-            <li>
-                By default, <a href="https://marketplace.atlassian.com/1219270" target="_blank">Dev Info for Jira</a> has the Git Source Code Panel disabled. (<a href="#how-can-a-jira-administrator-enable-or-disable-the-issue-git-source-code-panel">How to enable</a>)
-            </li>
-        </ul>
-    </div>
-    </div>
-</div>
+The Issue Git Source Code Panel in Git Integration for Jira Cloud shows the commits, branches, pull or merge requests, and tags associated with a Jira issue.
 
-<div class="bbb-callout bbb--alert">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-        The <b>View developer tools</b> <i>permission</i> is required to view the Git Source Code Panel (Git integration panel). Jira users must also have the <b>Browse Project</b> <i>permissions</i> to a project associated with a repository to view.
-    </div>
-    </div>
-</div>
+> **Note:** **Features**
+>
+> - By default, [Git Integration for Jira](https://marketplace.atlassian.com/4984) has the Git Source Code Panel enabled. ([How to disable](#how-can-a-jira-administrator-enable-or-disable-the-issue-git-source-code-panel))
+> - By default, [Dev Info for Jira](https://marketplace.atlassian.com/1219270) has the Git Source Code Panel disabled. ([How to enable](#how-can-a-jira-administrator-enable-or-disable-the-issue-git-source-code-panel))
+
+> **Warning:** The **View developer tools** *permission* is required to view the Git Source Code Panel (Git integration panel). Jira users must also have the **Browse Project** *permissions* to a project associated with a repository to view.
 
 &nbsp;
 * * *
@@ -96,17 +88,9 @@ The Git Commits Issue tab lists the git commits associated with the Jira issue, 
 
 For detailed information about this feature, see [Documentation: Jira Git integration development panel](/git-integration-for-jira-cloud/jira-issue-page-gij-cloud#jira-git-integration-development-panel).
 
-<div class="bbb-callout bbb--info">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-        <b>Contact Us</b><br>
-        If you still have a question, reach out to our <a href='https://help.gitkraken.com/git-integration-for-jira-cloud/gij-cloud-contact-support/' target='_blank'>Support Desk</a> or email us at <a href='mailto:support@gitkraken.com'>support@gitkraken.com</a>.
-    </div>
-    </div>
-</div>
+> **Note:** **Contact Us**
+>
+> If you still have a question, reach out to our [Support Desk](https://help.gitkraken.com/git-integration-for-jira-cloud/gij-cloud-contact-support/) or email us at [support@gitkraken.com](mailto:support@gitkraken.com).
 
 ## See more features
 

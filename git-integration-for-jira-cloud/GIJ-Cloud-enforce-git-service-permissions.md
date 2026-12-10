@@ -1,6 +1,8 @@
 ---
-title: "Enforce Git Service Permissions"
-description: "Reference documentation for Enforce Git Service Permissions feature."
+title: "Enforce Git Service Permissions in Git Integration for Jira Cloud"
+description: "With Enforce Git Service Permissions, Git Integration for Jira Cloud shows each Jira user only the repositories they can read in the connected Git service."
+post_date: "2026-11-17 17:39:03"
+post_excerpt: "With Enforce Git Service Permissions, Git Integration for Jira Cloud shows each Jira user only the repositories they can read in the connected Git service."
 product: "Git Integration for Jira Cloud"
 feature: "Enforce Git Service Permissions"
 content_type: "reference"
@@ -11,17 +13,27 @@ git_host_support: []
 role_required: "User"
 version_required: "all"
 status: "beta"
-last_verified: "2026-11"
+last_verified: "2026-12"
 tags: ["Git Integration for Jira Cloud", "Jira Cloud", "reference", "developer", "Administrator", "Advanced"]
 llms_include: true
 taxonomy:
     category: git-integration-for-jira-cloud
+custom_fields:
+    nav_category: "features-gij-cloud"
+    nav_label: "Enforce Git Service Permissions"
+    nav_order: 35
+    nav_parent: "features-gij-cloud"
+    page_type: "content"
+    card_icon: "shield-lock"
+    card_color: "green"
+    card_description: "Show each Jira user only the repositories they can read in the connected Git service"
+    rank_math_description: "With Enforce Git Service Permissions, Git Integration for Jira Cloud shows each Jira user only the repositories they can read in the connected Git service."
 ---
-<kbd>Last updated: November 2026</kbd>
+<kbd>Last updated: December 2026</kbd>
 
-By default, Git Integration for Jira Cloud shows every repository in an integration to every Jira user who can view development information (per Jira's **View Development Tools** permission).
+**Enforce Git Service Permissions** in Git Integration for Jira Cloud shows each Jira user only the repositories they can already read in the connected Git service. By default, the app shows every repository in an integration to every Jira user who can view development information (per Jira's **View Development Tools** permission).
 
-**Enforce Git Service Permissions** changes the model. When it's on, each Jira user sees only the repositories they can already read in the connected Git service. Permissions are read from the Git service itself, using each user's own personal access token.
+When the setting is on, permissions are read from the Git service itself, using each user's own personal access token.
 
 ## What it gives you
 
@@ -56,7 +68,7 @@ In the **GIJ Settings: App settings** page, ensure the **Enable Beta Features** 
 
 ### 2. Turn on Enforce Git Service Permissions
 
-In **GIJ Settings: Permissions**. It's off by default and applies to the whole app installation, covering every integration at once.
+Turn on the setting in **GIJ Settings: Permissions**. It's off by default and applies to the whole app installation, covering every integration at once.
 
 ![EGSP Settings](/wp-content/uploads/EGSP-Settings.png)
 
@@ -98,9 +110,7 @@ Turning the setting back off restores the previous behaviour immediately. Nothin
 
 ## What developers need to do
 
-**Add a personal access token or Git credentials for each integration.**
-
-Open the Git Integration for Jira app and navigate to **Settings: User settings**. Find the **Personal access tokens** section and add a token for each integration you work with. Use a token with read access to the repositories you need. Your visibility in Jira matches what that token can read, so a narrowly scoped token means a narrower view.
+**Add a personal access token or Git credentials for each integration.** Open the Git Integration for Jira app and navigate to **Settings: User settings**. Find the **Personal access tokens** section and add a token for each integration you work with. Use a token with read access to the repositories you need. Your visibility in Jira matches what that token can read, so a narrowly scoped token means a narrower view.
 
 > **Note:** Some providers like Gerrit and AWS CodeCommit will require additional authentication information.
 

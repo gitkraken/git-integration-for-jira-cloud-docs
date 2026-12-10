@@ -1,9 +1,11 @@
 ---
-title: "How to Calculate Pricing"
+title: "How to Calculate Git Integration for Jira Cloud Pricing"
 description: "Calculate Git Integration for Jira Cloud pricing using the Atlassian Cloud Pricing Calculator or Marketplace."
+post_date: "2022-05-04 18:19:32"
+post_excerpt: "Calculate Git Integration for Jira Cloud pricing using the Atlassian Cloud Pricing Calculator or Marketplace."
 product: "Git Integration for Jira Cloud"
 feature: "How to Calculate Pricing"
-content_type: "faq"
+content_type: "how-to"
 audience: "reseller"
 plan_required: "all"
 deployment: "Jira Cloud"
@@ -13,8 +15,19 @@ version_required: "all"
 status: "GA"
 last_verified: "2026-03"
 tags: ["Git Integration for Jira Cloud", "Jira Cloud", "faq", "reseller"]
+llms_include: true
 taxonomy:
     category: git-integration-for-jira-cloud
+custom_fields:
+    nav_category: "how-to-articles-gij-cloud"
+    nav_label: "How to Calculate Pricing"
+    nav_order: 20
+    nav_parent: "gijc-sales"
+    page_type: "content"
+    card_icon: "calculator"
+    card_color: "amber"
+    card_description: "Calculate Git Integration for Jira Cloud pricing using the Atlassian Cloud Pricing Calculator or Marketplace"
+    rank_math_description: "Calculate Git Integration for Jira Cloud pricing using the Atlassian Cloud Pricing Calculator or Marketplace."
 ---
 <kbd>Last updated: March 2026</kbd>
 
@@ -42,13 +55,5 @@ Visit the [Atlassian Marketplace: Git Integration for Jira](https://marketplace.
 
 [Contact Atlassian](https://www.atlassian.com/company/contact/purchasing-licensing) to request a custom quote. Expect a response within one business day.
 
-<div class="bbb-callout bbb--info">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-        All active Jira users require a license for Atlassian Marketplace apps. See the <a href='https://www.atlassian.com/licensing/marketplace#licensingandpricing-1'>Atlassian Marketplace FAQ</a> for details.
-    </div>
-    </div>
-</div>
+> **Note:** All active Jira users require a license for Atlassian Marketplace apps. See the [Atlassian Marketplace FAQ](https://www.atlassian.com/licensing/marketplace#licensingandpricing-1) for details.
+

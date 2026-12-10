@@ -1,6 +1,8 @@
 ---
-title: "Allow list (whitelist) GIJ Cloud"
+title: "Allow List (Whitelist) for Git Integration for Jira Cloud"
 description: "Configure firewall settings to allow Git Integration for Jira Cloud to access your self-hosted git repositories."
+post_date: "2022-05-04 18:19:32"
+post_excerpt: "Configure firewall settings to allow Git Integration for Jira Cloud to access your self-hosted git repositories."
 product: "Git Integration for Jira Cloud"
 feature: "Allow list (whitelist) GIJ Cloud"
 content_type: "integration"
@@ -13,33 +15,29 @@ version_required: "all"
 status: "GA"
 last_verified: "2026-03"
 tags: ["Git Integration for Jira Cloud", "Jira Cloud", "integration"]
+llms_include: true
 taxonomy:
     category: git-integration-for-jira-cloud
+custom_fields:
+    nav_category: "how-to-articles-gij-cloud"
+    nav_label: "Allow list (whitelist) GIJ Cloud"
+    nav_order: 80
+    nav_parent: "how-to-articles-gij-cloud"
+    page_type: "content"
+    card_icon: "shield-check"
+    card_color: "amber"
+    card_description: "Configure firewall settings to allow Git Integration for Jira Cloud to access your self-hosted git repositories"
+    rank_math_description: "Configure firewall settings to allow Git Integration for Jira Cloud to access your self-hosted git repositories."
 ---
 <kbd>Last updated: March 2026</kbd>
 
-<div class="bbb-callout bbb--info">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-        This page applies to GIJ Atlassian Cloud products only, including Git Integration for Jira Cloud and Dev Info for Jira Cloud.<br>
-        <span style='margin-top:10px;margin-bottom:0px'>GitKraken does not host Jira Server or Jira Data Center products.</span>
-    </div>
-    </div>
-</div>
+> **Note:** This page applies to GIJ Atlassian Cloud products only, including Git Integration for Jira Cloud and Dev Info for Jira Cloud.
+>
+> GitKraken does not host Jira Server or Jira Data Center products.
 
-If your firewall or proxy server restricts outbound connections, add the IP addresses listed below to your allow list. This configuration enables GIJ Cloud applications to connect to your private git server (GitHub Enterprise, GitLab CE/EE, Microsoft TFS, Azure DevOps Server, Gerrit, Bitbucket Server, or a plain git server).
+If your firewall or proxy server restricts outbound connections, add the IP addresses listed below to your allow list. This configuration enables Git Integration for Jira Cloud and Dev Info for Jira Cloud to connect to your private git server (GitHub Enterprise, GitLab CE/EE, Microsoft TFS, Azure DevOps Server, Gerrit, Bitbucket Server, or a plain git server).
 
 Alternatively, use the [Webhook indexing feature](#webhooks-indexing-integration-for-private-networks) to avoid incoming API requests.
-
-**On this page:**
-- [Configure allow list for self-hosted git repositories](#configure-allow-list-for-self-hosted-git-repositories)
-- [Open required ports](#open-required-ports)
-- [Configure allow list for GitHub.com, Azure DevOps Repos, and GitLab.com](#configure-allow-list-for-githubcom-azure-devops-repos-and-gitlabcom)
-- [Verify network reachability](#verify-network-reachability)
-- [Use webhook indexing for private networks](#webhooks-indexing-integration-for-private-networks)
 
 &nbsp;
 * * *
@@ -82,16 +80,7 @@ Add this IP address for customers hosted in the EU stack (Frankfurt, Germany, EU
 | :--- |
 | **18.156.13.64** |
 
-<div class="bbb-callout bbb--info">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-        <a href='https://marketplace.atlassian.com/apps/1219270/dev-info-for-jira?tab=overview&hosting=cloud'>Dev Info for Jira Cloud</a> does not support EU hosting.
-    </div>
-    </div>
-</div>
+> **Note:** [Dev Info for Jira Cloud](https://marketplace.atlassian.com/apps/1219270/dev-info-for-jira?tab=overview&hosting=cloud) does not support EU hosting.
 
 &nbsp;
 
@@ -137,17 +126,9 @@ Open the following ports to allow GIJ Cloud applications to index your self-host
 | HTTP | 80 | Rarely used |
 | SSH | 22 | Required only when using SSH keys for authentication |
 
-<div class="bbb-callout bbb--note">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-        Open only the ports your git server requires.<br><br>
-        <span style='margin-top:10px;margin-bottom:0px;'><i><b>Example:</b> If your self-managed GitLab or GitHub Enterprise uses HTTPS, open only port 443.</i></span>
-    </div>
-    </div>
-</div>
+> **Note:** Open only the ports your git server requires.
+>
+> ***Example:** If your self-managed GitLab or GitHub Enterprise uses HTTPS, open only port 443.*
 
 &nbsp;
 

@@ -1,6 +1,8 @@
 ---
-title: "GitHub.com | GitHub Enterprise JMESPath filter examples"
-description: "Step-by-step guide to GitHub.com | GitHub Enterprise JMESPath filter examples in Git Integration for Jira Cloud for GitHub.com, GitHub, for Jira Cloud users."
+title: "JMESPath Filters for GitHub.com and GitHub Enterprise in Jira Cloud"
+description: "Include or exclude GitHub.com and GitHub Enterprise repositories by name in Git Integration for Jira Cloud with example JMESPath filters."
+post_date: "2022-05-04 18:33:27"
+post_excerpt: "Include or exclude GitHub.com and GitHub Enterprise repositories by name in Git Integration for Jira Cloud with example JMESPath filters."
 product: "Git Integration for Jira Cloud"
 feature: "GitHub.com | GitHub Enterprise JMESPath filter examples"
 content_type: "integration"
@@ -13,8 +15,17 @@ version_required: "all"
 status: "GA"
 last_verified: "2026-03"
 tags: ["Git Integration for Jira Cloud", "Jira Cloud", "integration", "GitHub.com"]
+llms_include: true
 taxonomy:
     category: git-integration-for-jira-cloud
+custom_fields:
+    nav_category: "how-to-articles-gij-cloud"
+    nav_label: "GitHub.com | GitHub Enterprise JMESPath filter examples"
+    nav_order: 10
+    nav_parent: "working-with-jmespath-filters-gij-cloud"
+    page_type: "content"
+    git_hosts: ["github", "github-enterprise"]
+    rank_math_description: "Include or exclude GitHub.com and GitHub Enterprise repositories by name in Git Integration for Jira Cloud with example JMESPath filters."
 ---
 <kbd>Last updated: March 2026</kbd>
 
@@ -24,7 +35,7 @@ taxonomy:
 
 &nbsp;
 
-An optional JMESPath filter can be configured when adding GitHub integration or repositories.
+An optional JMESPath filter can be configured when adding GitHub integration or repositories to Git Integration for Jira Cloud.
 
 &nbsp;
 
@@ -56,16 +67,7 @@ Lists repositories with names that starts with `'git'` or ends with `'test'`.
 
 2 – Lists repositories with names that either do not contain the words `‘firstword’` OR `‘secondword’`.
 
-<div class="bbb-callout bbb--note">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-        The <code>!condition</code> must be wrapped in a parenthesis so it won’t invert the whole expression.
-    </div>
-    </div>
-</div>
+> **Note:** The `!condition` must be wrapped in a parenthesis so it won’t invert the whole expression.
 
 &nbsp;
 

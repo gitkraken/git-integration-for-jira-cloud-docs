@@ -1,47 +1,42 @@
 ---
 title: "Git Integration for Jira Cloud Support Home"
-description: "Your source for Git Integration for Jira Cloud documentation"
+description: "Set up Git Integration for Jira Cloud with the guide for your git provider, then find its features, how-to articles, FAQ, troubleshooting, and known issues."
+post_date: "2022-06-08 20:57:38"
+post_excerpt: "Set up Git Integration for Jira Cloud with the guide for your git provider, then find its features, how-to articles, FAQ, troubleshooting, and known issues."
 product: "Git Integration for Jira Cloud"
 feature: "Git Integration for Jira Cloud Support Home"
-content_type: "troubleshooting"
+content_type: "home"
 audience: "all"
 plan_required: "all"
 deployment: "Jira Cloud"
 git_host_support: []
 role_required: "all"
 version_required: "all"
-status: "deprecated"
+status: "GA"
 last_verified: "2026-03"
 tags: ["Git Integration for Jira Cloud", "Jira Cloud", "troubleshooting", "deprecated"]
+llms_include: true
 taxonomy:
     category: git-integration-for-jira-cloud
+custom_fields:
+    nav_category: "git-integration-for-jira-home-gij-cloud"
+    nav_label: "Git Integration for Jira Cloud Support Home"
+    nav_order: 10
+    nav_parent: ""
+    page_type: "main-index"
+    rank_math_description: "Set up Git Integration for Jira Cloud with the guide for your git provider, then find its features, how-to articles, FAQ, troubleshooting, and known issues."
 ---
 <kbd>Last updated: March 2026</kbd>
 
-Welcome to the Git Integration for Jira Cloud documentation. Use the links below to get started, or explore the left navigation for more topics.
+Git Integration for Jira Cloud connects Jira Cloud to your git provider. Start with the integration guide for that provider.
 
-<div class="bbb-callout bbb--tip">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-        Looking for information on the Server or Data Center version? <a href='/git-integration-for-jira-data-center/git-integration-for-jira-home-self-manged'>Visit the Data Center documentation</a>.
-    </div>
-    </div>
-</div>
+---
+
+> **Tip:** Looking for information on the Server or Data Center version? [Visit the Data Center documentation](/git-integration-for-jira-data-center/git-integration-for-jira-home-self-manged).
 
 &nbsp;
-<div class="bbb-callout bbb--info">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-        Active enforcement of GIJ Standard limits will begin on May 16th, 2026. If you are over your repository limits and are still on a Standard plan, you will need to either disconnect repositories until you get under the 200 limit, or upgrade to the GIJ Advanced plan. Starting on May 17th, indexing will be stopped for any repositories over 200, starting with repositories with lowest number of commits. The 200 repositories with the highest number of commits will continue to be indexed as normal. On June 12th, any remaining repositories over 200 will be disconnected automatically.
-    </div>
-    </div>
-</div>
+
+> **Note:** Active enforcement of GIJ Standard limits will begin on May 16th, 2026. If you are over your repository limits and are still on a Standard plan, you will need to either disconnect repositories until you get under the 200 limit, or upgrade to the GIJ Advanced plan. Starting on May 17th, indexing will be stopped for any repositories over 200, starting with repositories with lowest number of commits. The 200 repositories with the highest number of commits will continue to be indexed as normal. On June 12th, any remaining repositories over 200 will be disconnected automatically.
 
 ## Knowledgebase
 

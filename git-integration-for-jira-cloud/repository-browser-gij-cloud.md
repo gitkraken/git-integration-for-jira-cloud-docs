@@ -1,6 +1,8 @@
 ---
-title: "Repository browser"
-description: "View and browse Git repositories in Jira Cloud using the Repository browser"
+title: "Repository Browser in Git Integration for Jira Cloud"
+description: "The Repository Browser in Git Integration for Jira Cloud lists your connected repositories and lets you browse their commits and compare branches or tags."
+post_date: "2022-05-03 15:02:03"
+post_excerpt: "The Repository Browser in Git Integration for Jira Cloud lists your connected repositories and lets you browse their commits and compare branches or tags."
 product: "Git Integration for Jira Cloud"
 feature: "Repository browser"
 content_type: "integration"
@@ -13,20 +15,25 @@ version_required: "all"
 status: "GA"
 last_verified: "2026-03"
 tags: ["Git Integration for Jira Cloud", "Jira Cloud", "integration", "admin"]
+llms_include: true
 taxonomy:
     category: git-integration-for-jira-cloud
+custom_fields:
+    nav_category: "documentation-gij-cloud"
+    nav_label: "Repository browser"
+    nav_order: 100
+    nav_parent: "documentation-gij-cloud"
+    page_type: "content"
+    card_icon: "folders"
+    card_color: "blue"
+    card_description: "View and browse Git repositories in Jira Cloud using the Repository browser"
+    rank_math_description: "The Repository Browser in Git Integration for Jira Cloud lists your connected repositories and lets you browse their commits and compare branches or tags."
 ---
 <kbd>Last updated: March 2026</kbd>
 
-The **Repository Browser** allows users to view git repositories of configured projects via the **Git** menu on the Jira dashboard.
+The **Repository Browser** in Git Integration for Jira Cloud allows users to view git repositories of configured projects from the **Apps** menu in Jira.
 
 &nbsp;
-
-**On this page:**
-- [Getting started](#getting-started)
-- [Repositories list](#repositories-list)
-- [Repository view - Viewing list of commits](#repository-view---viewing-list-of-commits)
-- [Comparing branches or tags](#comparing-branches-or-tags)
 
 &nbsp;
 
@@ -36,36 +43,14 @@ The **Repository Browser** allows users to view git repositories of configured p
 
 ## Getting Started
 
-<div class="bbb-callout bbb--info">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-        <b>Default Settings</b><br>
-        <ul style='margin-bottom:0px'>
-            <li>
-                By default, <a href="https://marketplace.atlassian.com/4984" target="_blank">Git Integration for Jira</a> has the Repository Browser enabled.
-            </li>
-            <li>
-                By default, <a href="https://marketplace.atlassian.com/1219270" target="_blank">Dev Info for Jira</a> has the Repository Browser disabled.
-            </li>
-        </ul>
-    </div>
-    </div>
-</div>
+> **Note:** **Default Settings**
+>
+> - By default, [Git Integration for Jira](https://marketplace.atlassian.com/4984) has the Repository Browser enabled.
+> - By default, [Dev Info for Jira](https://marketplace.atlassian.com/1219270) has the Repository Browser disabled.
 
-<div class="bbb-callout bbb--alert">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-        <b>Permissions</b><br>
-        The <b>View developer tools</b> <i>permission</i> is required to view the Repository Browser. Jira users must also have the <b>Browse Project</b> <i>permissions</i> to a project associated with a repository to view. For more information on assigning Jira permissions, see <a href='https://confluence.atlassian.com/display/Jira/Managing+Global+Permissions'><b>Managing Permissions in Jira</b></a>.
-    </div>
-    </div>
-</div>
+> **Warning:** **Permissions**
+>
+> The **View developer tools** *permission* is required to view the Repository Browser. Jira users must also have the **Browse Project** *permissions* to a project associated with a repository to view. For more information on assigning Jira permissions, see [**Managing Permissions in Jira**](https://confluence.atlassian.com/display/Jira/Managing+Global+Permissions).
 
 The Repository Browser provides a view into your connected repositories in Jira Cloud. From the Repository browser page, you can see summaries of:
 
@@ -96,7 +81,7 @@ On any Jira Cloud page, go to Side Menu ➜ Apps ➜ **Git Integration for Jira*
 - The list table displays git repositories, recent issues updated by users, and the last commits made.
 - Click **Manage integrations** at the top right of the screen to open the git integration configuration page.
 - Use the search bar to find repositories that contain the specified name.
-- Click a git repository name to browse its contents. See [Repository view](#repository-view---viewing-list-of-commits) below.
+- Click a git repository name to browse its contents. See [Repository view](#repository-view---viewing-list-of-commits).
 - Click the GitKraken icon under the Actions column to view the selected repository in the GitKraken git client app.
 - Use the page navigation at the bottom right of the list to display the next page.
 - Click **User Settings** to access the [User settings](/git-integration-for-jira-cloud/user-settings-gij-cloud) page for setting up connected apps, default repositories, default branches, and personal access tokens configuration.
@@ -129,27 +114,9 @@ The list of commits for the currently selected project appears in descending ord
 
 7. Click the GitLens icon at the far right of the row to view this commit in the [GitLens for VSCode extension](https://www.gitkraken.com/gitlens).
 
-<div class="bbb-callout bbb--alert">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-        The Repository browser in Git Integration for Jira Cloud only supports displaying commits from a repository and comparing branches.
-    </div>
-    </div>
-</div>
+> **Warning:** The Repository browser in Git Integration for Jira Cloud only supports displaying commits from a repository and comparing branches.
 
-<div class="bbb-callout bbb--info">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-        If the selected path is a <i><b>root</b></i> of the repository and no files are present, a message appears instead of an empty file list.
-    </div>
-    </div>
-</div>
+> **Note:** If the selected path is a ***root*** of the repository and no files are present, a message appears instead of an empty file list.
 
 &nbsp;
 

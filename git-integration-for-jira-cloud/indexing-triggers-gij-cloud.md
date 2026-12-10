@@ -1,6 +1,8 @@
 ---
-title: "Indexing Triggers"
-description: "Configure indexing triggers (webhooks) to enable real-time repository updates in Git Integration for Jira Cloud."
+title: "Indexing Triggers in Git Integration for Jira Cloud"
+description: "Indexing triggers (webhooks) in Git Integration for Jira Cloud reindex your repositories in near real time instead of waiting for the next polling interval."
+post_date: "2022-05-04 18:59:37"
+post_excerpt: "Indexing triggers (webhooks) in Git Integration for Jira Cloud reindex your repositories in near real time instead of waiting for the next polling interval."
 product: "Git Integration for Jira Cloud"
 feature: "Indexing Triggers"
 content_type: "integration"
@@ -13,16 +15,18 @@ version_required: "all"
 status: "GA"
 last_verified: "2026-03"
 tags: ["Git Integration for Jira Cloud", "Jira Cloud", "integration", "developer"]
+llms_include: true
 taxonomy:
     category: git-integration-for-jira-cloud
+custom_fields:
+    nav_category: "how-to-articles-gij-cloud"
+    nav_label: "Indexing Triggers"
+    nav_order: 30
+    nav_parent: "hooks-and-webhooks-gij-cloud"
+    page_type: "content"
+    rank_math_description: "Indexing triggers (webhooks) in Git Integration for Jira Cloud reindex your repositories in near real time instead of waiting for the next polling interval."
 ---
 <kbd>Last updated: March 2026</kbd>
-
-**On this page:**
-- [Understand indexing triggers](#understand-indexing-triggers)
-- [Enable indexing triggers](#enable-indexing-triggers)
-- [Find the webhook URL](#find-the-webhook-url)
-- [Choose a webhook URL level](#choose-a-webhook-url-level)
 
 &nbsp;
 * * *
@@ -30,7 +34,7 @@ taxonomy:
 
 ## Understand Indexing Triggers
 
-Indexing triggers (webhooks) activate immediate reindexing of your repositories from remote systems. Your git server sends near real-time data to Jira when git data changes, providing much faster updates than the default 5-minute polling interval.
+Indexing triggers (webhooks) in Git Integration for Jira Cloud activate immediate reindexing of your repositories from remote systems. Your git server sends near real-time data to Jira when git data changes, providing much faster updates than the default 5-minute polling interval.
 
 ### Common trigger events
 
@@ -50,16 +54,7 @@ Without indexing triggers, Jira relies on default polling (usually 5 minutes). U
 
 ## Enable Indexing Triggers
 
-<div class="bbb-callout bbb--alert">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-        You must enable indexing triggers before using this feature.
-    </div>
-    </div>
-</div>
+> **Warning:** You must enable indexing triggers before using this feature.
 
 1. From your Jira Cloud dashboard, go to **Apps** ➜ **Git Integration: Repository browser**.
 
@@ -112,28 +107,11 @@ https://[your-cloud-domain-url]/api/1/webhook/reindex/install/<INSTANCE_ID>/<SEC
 https://gitforjiracloud.bigbrassband.com/api/1/webhook/reindex/install/x5chdqpqln0j04xcgv02zy7h9/vfTmXtqIFyqeCYYS3WjLIn2RRz5rHSDO
 ```
 
-<div class="bbb-callout bbb--tip">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-        Click the copy icon next to the Webhook URL to copy it to your clipboard.
-    </div>
-    </div>
-</div>
+> **Tip:** Click the copy icon next to the Webhook URL to copy it to your clipboard.
 
-<div class="bbb-callout bbb--info">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-        <b>Supported HTTP methods:</b> <code>GET</code>, <code>POST</code>, <code>PUT</code><br>
-        <b>Not supported:</b> <code>DELETE</code>, <code>HEAD</code>
-    </div>
-    </div>
-</div>
+> **Note:** **Supported HTTP methods:** `GET`, `POST`, `PUT`
+>
+> **Not supported:** `DELETE`, `HEAD`
 
 &nbsp;
 
@@ -149,7 +127,7 @@ Three webhook URL levels are available:
 
 ### Install Level (Recommended)
 
-This default webhook URL triggers events for all configured repositories. It's the easiest to configure.
+The install-level webhook URL is the default and triggers events for all configured repositories. It's the easiest to configure.
 
 **Access location:** Git Integration sidebar ➜ **Indexing triggers**
 
@@ -157,7 +135,7 @@ This default webhook URL triggers events for all configured repositories. It's t
 
 ### Integration Level
 
-This webhook URL triggers events only for repositories within a specific integration.
+The integration-level webhook URL triggers events only for repositories within a specific integration.
 
 **Access location:** Manage integrations page ➜ ![](/wp-content/uploads/actions-icon.png) **Actions** ➜ **Edit integration** ➜ **Feature Settings**
 
@@ -169,7 +147,7 @@ Or: Manage integrations page ➜ click an integration ➜ **Feature Settings**
 
 ### Repository Level
 
-This webhook URL triggers events only for a single repository.
+The repository-level webhook URL triggers events only for a single repository.
 
 **Access location:** Manage repository page ➜ click a repository ➜ **Webhook URL** field
 
@@ -177,13 +155,5 @@ This webhook URL triggers events only for a single repository.
 
 ![](/wp-content/uploads/gij-git-cloud-webhook-url-repo-list-loc-c.-02-2025.png)
 
-<div class="bbb-callout bbb--info">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-        Repository IDs are extracted from all webhook types (including install level). Only repositories specified in the webhook are indexed, preventing unnecessary indexing of all repositories in large integrations.
-    </div>
-    </div>
-</div>
+> **Note:** Repository IDs are extracted from all webhook types (including install level). Only repositories specified in the webhook are indexed, preventing unnecessary indexing of all repositories in large integrations.
+

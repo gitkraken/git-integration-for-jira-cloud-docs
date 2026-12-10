@@ -1,9 +1,11 @@
 ---
-title: "Glossary of terms"
-description: "Definitions of common terms used in Git Integration for Jira documentation"
+title: "Git Integration for Jira Cloud Glossary"
+description: "The Git Integration for Jira Cloud glossary defines the Git and Jira terms its documentation uses, such as branch, merge, issue key, and remote repository."
+post_date: "2022-05-03 15:02:03"
+post_excerpt: "The Git Integration for Jira Cloud glossary defines the Git and Jira terms its documentation uses, such as branch, merge, issue key, and remote repository."
 product: "Git Integration for Jira Cloud"
 feature: "Glossary of terms"
-content_type: "install"
+content_type: "reference"
 audience: "admin"
 plan_required: "all"
 deployment: "Jira Cloud"
@@ -13,10 +15,23 @@ version_required: "all"
 status: "GA"
 last_verified: "2026-03"
 tags: ["Git Integration for Jira Cloud", "Jira Cloud", "install", "admin"]
+llms_include: true
 taxonomy:
     category: git-integration-for-jira-cloud
+custom_fields:
+    nav_category: "documentation-gij-cloud"
+    nav_label: "Glossary of terms"
+    nav_order: 200
+    nav_parent: "documentation-gij-cloud"
+    page_type: "content"
+    card_icon: "book"
+    card_color: "blue"
+    card_description: "Definitions of common terms used in Git Integration for Jira documentation"
+    rank_math_description: "The Git Integration for Jira Cloud glossary defines the Git and Jira terms its documentation uses, such as branch, merge, issue key, and remote repository."
 ---
 <kbd>Last updated: March 2026</kbd>
+
+The Git Integration for Jira Cloud documentation uses the following Git and Jira terms.
 
 ### Git
 

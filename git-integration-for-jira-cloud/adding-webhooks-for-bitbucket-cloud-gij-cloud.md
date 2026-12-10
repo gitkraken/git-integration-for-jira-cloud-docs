@@ -1,9 +1,11 @@
 ---
-title: "Adding webhooks for Bitbucket Cloud"
-description: "Configure webhooks for Bitbucket Cloud repositories in Git Integration for Jira Cloud."
+title: "Bitbucket Cloud Webhooks for Git Integration for Jira Cloud"
+description: "For Bitbucket Cloud, add a repository webhook with the Git Integration for Jira Cloud secret URL and trigger it on pushes and, optionally, pull requests."
+post_date: "2022-05-04 18:59:37"
+post_excerpt: "For Bitbucket Cloud, add a repository webhook with the Git Integration for Jira Cloud secret URL and trigger it on pushes and, optionally, pull requests."
 product: "Git Integration for Jira Cloud"
 feature: "Adding webhooks for Bitbucket Cloud"
-content_type: "reference"
+content_type: "how-to"
 audience: "developer"
 plan_required: "all"
 deployment: "Jira Cloud"
@@ -13,37 +15,29 @@ version_required: "all"
 status: "GA"
 last_verified: "2026-03"
 tags: ["Git Integration for Jira Cloud", "Jira Cloud", "reference", "developer", "Bitbucket Cloud"]
+llms_include: true
 taxonomy:
     category: git-integration-for-jira-cloud
+custom_fields:
+    nav_category: "how-to-articles-gij-cloud"
+    nav_label: "Adding Indexing Triggers for Bitbucket Cloud"
+    nav_order: 50
+    nav_parent: "indexing-triggers-gij-cloud"
+    page_type: "content"
+    git_hosts: ["bitbucket"]
+    rank_math_description: "For Bitbucket Cloud, add a repository webhook with the Git Integration for Jira Cloud secret URL and trigger it on pushes and, optionally, pull requests."
 ---
 <kbd>Last updated: March 2026</kbd>
 
-<div class="bbb-callout bbb--info">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-        <b>Supported webhook events:</b>
-        <ul style='margin-bottom:0px;'>
-            <li>Repository - Push</li>
-            <li>Pull request - Created</li>
-            <li>Pull request - Updated</li>
-        </ul>
-    </div>
-    </div>
-</div>
+A Bitbucket Cloud repository webhook sends pushes, and optionally pull request events, to the Secret URL from Git Integration for Jira Cloud.
 
-<div class="bbb-callout bbb--error">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-        <b>Prerequisite:</b> Enable webhooks in the Git Integration for Jira app before proceeding. See <a href='/git-integration-for-jira-cloud/indexing-triggers-gij-cloud'><b>Indexing triggers - Getting Started</b></a>.
-    </div>
-    </div>
-</div>
+> **Note:** **Supported webhook events:**
+>
+> - Repository - Push
+> - Pull request - Created
+> - Pull request - Updated
+
+> **Warning:** **Prerequisite:** Enable webhooks in the Git Integration for Jira app before proceeding. See [**Indexing triggers - Getting Started**](/git-integration-for-jira-cloud/indexing-triggers-gij-cloud).
 
 &nbsp;
 

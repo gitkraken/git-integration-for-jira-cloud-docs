@@ -1,6 +1,8 @@
 ---
 title: "Feature matrix of Git Integration for Jira Cloud"
-description: "Compare features available across different integration types including git service integrations, single repositories, and webhook indexing."
+description: "See which Git Integration for Jira Cloud features work with git service integrations, single git repository integrations, and webhook indexing integrations."
+post_date: "2022-05-04 19:35:45"
+post_excerpt: "See which Git Integration for Jira Cloud features work with git service integrations, single git repository integrations, and webhook indexing integrations."
 product: "Git Integration for Jira Cloud"
 feature: "Feature matrix of Git Integration for Jira Cloud"
 content_type: "reference"
@@ -13,10 +15,23 @@ version_required: "all"
 status: "GA"
 last_verified: "2026-03"
 tags: ["Git Integration for Jira Cloud", "Jira Cloud", "reference", "admin", "Standard, Advanced"]
+llms_include: true
 taxonomy:
     category: git-integration-for-jira-cloud
+custom_fields:
+    nav_category: "features-gij-cloud"
+    nav_label: "Feature matrix of Git Integration for Jira Cloud"
+    nav_order: 10
+    nav_parent: "features-gij-cloud"
+    page_type: "content"
+    card_icon: "table"
+    card_color: "green"
+    card_description: "Compare features available across different integration types including git service integrations, single repositories, and webhook indexing"
+    rank_math_description: "See which Git Integration for Jira Cloud features work with git service integrations, single git repository integrations, and webhook indexing integrations."
 ---
 <kbd>Last updated: March 2026</kbd>
+
+In Git Integration for Jira Cloud, the features you get depend on the integration type: a git service integration, a single git repository integration, or a webhook indexing integration.
 
 See also [Feature Comparison](/git-integration-for-jira-cloud/git-integration-server-data-center-vs-jira-cloud-feature-comparison-gij-cloud) for information on features and differences between Git Integration for Server/Data Center versus Git Integration for Jira Cloud.
 
@@ -45,30 +60,11 @@ See also [Feature Comparison](/git-integration-for-jira-cloud/git-integration-se
 | **Connect any git repository** | <img src='/wp-content/uploads/gij-matrix-open-warn-blue.png' width=20 height=20 />&nbsp; Classic integrations currently include: GitHub, GitLab, Bitbucket, AWS CodeCommit, Azure DevOps, VSTS, TFS and Gerrit. | <img src='/wp-content/uploads/gij-matrix-open-check-green.png' width=20 height=20 /> | <img src='/wp-content/uploads/gij-matrix-open-warn-blue.png' width=20 height=20 />&nbsp; Webhook indexing currently supports: GitHub, GitLab, Azure DevOps, VSTS, and TFS. |
 | **Indexing triggers** | <img src='/wp-content/uploads/gij-matrix-open-check-green.png' width=20 height=20 /> | <img src='/wp-content/uploads/gij-matrix-open-check-green.png' width=20 height=20 /> | <img src='/wp-content/uploads/gij-matrix-open-check-green.png' width=20 height=20 /> Indexing triggers are not necessary. |
 
+> **Note:** For more information about the different types of integrations:
+>
+> - [Classic Indexing Explainer](/git-integration-for-jira-cloud/classic-indexing-explainer-gij-cloud)
+> - [Webhook Indexing Explainer](/git-integration-for-jira-cloud/webhook-indexing-explainer-gij-cloud)
+> - [Setting up integrations](/git-integration-for-jira-cloud/setting-up-integrations-gij-cloud)
 
-<div class="bbb-callout bbb--note">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-        For more information about the different types of integrations:
-        <ul>
-            <li><a href='/git-integration-for-jira-cloud/classic-indexing-explainer-gij-cloud'>Classic Indexing Explainer</a></li>
-            <li><a href='/git-integration-for-jira-cloud/webhook-indexing-explainer-gij-cloud'>Webhook Indexing Explainer</a></li>
-            <li><a href='/git-integration-for-jira-cloud/setting-up-integrations-gij-cloud'>Setting up integrations</a></li>
-        </ul>
-    </div>
-    </div>
-</div>
+> **Note:** If you have questions or need additional support - contact [BigBrassBand Support](https://help.gitkraken.com/git-integration-for-jira-cloud/gij-cloud-contact-support/).
 
-<div class="bbb-callout bbb--info">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-        If you have questions or need additional support - contact <a href='https://help.gitkraken.com/git-integration-for-jira-cloud/gij-cloud-contact-support/'>BigBrassBand Support</a>.
-    </div>
-    </div>
-</div>
