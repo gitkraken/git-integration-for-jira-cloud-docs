@@ -2,7 +2,7 @@
 
 > Git Integration for Jira Cloud documentation — connect your Git repositories to Jira Cloud for seamless issue tracking and development visibility.
 
-Generated: 2026-12-08
+Generated: 2026-12-10
 
 ---
 
